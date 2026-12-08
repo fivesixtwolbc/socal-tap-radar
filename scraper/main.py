@@ -2,8 +2,9 @@ from datetime import datetime, timezone
 import json
 from pathlib import Path
 
-from normalizer import normalize_style
+from normalizer import classify_beer
 from adapters.custom_html import scrape_custom_html
+from adapters.untappd import scrape_untappd
 
 ROOT = Path(__file__).resolve().parent.parent
 VENUES_FILE = ROOT / "scraper" / "venues.json"
@@ -22,9 +23,31 @@ def load_existing_venues() -> dict:
 
 def run_adapter(venue: dict):
     source_type = venue.get("source_type", "custom_html")
-    if source_type in ("custom_html", "untappd", "digitalpour"):
-        return scrape_custom_html(venue)
-    raise ValueError(f"Unsupported source_type: {source_type}")
+    if source_type == "untappd":
+        taps = scrape_untappd(venue)
+        return taps if taps else scrape_custom_html(venue)
+    return scrape_custom_html(venue)
+
+
+def venue_shell(venue: dict, now_iso: str, status: str, taps: list, extra: dict | None = None) -> dict:
+    base = {
+        "id": venue["id"],
+        "name": venue["name"],
+        "branch": venue.get("branch", ""),
+        "region": venue["region"],
+        "lat": venue.get("lat"),
+        "lng": venue.get("lng"),
+        "dog_friendly": bool(venue.get("dog_friendly", False)),
+        "has_food": bool(venue.get("has_food", False)),
+        "maps_url": venue.get("maps_url", ""),
+        "url": venue["url"],
+        "status": status,
+        "last_scraped": now_iso,
+        "taps": taps,
+    }
+    if extra:
+        base.update(extra)
+    return base
 
 
 def main() -> None:
@@ -36,57 +59,42 @@ def main() -> None:
     for venue in config.get("venues", []):
         vid = venue["id"]
         prev = previous_map.get(vid)
+        prev_first_seen = {
+            t["beer"].lower(): t.get("first_seen", now_iso)
+            for t in (prev.get("taps", []) if prev else [])
+        }
 
         try:
             raw_taps = run_adapter(venue)
             normalized_taps = []
             for tap in raw_taps:
-                tap.normalized_style = normalize_style(tap.raw_style, tap.notes)
+                primary, tags = classify_beer(tap.raw_style, tap.notes, tap.abv)
+                tap.normalized_style = primary
+                tap.style_tags = tags
+                tap.first_seen = prev_first_seen.get(tap.beer.lower(), now_iso)
                 normalized_taps.append(tap.to_dict())
 
             if normalized_taps:
-                output_venues.append({
-                    "id": vid,
-                    "name": venue["name"],
-                    "branch": venue.get("branch", ""),
-                    "region": venue["region"],
-                    "url": venue["url"],
-                    "status": "ok",
-                    "last_scraped": now_iso,
-                    "taps": normalized_taps,
-                })
+                output_venues.append(venue_shell(venue, now_iso, "ok", normalized_taps))
             elif prev and prev.get("taps"):
-                output_venues.append({**prev, "status": "stale_empty"})
+                output_venues.append(venue_shell(venue, prev.get("last_scraped", now_iso), "stale_empty", prev["taps"]))
             else:
-                output_venues.append({
-                    "id": vid,
-                    "name": venue["name"],
-                    "branch": venue.get("branch", ""),
-                    "region": venue["region"],
-                    "url": venue["url"],
-                    "status": "empty",
-                    "last_scraped": now_iso,
-                    "taps": [],
-                })
+                output_venues.append(venue_shell(venue, now_iso, "empty", []))
         except Exception as exc:
             if prev and prev.get("taps"):
-                output_venues.append({
-                    **prev,
-                    "status": "stale_error",
-                    "last_error": str(exc)[:160],
-                })
+                output_venues.append(
+                    venue_shell(
+                        venue,
+                        prev.get("last_scraped", now_iso),
+                        "stale_error",
+                        prev["taps"],
+                        {"last_error": str(exc)[:160]},
+                    )
+                )
             else:
-                output_venues.append({
-                    "id": vid,
-                    "name": venue["name"],
-                    "branch": venue.get("branch", ""),
-                    "region": venue["region"],
-                    "url": venue["url"],
-                    "status": "error",
-                    "last_scraped": now_iso,
-                    "last_error": str(exc)[:160],
-                    "taps": [],
-                })
+                output_venues.append(
+                    venue_shell(venue, now_iso, "error", [], {"last_error": str(exc)[:160]})
+                )
 
     OUTPUT_FILE.parent.mkdir(parents=True, exist_ok=True)
     payload = {

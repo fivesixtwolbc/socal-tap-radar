@@ -5,6 +5,7 @@ from pathlib import Path
 from normalizer import classify_beer
 from adapters.custom_html import scrape_custom_html
 from adapters.untappd import scrape_untappd
+from adapters.taphunter import scrape_taphunter
 
 ROOT = Path(__file__).resolve().parent.parent
 VENUES_FILE = ROOT / "scraper" / "venues.json"

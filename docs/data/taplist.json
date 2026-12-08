@@ -1,0 +1,203 @@
+{
+  "last_updated": "2026-12-08T22:19:24.493640+00:00",
+  "venues": [
+    {
+      "id": "bottlecraft-long-beach",
+      "name": "Bottlecraft Long Beach",
+      "branch": "Long Beach",
+      "region": "Long Beach",
+      "url": "https://bottlecraft.com/pages/long-beach",
+      "status": "ok",
+      "last_scraped": "2026-12-08T22:19:24.493640+00:00",
+      "taps": [
+        {
+          "beer": "Home",
+          "brewery": "Bottlecraft Long Beach",
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "abv": "",
+          "notes": ""
+        },
+        {
+          "beer": "Locations",
+          "brewery": "Bottlecraft Long Beach",
+          "raw_style": "Liberty Station | Little Italy | Long Beach",
+          "normalized_style": "Other / Specialty",
+          "abv": "",
+          "notes": "Liberty Station | Little Italy | Long Beach"
+        },
+        {
+          "beer": "Liberty Station",
+          "brewery": "Bottlecraft Long Beach",
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "abv": "",
+          "notes": ""
+        },
+        {
+          "beer": "Little Italy",
+          "brewery": "Bottlecraft Long Beach",
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "abv": "",
+          "notes": ""
+        },
+        {
+          "beer": "Long Beach",
+          "brewery": "Bottlecraft Long Beach",
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "abv": "",
+          "notes": ""
+        },
+        {
+          "beer": "North Park",
+          "brewery": "Bottlecraft Long Beach",
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "abv": "",
+          "notes": ""
+        },
+        {
+          "beer": "San Luis Obispo",
+          "brewery": "Bottlecraft Long Beach",
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "abv": "",
+          "notes": ""
+        },
+        {
+          "beer": "Beer on Tap",
+          "brewery": "Bottlecraft Long Beach",
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "abv": "",
+          "notes": ""
+        },
+        {
+          "beer": "Merch, Gift Cards & Spirits",
+          "brewery": "Bottlecraft Long Beach",
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "abv": "",
+          "notes": ""
+        },
+        {
+          "beer": "About Bottlecraft",
+          "brewery": "Bottlecraft Long Beach",
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "abv": "",
+          "notes": ""
+        },
+        {
+          "beer": "Jobs",
+          "brewery": "Bottlecraft Long Beach",
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "abv": "",
+          "notes": ""
+        },
+        {
+          "beer": "Contact",
+          "brewery": "Bottlecraft Long Beach",
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "abv": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "id": "beachwood-long-beach",
+      "name": "Beachwood Brewing",
+      "branch": "Downtown Long Beach",
+      "region": "Long Beach",
+      "url": "https://beachwoodbrewing.com/",
+      "status": "empty",
+      "last_scraped": "2026-12-08T22:19:24.493640+00:00",
+      "taps": []
+    },
+    {
+      "id": "ambitious-ales-long-beach",
+      "name": "Ambitious Ales",
+      "branch": "Bixby Knolls",
+      "region": "Long Beach",
+      "url": "https://ambitiousales.com/",
+      "status": "empty",
+      "last_scraped": "2026-12-08T22:19:24.493640+00:00",
+      "taps": []
+    },
+    {
+      "id": "everywhere-long-beach",
+      "name": "Everywhere Beer Co.",
+      "branch": "Long Beach",
+      "region": "Long Beach",
+      "url": "https://everywherebeer.com/",
+      "status": "empty",
+      "last_scraped": "2026-12-08T22:19:24.493640+00:00",
+      "taps": []
+    },
+    {
+      "id": "green-cheek-costa-mesa",
+      "name": "Green Cheek Beer Co.",
+      "branch": "Costa Mesa",
+      "region": "OC",
+      "url": "https://greencheekbeer.com/",
+      "status": "ok",
+      "last_scraped": "2026-12-08T22:19:24.493640+00:00",
+      "taps": [
+        {
+          "beer": "Menu",
+          "brewery": "Green Cheek Beer Co.",
+          "raw_style": "TO-GO | 4-Packs, 6-Packs, Bottles | Lavy Lemonade",
+          "normalized_style": "Other / Specialty",
+          "abv": "",
+          "notes": "TO-GO | 4-Packs, 6-Packs, Bottles | Lavy Lemonade"
+        },
+        {
+          "beer": "TO-GO",
+          "brewery": "Green Cheek Beer Co.",
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "abv": "",
+          "notes": ""
+        },
+        {
+          "beer": "LET ME TELL YOU ABOUT OUR BEERS...",
+          "brewery": "Green Cheek Beer Co.",
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "abv": "",
+          "notes": ""
+        },
+        {
+          "beer": "Events",
+          "brewery": "Green Cheek Beer Co.",
+          "raw_style": "Events",
+          "normalized_style": "Other / Specialty",
+          "abv": "",
+          "notes": "Events"
+        },
+        {
+          "beer": "Food",
+          "brewery": "Green Cheek Beer Co.",
+          "raw_style": "Food | Shares | Meats",
+          "normalized_style": "Other / Specialty",
+          "abv": "",
+          "notes": "Food | Shares | Meats"
+        }
+      ]
+    },
+    {
+      "id": "there-does-not-exist-slo",
+      "name": "There Does Not Exist",
+      "branch": "San Luis Obispo",
+      "region": "SLO",
+      "url": "https://theredoesnotexist.com/",
+      "status": "empty",
+      "last_scraped": "2026-12-08T22:19:24.493640+00:00",
+      "taps": []
+    }
+  ]
+}

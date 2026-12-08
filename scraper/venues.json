@@ -4,7 +4,7 @@
   "venues": [
     {
       "id": "steelcraft-bellflower",
-      "name": "SteelCraft",
+      "name": "SteelCraft (Off Duty Beer + Wine)",
       "branch": "Bellflower",
       "region": "Long Beach",
       "lat": 33.8819,
@@ -12,37 +12,12 @@
       "dog_friendly": true,
       "has_food": true,
       "is_taproom_only": true,
-      "source_type": "custom_html",
-      "url": "https://steelcraftlb.com/bellflower/"
-    },
-    {
-      "id": "lazy-dog-cerritos",
-      "name": "Lazy Dog Restaurant & Bar",
-      "branch": "Cerritos",
-      "region": "Long Beach",
-      "lat": 33.8648,
-      "lng": -118.0919,
-      "dog_friendly": true,
-      "has_food": true,
-      "is_taproom_only": true,
-      "source_type": "custom_html",
-      "url": "https://www.lazydogrestaurants.com/locations/cerritos-ca"
-    },
-    {
-      "id": "ambitious-ales-lb",
-      "name": "Ambitious Ales",
-      "branch": "Bixby Knolls",
-      "region": "Long Beach",
-      "lat": 33.8322,
-      "lng": -118.1851,
-      "dog_friendly": true,
-      "has_food": false,
       "source_type": "untappd",
-      "url": "https://ambitiousales.com/"
+      "url": "https://untappd.com/v/off-duty-beer-wine-bellflower/10569333"
     },
     {
       "id": "steelcraft-lb",
-      "name": "SteelCraft",
+      "name": "SteelCraft (Off Duty Beer + Wine)",
       "branch": "Long Beach",
       "region": "Long Beach",
       "lat": 33.8266,
@@ -50,56 +25,8 @@
       "dog_friendly": true,
       "has_food": true,
       "is_taproom_only": true,
-      "source_type": "custom_html",
-      "url": "https://steelcraftlb.com/long-beach/"
-    },
-    {
-      "id": "beachwood-bixby",
-      "name": "Beachwood Blendery & Taproom",
-      "branch": "Bixby Knolls",
-      "region": "Long Beach",
-      "lat": 33.8235,
-      "lng": -118.1893,
-      "dog_friendly": true,
-      "has_food": false,
-      "source_type": "custom_html",
-      "url": "https://beachwoodbrewing.com/"
-    },
-    {
-      "id": "ten-mile-signal-hill",
-      "name": "Ten Mile Brewing",
-      "branch": "Signal Hill",
-      "region": "Long Beach",
-      "lat": 33.7905,
-      "lng": -118.1774,
-      "dog_friendly": true,
-      "has_food": false,
-      "source_type": "custom_html",
-      "url": "https://www.tenmilebrewing.com/"
-    },
-    {
-      "id": "beer-lab-wrigley",
-      "name": "Long Beach Beer Lab",
-      "branch": "Wrigley",
-      "region": "Long Beach",
-      "lat": 33.8045,
-      "lng": -118.1982,
-      "dog_friendly": true,
-      "has_food": true,
-      "source_type": "custom_html",
-      "url": "https://www.longbeachbeerlab.com/"
-    },
-    {
-      "id": "beer-lab-zaferia",
-      "name": "Long Beach Beer Lab",
-      "branch": "Zaferia",
-      "region": "Long Beach",
-      "lat": 33.7826,
-      "lng": -118.1444,
-      "dog_friendly": true,
-      "has_food": true,
-      "source_type": "custom_html",
-      "url": "https://www.longbeachbeerlab.com/"
+      "source_type": "untappd",
+      "url": "https://untappd.com/v/off-duty-beer-wine-long-beach/13787205"
     },
     {
       "id": "everywhere-lb",
@@ -110,20 +37,8 @@
       "lng": -118.1712,
       "dog_friendly": true,
       "has_food": false,
-      "source_type": "custom_html",
-      "url": "https://everywherebeer.com/"
-    },
-    {
-      "id": "ism-brewing-lb",
-      "name": "ISM Brewing & Kitchen",
-      "branch": "Downtown Long Beach",
-      "region": "Long Beach",
-      "lat": 33.7697,
-      "lng": -118.1912,
-      "dog_friendly": true,
-      "has_food": true,
-      "source_type": "custom_html",
-      "url": "https://www.ismbrewing.com/"
+      "source_type": "untappd",
+      "url": "https://untappd.com/v/everywhere-lbc/13907395"
     },
     {
       "id": "bottlecraft-lb",
@@ -136,7 +51,43 @@
       "has_food": false,
       "is_taproom_only": true,
       "source_type": "untappd",
-      "url": "https://bottlecraft.com/pages/long-beach"
+      "url": "https://untappd.com/v/bottlecraft/8663570"
+    },
+    {
+      "id": "beer-lab-wrigley",
+      "name": "Long Beach Beer Lab",
+      "branch": "Wrigley",
+      "region": "Long Beach",
+      "lat": 33.8045,
+      "lng": -118.1982,
+      "dog_friendly": true,
+      "has_food": true,
+      "source_type": "custom_html",
+      "url": "https://www.lbbeer.com/on-tap"
+    },
+    {
+      "id": "beer-lab-zaferia",
+      "name": "Long Beach Beer Lab",
+      "branch": "Zaferia",
+      "region": "Long Beach",
+      "lat": 33.7826,
+      "lng": -118.1444,
+      "dog_friendly": true,
+      "has_food": true,
+      "source_type": "custom_html",
+      "url": "https://www.lbbeer.com/on-tap"
+    },
+    {
+      "id": "ism-brewing-lb",
+      "name": "ISM Brewing & Kitchen",
+      "branch": "Downtown Long Beach",
+      "region": "Long Beach",
+      "lat": 33.7697,
+      "lng": -118.1912,
+      "dog_friendly": true,
+      "has_food": true,
+      "source_type": "custom_html",
+      "url": "https://www.ism.beer/menus"
     },
     {
       "id": "ballast-point-lb",
@@ -148,7 +99,7 @@
       "dog_friendly": true,
       "has_food": true,
       "source_type": "custom_html",
-      "url": "https://ballastpoint.com/location/long-beach/"
+      "url": "https://ballastpoint.com/location/longbeach/"
     },
     {
       "id": "smog-city-torrance",

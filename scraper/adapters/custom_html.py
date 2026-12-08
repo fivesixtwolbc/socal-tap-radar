@@ -11,13 +11,12 @@ def scrape_custom_html(venue: dict) -> List[TapItem]:
     taps: List[TapItem] = []
 
     selector = venue.get("selector") or (
-        "article[class*='beer'], div[class*='beer-item'], div[class*='tap-item'], "
-        "li[class*='beer'], tr[class*='tap'], .taplist-item, .beer-card"
+        ".menu-item, .beer-item, .tap-item, .taplist-item, .beer-card, "
+        "[class*='beer-'], [class*='tap-'], .sqs-block-content li"
     )
     candidates = soup.select(selector)
 
     for el in candidates:
-        # Skip header/footer navigation containers
         if el.find_parent(["nav", "header", "footer"]):
             continue
 
@@ -31,6 +30,10 @@ def scrape_custom_html(venue: dict) -> List[TapItem]:
 
         rest = " | ".join(lines[1:5])
         abv = extract_abv(rest)
+
+        # Require either a style/ABV signal or explicit custom selector to avoid stray page copy
+        if not venue.get("selector") and abv is None and len(lines) < 2:
+            continue
 
         taps.append(
             TapItem(

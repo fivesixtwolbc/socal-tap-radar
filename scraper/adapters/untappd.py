@@ -10,19 +10,20 @@ def scrape_untappd(venue: dict) -> List[TapItem]:
     soup = BeautifulSoup(html, "html.parser")
     taps: List[TapItem] = []
 
-    # Untappd Business web embeds & menu containers
-    items = soup.select(".beer-info, .menu-item-details, [data-beer-id], .untappd-menu-item")
+    # Untappd Verified Venue menu rows + embedded menu widgets
+    items = soup.select(".menu-section-list li, .beer-details, .menu-item-details, [data-beer-id]")
     for el in items:
-        name_el = el.select_one(".beer-name, h4, h3, a[href*='/b/']")
-        beer_name = name_el.get_text(" ", strip=True) if name_el else ""
-        beer_name = re.sub(r"^\d+\.\s*", "", beer_name).strip()
+        name_el = el.select_one("h5 a, .beer-name a, .beer-name, h4 a, h4")
+        if not name_el:
+            continue
 
+        beer_name = re.sub(r"^\d+\.\s*", "", name_el.get_text(" ", strip=True)).strip()
         if not beer_name or is_noise_item(beer_name):
             continue
 
-        style_el = el.select_one(".beer-style, .style")
-        brewery_el = el.select_one(".brewery, .beer-brewery")
-        desc_el = el.select_one(".beer-description, .description, p")
+        style_el = el.select_one("h5 em, .beer-style, .style")
+        brewery_el = el.select_one("p a[href*='/brewery/'], .brewery, .beer-brewery, span a[href*='/w/']")
+        desc_el = el.select_one(".beer-description, .description, p.desc")
         full_text = el.get_text(" ", strip=True)
 
         raw_style = style_el.get_text(" ", strip=True) if style_el else ""
@@ -30,7 +31,17 @@ def scrape_untappd(venue: dict) -> List[TapItem]:
         notes = desc_el.get_text(" ", strip=True) if desc_el else ""
         abv = extract_abv(full_text)
 
-        is_guest = brewery.lower() not in venue["name"].lower() and venue["name"].lower() not in brewery.lower()
+        # Skip non-beer merch/glassware/cocktails if flagged as Miscellaneous with no ABV
+        if "miscellaneous" in raw_style.lower() and abv is None:
+            continue
+
+        is_guest = (
+            bool(venue.get("is_taproom_only", False))
+            or (
+                brewery.lower() not in venue["name"].lower()
+                and venue["name"].lower() not in brewery.lower()
+            )
+        )
 
         taps.append(
             TapItem(

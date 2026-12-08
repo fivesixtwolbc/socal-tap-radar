@@ -1,37 +1,66 @@
 import re
+from typing import Tuple, List
 
-STYLE_RULES = [
-    ("Stout / Dark", [
-        r"\bstout\b", r"\bporter\b", r"\bimperial stout\b",
-        r"\bbarrel[\s-]?aged\b", r"\bba\b", r"\bschwarzbier\b", r"\bbrown ale\b"
-    ]),
-    ("Pilsner / Lager", [
-        r"\bpils\b", r"\bpilsner\b", r"\bhelles\b", r"\bkolsch\b", r"\bkölsch\b",
-        r"\blager\b", r"\brice lager\b", r"\bmexican lager\b", r"\bczech\b", r"\bvienna\b"
-    ]),
-    ("Sour / Wild", [
-        r"\bsour\b", r"\bgose\b", r"\bberliner\b", r"\blambic\b",
-        r"\bwild\b", r"\bsaison\b", r"\bfarmhouse\b", r"\bfruited\b"
-    ]),
-    ("Hazy", [
-        r"\bhazy\b", r"\bneipa\b", r"\bnew england\b", r"\bjuicy\b",
-        r"\bddh\b", r"\bdouble dry[\s-]?hopped\b"
-    ]),
-    ("WCIPA", [
-        r"\bwest coast\b", r"\bwcipa\b", r"\bwc ipa\b", r"\bdank\b",
-        r"\bpine\b", r"\bclear ipa\b", r"\bamerican ipa\b", r"\bipa\b", r"\bpale ale\b"
-    ]),
-]
+NAV_NOISE = {
+    "home", "menu", "to-go", "events", "food", "about", "contact", "jobs",
+    "locations", "beer on tap", "merch", "gift cards", "shop", "cart", "login"
+}
 
 
-def normalize_style(raw_style: str | None, notes: str | None = None) -> str:
+def is_noise_item(beer_name: str) -> bool:
+    clean = beer_name.strip().lower()
+    if len(clean) < 2 or len(clean) > 85:
+        return True
+    if clean in NAV_NOISE:
+        return True
+    if clean.startswith("let me tell you") or clean.endswith("..."):
+        return True
+    return False
+
+
+def extract_abv(text: str | None) -> float | None:
+    if not text:
+        return None
+    match = re.search(r"(\d{1,2}(?:\.\d{1,2})?)\s*%", text)
+    if not match:
+        return None
+    val = float(match.group(1))
+    return val if 0.0 < val <= 25.0 else None
+
+
+def classify_beer(raw_style: str | None, notes: str | None = None, abv: float | None = None) -> Tuple[str, List[str]]:
     combined = f"{raw_style or ''} {notes or ''}".lower()
-    has_hazy_signal = bool(re.search(r"\bhazy\b|\bneipa\b|\bnew england\b|\bjuicy\b", combined))
+    tags: List[str] = []
 
-    for category, patterns in STYLE_RULES:
-        if category == "WCIPA" and has_hazy_signal:
-            continue
-        if any(re.search(pat, combined) for pat in patterns):
-            return category
+    is_hazy = bool(re.search(r"\bhazy\b|\bneipa\b|\bnew england\b|\bjuicy\b|\bddh\b", combined))
+    is_wc = bool(re.search(r"\bwest coast\b|\bwcipa\b|\bwc ipa\b|\bclear ipa\b|\bamerican ipa\b|\bdank\b|\bpine\b", combined))
+    is_generic_ipa = bool(re.search(r"\bipa\b|\bpale ale\b|\bdipa\b|\btipa\b", combined))
+    is_lager = bool(re.search(r"\bpils\b|\bpilsner\b|\bhelles\b|\bkolsch\b|\bkölsch\b|\blager\b|\brice lager\b|\bmexican lager\b|\bczech\b|\bvienna\b|\bblonde\b", combined))
+    is_sour = bool(re.search(r"\bsour\b|\bgose\b|\bberliner\b|\blambic\b|\bwild\b|\bsaison\b|\bfarmhouse\b|\bfruited\b", combined))
+    is_dark = bool(re.search(r"\bstout\b|\bporter\b|\bimperial stout\b|\bbarrel[\s-]?aged\b|\bba\b|\bschwarzbier\b|\bbrown ale\b|\bbarleywine\b|\bamber\b|\bred ale\b", combined))
 
-    return "Other / Specialty"
+    if is_hazy:
+        tags.extend(["Hazy", "Hoppy"])
+    elif is_wc or is_generic_ipa:
+        tags.extend(["WCIPA", "Hoppy"])
+
+    if is_lager:
+        tags.extend(["Pilsner / Lager", "Light & Crispy"])
+
+    if is_sour:
+        tags.append("Sour / Wild")
+
+    if is_dark:
+        tags.append("Stout / Dark")
+        is_heavy_dark = (abv is not None and abv >= 8.0) or bool(
+            re.search(r"\bimperial\b|\bbarrel\b|\bba\b|\bbarleywine\b|\bpastry\b", combined)
+        )
+        tags.append("Dark & Heavy" if is_heavy_dark else "Dark & Malty")
+
+    # Deduplicate preserving order
+    unique_tags = list(dict.fromkeys(tags))
+    primary = unique_tags[0] if unique_tags else "Other / Specialty"
+    if not unique_tags:
+        unique_tags = ["Other / Specialty"]
+
+    return primary, unique_tags

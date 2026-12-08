@@ -11,8 +11,8 @@ def scrape_custom_html(venue: dict) -> List[TapItem]:
     taps: List[TapItem] = []
 
     selector = venue.get("selector") or (
-        ".menu-item, .beer-item, .tap-item, .taplist-item, .beer-card, "
-        "[class*='beer-'], [class*='tap-'], .sqs-block-content li"
+        "li, tr, .menu-item, .beer-item, .tap-item, .taplist-item, "
+        ".beer-card, [class*='beer'], [class*='tap'], p, h4, h5"
     )
     candidates = soup.select(selector)
 
@@ -29,9 +29,9 @@ def scrape_custom_html(venue: dict) -> List[TapItem]:
             continue
 
         rest = " | ".join(lines[1:5])
-        abv = extract_abv(rest)
+        abv = extract_abv(" ".join(lines[:5]))
 
-        # Require either a style/ABV signal or explicit custom selector to avoid stray page copy
+        # Keep items that show an ABV or have style/description metadata
         if not venue.get("selector") and abv is None and len(lines) < 2:
             continue
 

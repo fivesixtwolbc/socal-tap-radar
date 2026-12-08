@@ -1,6 +1,8 @@
+import re
 from typing import List
 from bs4 import BeautifulSoup
 from .base import TapItem, fetch_html
+from normalizer import is_noise_item, extract_abv
 
 
 def scrape_custom_html(venue: dict) -> List[TapItem]:
@@ -8,22 +10,36 @@ def scrape_custom_html(venue: dict) -> List[TapItem]:
     soup = BeautifulSoup(html, "html.parser")
     taps: List[TapItem] = []
 
-    candidates = soup.select("[class*='beer'], [class*='tap'], [class*='menu-item']")
+    selector = venue.get("selector") or (
+        "article[class*='beer'], div[class*='beer-item'], div[class*='tap-item'], "
+        "li[class*='beer'], tr[class*='tap'], .taplist-item, .beer-card"
+    )
+    candidates = soup.select(selector)
+
     for el in candidates:
-        text_lines = [line.strip() for line in el.get_text("\n").splitlines() if line.strip()]
-        if not text_lines:
-            continue
-        beer_name = text_lines[0]
-        if len(beer_name) < 2 or len(beer_name) > 90:
+        # Skip header/footer navigation containers
+        if el.find_parent(["nav", "header", "footer"]):
             continue
 
-        joined = " | ".join(text_lines[1:4])
+        lines = [line.strip() for line in el.get_text("\n").splitlines() if line.strip()]
+        if not lines:
+            continue
+
+        beer_name = re.sub(r"^\d+\.\s*", "", lines[0]).strip()
+        if is_noise_item(beer_name):
+            continue
+
+        rest = " | ".join(lines[1:5])
+        abv = extract_abv(rest)
+
         taps.append(
             TapItem(
                 beer=beer_name,
                 brewery=venue["name"],
-                raw_style=joined,
-                notes=joined,
+                is_guest=bool(venue.get("is_taproom_only", False)),
+                raw_style=lines[1] if len(lines) > 1 else "",
+                abv=abv,
+                notes=rest,
             )
         )
 

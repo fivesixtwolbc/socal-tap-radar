@@ -4,45 +4,66 @@ from bs4 import BeautifulSoup
 from .base import TapItem, fetch_html
 from normalizer import is_noise_item, extract_abv
 
+NON_BEER_KEYWORDS = (
+    "pinot", "cabernet", "chardonnay", "sauvignon", "prosecco", "rosé",
+    "cider", "margarita", "paloma", "coke", "sprite", "lemonade", "root beer", "hop water"
+)
+
 
 def scrape_custom_html(venue: dict) -> List[TapItem]:
     html = fetch_html(venue["url"])
     soup = BeautifulSoup(html, "html.parser")
     taps: List[TapItem] = []
 
-    selector = venue.get("selector") or (
-        "li, tr, .menu-item, .beer-item, .tap-item, .taplist-item, "
-        ".beer-card, [class*='beer'], [class*='tap'], p, h4, h5"
-    )
-    candidates = soup.select(selector)
+    # Remove nav/header/footer noise before scanning
+    for tag in soup.select("nav, header, footer, script, style"):
+        tag.decompose()
 
-    for el in candidates:
-        if el.find_parent(["nav", "header", "footer"]):
+    # Pass 1: Line-by-line ABV anchor scan (handles Square/Toast menus like ISM Brewing)
+    body_lines = [line.strip() for line in soup.get_text("\n").splitlines() if line.strip()]
+    for idx, line in enumerate(body_lines):
+        abv = extract_abv(line)
+        if abv is None:
+            continue
+        if any(bad in line.lower() for bad in NON_BEER_KEYWORDS):
             continue
 
-        lines = [line.strip() for line in el.get_text("\n").splitlines() if line.strip()]
-        if not lines:
+        # Look 1-2 lines above for the beer name (skipping dollar prices like $8.50)
+        beer_name = ""
+        for back in (1, 2):
+            if idx - back >= 0:
+                candidate = re.sub(r"^\d+\.\s*", "", body_lines[idx - back]).strip()
+                if candidate.startswith("$") or is_noise_item(candidate):
+                    continue
+                if any(bad in candidate.lower() for bad in NON_BEER_KEYWORDS):
+                    beer_name = ""
+                    break
+                beer_name = candidate
+                break
+
+        if not beer_name:
             continue
 
-        beer_name = re.sub(r"^\d+\.\s*", "", lines[0]).strip()
-        if is_noise_item(beer_name):
-            continue
+        raw_style = re.sub(r"\d+(?:\.\d+)?\s*%\s*abv", "", line, flags=re.I).strip(" -|•")
+        notes = body_lines[idx + 1] if idx + 1 < len(body_lines) and not body_lines[idx + 1].startswith("$") else ""
 
-        rest = " | ".join(lines[1:5])
-        abv = extract_abv(" ".join(lines[:5]))
-
-        # Keep items that show an ABV or have style/description metadata
-        if not venue.get("selector") and abv is None and len(lines) < 2:
-            continue
+        # Detect "Beer Name by Guest Brewery" pattern (e.g., "Saison Bernice by Sante Adarius")
+        brewery = venue["name"]
+        is_guest = bool(venue.get("is_taproom_only", False))
+        if " by " in beer_name.lower():
+            parts = re.split(r"\s+by\s+", beer_name, maxsplit=1, flags=re.I)
+            beer_name = parts[0].strip()
+            brewery = parts[1].strip()
+            is_guest = True
 
         taps.append(
             TapItem(
                 beer=beer_name,
-                brewery=venue["name"],
-                is_guest=bool(venue.get("is_taproom_only", False)),
-                raw_style=lines[1] if len(lines) > 1 else "",
+                brewery=brewery,
+                is_guest=is_guest,
+                raw_style=raw_style,
                 abv=abv,
-                notes=rest,
+                notes=f"{raw_style} | {notes}".strip(" |"),
             )
         )
 

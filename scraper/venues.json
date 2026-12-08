@@ -40,7 +40,7 @@
       "source_type": "untappd",
       "url": "https://untappd.com/v/everywhere-lbc/13907395"
     },
-    {
+  {
       "id": "bottlecraft-lb",
       "name": "Bottlecraft",
       "branch": "Long Beach",
@@ -50,8 +50,8 @@
       "dog_friendly": true,
       "has_food": false,
       "is_taproom_only": true,
-      "source_type": "untappd",
-      "url": "https://untappd.com/v/bottlecraft/8663570"
+      "source_type": "custom_html",
+      "url": "https://bottlecraft.com/beers-on-tap/"
     },
     {
       "id": "beer-lab-wrigley",
@@ -87,19 +87,7 @@
       "dog_friendly": true,
       "has_food": true,
       "source_type": "custom_html",
-      "url": "https://www.ism.beer/menus"
-    },
-    {
-      "id": "ballast-point-lb",
-      "name": "Ballast Point Brewing",
-      "branch": "Long Beach",
-      "region": "Long Beach",
-      "lat": 33.7513,
-      "lng": -118.1132,
-      "dog_friendly": true,
-      "has_food": true,
-      "source_type": "custom_html",
-      "url": "https://ballastpoint.com/location/longbeach/"
+      "url": "https://ism.beer/drink-menu"
     },
     {
       "id": "smog-city-torrance",

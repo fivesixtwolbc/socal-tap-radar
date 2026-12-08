@@ -50,8 +50,8 @@
       "dog_friendly": true,
       "has_food": false,
       "is_taproom_only": true,
-      "source_type": "custom_html",
-      "url": "https://bottlecraft.com/beers-on-tap/"
+      "source_type": "taphunter",
+      "url": "https://www.taphunter.com/location/bottlecraft-long-beach/6023723264114688"
     },
     {
       "id": "beer-lab-wrigley",
@@ -62,8 +62,8 @@
       "lng": -118.1982,
       "dog_friendly": true,
       "has_food": true,
-      "source_type": "custom_html",
-      "url": "https://www.lbbeer.com/on-tap"
+      "source_type": "taphunter",
+      "url": "https://www.taphunter.com/location/long-beach-beer-lab/5145720546525184"
     },
     {
       "id": "beer-lab-zaferia",
@@ -74,8 +74,8 @@
       "lng": -118.1444,
       "dog_friendly": true,
       "has_food": true,
-      "source_type": "custom_html",
-      "url": "https://www.lbbeer.com/on-tap"
+      "source_type": "taphunter",
+      "url": "https://www.taphunter.com/location/long-beach-beer-lab/5145720546525184"
     },
     {
       "id": "ism-brewing-lb",

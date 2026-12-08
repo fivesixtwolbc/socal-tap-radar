@@ -27,6 +27,9 @@ def run_adapter(venue: dict):
     if source_type == "untappd":
         taps = scrape_untappd(venue)
         return taps if taps else scrape_custom_html(venue)
+    if source_type == "taphunter":
+        taps = scrape_taphunter(venue)
+        return taps if taps else scrape_custom_html(venue)
     return scrape_custom_html(venue)
 
 

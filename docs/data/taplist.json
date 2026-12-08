@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-08T23:21:25.926758+00:00",
+  "last_updated": "2026-12-08T23:29:31.578553+00:00",
   "venues": [
     {
       "id": "steelcraft-bellflower",
-      "name": "SteelCraft",
+      "name": "SteelCraft (Off Duty Beer + Wine)",
       "branch": "Bellflower",
       "region": "Long Beach",
       "lat": 33.8819,
@@ -11,44 +11,264 @@
       "dog_friendly": true,
       "has_food": true,
       "maps_url": "",
-      "url": "https://steelcraftlb.com/bellflower/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
-      "taps": []
-    },
-    {
-      "id": "lazy-dog-cerritos",
-      "name": "Lazy Dog Restaurant & Bar",
-      "branch": "Cerritos",
-      "region": "Long Beach",
-      "lat": 33.8648,
-      "lng": -118.0919,
-      "dog_friendly": true,
-      "has_food": true,
-      "maps_url": "",
-      "url": "https://www.lazydogrestaurants.com/locations/cerritos-ca",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
-      "taps": []
-    },
-    {
-      "id": "ambitious-ales-lb",
-      "name": "Ambitious Ales",
-      "branch": "Bixby Knolls",
-      "region": "Long Beach",
-      "lat": 33.8322,
-      "lng": -118.1851,
-      "dog_friendly": true,
-      "has_food": false,
-      "maps_url": "",
-      "url": "https://ambitiousales.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
-      "taps": []
+      "url": "https://untappd.com/v/off-duty-beer-wine-bellflower/10569333",
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "taps": [
+        {
+          "beer": "Donna\u2019s Pickle Beer",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Dill Pickle Golden Lager",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 4.4,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "* Sonrisa \ud83c\udf7a",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Mexican-style Lager",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 4.2,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Nani?!",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Japanese Rice Lager",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "* Pretty Pretty Pils",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Pilsner",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.0,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "* Current Joy \ud83c\udf7a",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Blonde Ale",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.1,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "* Sch\u00f6ner Tag \ud83c\udf7a",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Hefeweizen",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "BuckWit Belgian Witbier",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Gluten Free Witbier",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "* Paulaner Oktoberfest M\u00e4rzen \ud83c\udf7a",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "M\u00e4rzen (German Amber Lager)",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy",
+            "Stout / Dark",
+            "Dark & Malty"
+          ],
+          "abv": 5.8,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "* Today's Special Extra Citra",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Hazy Pale Ale",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 5.5,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "* Mutual Hoppyness \u00b7 Collab Firestone Walker",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "West Coast IPA",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "* Eclipsing Echoes \u00b7 Collab ISM",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "West Coast DIPA",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": 8.8,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "* Pulp",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Hazy IPA",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 6.9,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "* Orbital Juice",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Hazy IPA",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.5,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "* Juice Box: Blackberry Sour",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Blackberry, Raspberry, Lime Zest",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 4.5,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "* 12 Days of Christmas Ale (2026)",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "French Oak Fermented Belgian Dubbel Ale",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 7.1,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Partridge In A Pear Tree (2026)",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Belgian Quadrupel w/ Spices",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 11.3,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "* 2AM Bike Ride \u00b7 Nitro",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Stout \u00b7 Dark Horse Coffee & Vanilla Bean",
+          "normalized_style": "Stout / Dark",
+          "style_tags": [
+            "Stout / Dark",
+            "Dark & Malty"
+          ],
+          "abv": 5.0,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Big Easy Baptist",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Imperial Whiskey BA Stout",
+          "normalized_style": "Stout / Dark",
+          "style_tags": [
+            "Stout / Dark",
+            "Dark & Heavy"
+          ],
+          "abv": 12.9,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
       "id": "steelcraft-lb",
-      "name": "SteelCraft",
+      "name": "SteelCraft (Off Duty Beer + Wine)",
       "branch": "Long Beach",
       "region": "Long Beach",
       "lat": 33.8266,
@@ -56,39 +276,509 @@
       "dog_friendly": true,
       "has_food": true,
       "maps_url": "",
-      "url": "https://steelcraftlb.com/long-beach/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
-      "taps": []
+      "url": "https://untappd.com/v/off-duty-beer-wine-long-beach/13787205",
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "taps": [
+        {
+          "beer": "Tristeza",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "German Pilsner",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "City Pop",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Lager - Japanese Rice",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Trademark Blonde",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Blonde Ale",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.0,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Otai Tropical Wheat Beer \ud83c\udf3a",
+          "brewery": "Otai Beer Co",
+          "is_guest": true,
+          "raw_style": "Fruited Wheat Beer",
+          "normalized_style": "Sour / Wild",
+          "style_tags": [
+            "Sour / Wild"
+          ],
+          "abv": 6.0,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Moon River",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Wheat Beer - Hefeweizen",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.6,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Las Palmas",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Pale Ale",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": 5.8,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Can We Be Friends?",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "WC IPA",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": 6.4,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Audible Visions",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "WC IPA",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": 6.6,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Stimpack",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "WC IPA",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": 6.5,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Hops Are Plants",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "WC IPA",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Christmas Tree Lot\ud83c\udf84",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "North Pole IPA",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Luminous Plasma",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Hazy IPA",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 6.6,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "New Vegas Dream",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Hazy  Creamsicle IPA",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 6.7,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Year 10 Hazy IPA",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Hazy IPA",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 6.8,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Mount Haze",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Hazy IPA",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Harland Negra",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Dark Lager",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Radberry",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Fruited Berry Sour",
+          "normalized_style": "Sour / Wild",
+          "style_tags": [
+            "Sour / Wild"
+          ],
+          "abv": 4.0,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Cali Sun Seltzer",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Capri Sun Hard Seltzer",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
-      "id": "beachwood-bixby",
-      "name": "Beachwood Blendery & Taproom",
-      "branch": "Bixby Knolls",
+      "id": "everywhere-lb",
+      "name": "Everywhere Beer Co.",
+      "branch": "Long Beach",
       "region": "Long Beach",
-      "lat": 33.8235,
-      "lng": -118.1893,
+      "lat": 33.7717,
+      "lng": -118.1712,
       "dog_friendly": true,
       "has_food": false,
       "maps_url": "",
-      "url": "https://beachwoodbrewing.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
-      "taps": []
+      "url": "https://untappd.com/v/everywhere-lbc/13907395",
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "taps": [
+        {
+          "beer": "beautiful something",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "Lager - Helles",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "deep breaths",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "Lager - Sv\u011btl\u00e9 (Czech Pale)",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 4.6,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "everyone",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "K\u00f6lsch",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "familiarity",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "M\u00e4rzen",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.4,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "a gentle drift",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "IPA - Triple New England / Hazy",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 10.0,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "all five senses",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "IPA - Imperial / Double New England / Hazy",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 8.5,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "everything always",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "IPA - American",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": 6.3,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "joyful intuition",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "IPA - New England / Hazy",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 6.5,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "of the earth",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "Pilsner - Other",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.8,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "shifting shapes",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "IPA - New England / Hazy",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.1,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "the shape of light",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "IPA - American",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": 6.8,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "yelling at clouds",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "IPA - New England / Hazy",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 6.6,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "jamaica lemonade",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "Hard Seltzer",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "passion fruit orange guava",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "Hard Seltzer",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "yum!",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "Hard Seltzer",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 7.5,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "is doubt an emotion?",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "Barleywine - Other",
+          "normalized_style": "Stout / Dark",
+          "style_tags": [
+            "Stout / Dark",
+            "Dark & Heavy"
+          ],
+          "abv": 12.1,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        }
+      ]
     },
     {
-      "id": "ten-mile-signal-hill",
-      "name": "Ten Mile Brewing",
-      "branch": "Signal Hill",
+      "id": "bottlecraft-lb",
+      "name": "Bottlecraft",
+      "branch": "Long Beach",
       "region": "Long Beach",
-      "lat": 33.7905,
-      "lng": -118.1774,
+      "lat": 33.7689,
+      "lng": -118.1869,
       "dog_friendly": true,
       "has_food": false,
       "maps_url": "",
-      "url": "https://www.tenmilebrewing.com/",
+      "url": "https://untappd.com/v/bottlecraft/8663570",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -101,11 +791,10 @@
       "dog_friendly": true,
       "has_food": true,
       "maps_url": "",
-      "url": "https://www.longbeachbeerlab.com/",
-      "status": "error",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
-      "taps": [],
-      "last_error": "HTTPSConnectionPool(host='www.longbeachbeerlab.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.longb"
+      "url": "https://www.lbbeer.com/on-tap",
+      "status": "empty",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "taps": []
     },
     {
       "id": "beer-lab-zaferia",
@@ -117,25 +806,9 @@
       "dog_friendly": true,
       "has_food": true,
       "maps_url": "",
-      "url": "https://www.longbeachbeerlab.com/",
-      "status": "error",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
-      "taps": [],
-      "last_error": "HTTPSConnectionPool(host='www.longbeachbeerlab.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.longb"
-    },
-    {
-      "id": "everywhere-lb",
-      "name": "Everywhere Beer Co.",
-      "branch": "Long Beach",
-      "region": "Long Beach",
-      "lat": 33.7717,
-      "lng": -118.1712,
-      "dog_friendly": true,
-      "has_food": false,
-      "maps_url": "",
-      "url": "https://everywherebeer.com/",
+      "url": "https://www.lbbeer.com/on-tap",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -148,25 +821,9 @@
       "dog_friendly": true,
       "has_food": true,
       "maps_url": "",
-      "url": "https://www.ismbrewing.com/",
-      "status": "error",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
-      "taps": [],
-      "last_error": "HTTPSConnectionPool(host='www.ismbrewing.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.ismbrewing."
-    },
-    {
-      "id": "bottlecraft-lb",
-      "name": "Bottlecraft",
-      "branch": "Long Beach",
-      "region": "Long Beach",
-      "lat": 33.7689,
-      "lng": -118.1869,
-      "dog_friendly": true,
-      "has_food": false,
-      "maps_url": "",
-      "url": "https://bottlecraft.com/pages/long-beach",
+      "url": "https://www.ism.beer/menus",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -179,11 +836,10 @@
       "dog_friendly": true,
       "has_food": true,
       "maps_url": "",
-      "url": "https://ballastpoint.com/location/long-beach/",
-      "status": "error",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
-      "taps": [],
-      "last_error": "404 Client Error: Not Found for url: https://ballastpoint.com/location/long-beach/"
+      "url": "https://ballastpoint.com/location/longbeach/",
+      "status": "empty",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "taps": []
     },
     {
       "id": "smog-city-torrance",
@@ -197,7 +853,7 @@
       "maps_url": "",
       "url": "https://www.smogcitybrewing.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -212,7 +868,7 @@
       "maps_url": "",
       "url": "https://www.farfieldbeer.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -227,7 +883,7 @@
       "maps_url": "",
       "url": "https://steelcraftlb.com/garden-grove/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -242,7 +898,7 @@
       "maps_url": "",
       "url": "https://www.radiantbeer.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -257,7 +913,7 @@
       "maps_url": "",
       "url": "https://www.noblealeworks.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -271,9 +927,23 @@
       "has_food": true,
       "maps_url": "",
       "url": "https://www.windsorbrowns.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "taps": [
+        {
+          "beer": "Sandwiches, Beer and Wine",
+          "brewery": "Windsor Brown's",
+          "is_guest": true,
+          "raw_style": "211 W Center Street Promenade",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": "211 W Center Street Promenade | Anaheim, CA 92805 | info@windsorbrowns.com"
+        }
+      ]
     },
     {
       "id": "everywhere-orange",
@@ -287,7 +957,7 @@
       "maps_url": "",
       "url": "https://everywherebeer.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -302,7 +972,7 @@
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -317,7 +987,7 @@
       "maps_url": "",
       "url": "https://www.hollingsheadsdeli.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -388,7 +1058,7 @@
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -403,7 +1073,7 @@
       "maps_url": "",
       "url": "https://www.riipbeer.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -418,7 +1088,7 @@
       "maps_url": "",
       "url": "https://www.tustinbrewery.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -433,7 +1103,7 @@
       "maps_url": "",
       "url": "https://www.tenmilebrewing.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -448,7 +1118,7 @@
       "maps_url": "",
       "url": "https://brownsoulbrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": [],
       "last_error": "HTTPSConnectionPool(host='brownsoulbrewing.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='brownsoulbrew"
     },
@@ -463,9 +1133,24 @@
       "has_food": false,
       "maps_url": "",
       "url": "https://www.threeweavers.la/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "taps": [
+        {
+          "beer": "New Releases",
+          "brewery": "Three Weavers Brewing Co.",
+          "is_guest": false,
+          "raw_style": "Check out our new seasonal releases \u2013 at our Inglewood tasting room.",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": "Check out our new seasonal releases \u2013 at our Inglewood tasting room. | On Tap | Our Flagship | Expatriate West Coast IPA \u2013 the one that started it all."
+        }
+      ]
     },
     {
       "id": "everywhere-la",
@@ -479,7 +1164,7 @@
       "maps_url": "",
       "url": "https://everywherebeer.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -494,7 +1179,7 @@
       "maps_url": "",
       "url": "https://hpb.la/",
       "status": "error",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": [],
       "last_error": "403 Client Error: Forbidden for url: https://hpb.la/"
     },
@@ -510,9 +1195,9 @@
       "maps_url": "",
       "url": "https://www.mountlowebrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": [],
-      "last_error": "HTTPSConnectionPool(host='www.mountlowebrewing.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_"
+      "last_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
       "id": "hop-secret-monrovia",
@@ -526,7 +1211,7 @@
       "maps_url": "",
       "url": "https://hopsecretbrewing.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -541,7 +1226,7 @@
       "maps_url": "",
       "url": "https://www.alostabrewing.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -556,7 +1241,7 @@
       "maps_url": "",
       "url": "https://www.lawlessbrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": [],
       "last_error": "HTTPSConnectionPool(host='www.lawlessbrewing.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lawless"
     },
@@ -572,7 +1257,7 @@
       "maps_url": "",
       "url": "https://www.enegrenbrewing.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -587,7 +1272,7 @@
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -602,7 +1287,7 @@
       "maps_url": "",
       "url": "https://belchingbeaver.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -617,7 +1302,7 @@
       "maps_url": "",
       "url": "https://www.lostabbey.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -632,7 +1317,7 @@
       "maps_url": "",
       "url": "https://duckfootbeer.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -647,7 +1332,7 @@
       "maps_url": "",
       "url": "https://theredoesnotexist.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -662,7 +1347,7 @@
       "maps_url": "",
       "url": "https://www.liquidgravitybrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": [],
       "last_error": "404 Client Error: Not Found for url: https://www.liquidgravitybrewing.com/"
     },
@@ -678,7 +1363,7 @@
       "maps_url": "",
       "url": "https://www.centralcoastbrewing.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -693,7 +1378,7 @@
       "maps_url": "",
       "url": "https://www.libertinebrewing.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -708,7 +1393,7 @@
       "maps_url": "",
       "url": "https://www.humdingerbrewing.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -723,7 +1408,7 @@
       "maps_url": "",
       "url": "https://www.ancientowlbeergarden.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -738,7 +1423,7 @@
       "maps_url": "",
       "url": "https://www.firestonewalker.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     },
     {
@@ -753,7 +1438,7 @@
       "maps_url": "",
       "url": "https://www.barrelhousebrewing.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:21:25.926758+00:00",
+      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
       "taps": []
     }
   ]

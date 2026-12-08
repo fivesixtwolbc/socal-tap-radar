@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T23:29:31.578553+00:00",
+  "last_updated": "2026-12-08T23:34:43.635954+00:00",
   "venues": [
     {
       "id": "steelcraft-bellflower",
@@ -13,7 +13,7 @@
       "maps_url": "",
       "url": "https://untappd.com/v/off-duty-beer-wine-bellflower/10569333",
       "status": "ok",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": [
         {
           "beer": "Donna\u2019s Pickle Beer",
@@ -278,7 +278,7 @@
       "maps_url": "",
       "url": "https://untappd.com/v/off-duty-beer-wine-long-beach/13787205",
       "status": "ok",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": [
         {
           "beer": "Tristeza",
@@ -542,7 +542,7 @@
       "maps_url": "",
       "url": "https://untappd.com/v/everywhere-lbc/13907395",
       "status": "ok",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": [
         {
           "beer": "beautiful something",
@@ -776,10 +776,50 @@
       "dog_friendly": true,
       "has_food": false,
       "maps_url": "",
-      "url": "https://untappd.com/v/bottlecraft/8663570",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "url": "https://bottlecraft.com/beers-on-tap/",
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "At every Bottlecraft",
+          "brewery": "Bottlecraft",
+          "is_guest": true,
+          "raw_style": "location",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "location | , we feature rotating beers on tap that highlight the classics while also showcasing new brews, small-batch, and hard-to-find beers from around the world."
+        },
+        {
+          "beer": "You can browse each of our location\u2019s draft menus below or by using",
+          "brewery": "Bottlecraft",
+          "is_guest": true,
+          "raw_style": "Taphunter",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Taphunter | ."
+        },
+        {
+          "beer": "\u00a9 2019-2026 Bottlecraft, Inc. All Rights Reserved. |",
+          "brewery": "Bottlecraft",
+          "is_guest": true,
+          "raw_style": "Privacy Policy",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Privacy Policy | | | Terms of Service"
+        }
+      ]
     },
     {
       "id": "beer-lab-wrigley",
@@ -793,7 +833,7 @@
       "maps_url": "",
       "url": "https://www.lbbeer.com/on-tap",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": []
     },
     {
@@ -808,7 +848,7 @@
       "maps_url": "",
       "url": "https://www.lbbeer.com/on-tap",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": []
     },
     {
@@ -821,25 +861,427 @@
       "dog_friendly": true,
       "has_food": true,
       "maps_url": "",
-      "url": "https://www.ism.beer/menus",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
-    },
-    {
-      "id": "ballast-point-lb",
-      "name": "Ballast Point Brewing",
-      "branch": "Long Beach",
-      "region": "Long Beach",
-      "lat": 33.7513,
-      "lng": -118.1132,
-      "dog_friendly": true,
-      "has_food": true,
-      "maps_url": "",
-      "url": "https://ballastpoint.com/location/longbeach/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "url": "https://ism.beer/drink-menu",
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "NZ Pilsner - 5.3% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Tropical | Lemony | Crusher",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.3,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Tropical | Lemony | Crusher"
+        },
+        {
+          "beer": "Pale Ale - 5.3% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Clean | Lemonheads | Clementine",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.3,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Clean | Lemonheads | Clementine"
+        },
+        {
+          "beer": "West Coast IPA - 6.4% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Guava | Nectarine | Citrus",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.4,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Guava | Nectarine | Citrus"
+        },
+        {
+          "beer": "West Coast IPA - 6.6% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Gold Medal - WBC (2026)",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.6,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Gold Medal - WBC (2026) | Triple Sec | Otter Pop | Citrus Peel"
+        },
+        {
+          "beer": "West Coast IPA - 6.7% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Gold Medal - WBC (2024)",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.7,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Gold Medal - WBC (2024) | Orangey | Devil's Lettuce | Starburst"
+        },
+        {
+          "beer": "QDH West Coast IPA - 6.8% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Dilly's Anniversary Beer",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Dilly's Anniversary Beer | Peach Ring | Chenin Blanc | Kush"
+        },
+        {
+          "beer": "West Coast IPA - 6.2% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Pineapple | Resin | Strawberry",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Pineapple | Resin | Strawberry"
+        },
+        {
+          "beer": "2nd Anniversary WC DIPA - 8.2% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Otter Pop | Gewurztraminer | Grapefruit",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 8.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Otter Pop | Gewurztraminer | Grapefruit"
+        },
+        {
+          "beer": "1st Anniversary WC DIPA - 8.6% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Peach | Zest | Keef",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 8.6,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Peach | Zest | Keef"
+        },
+        {
+          "beer": "Double Hoppy Red Ale - 6.9% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Collab w/ Tustin Brewing",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.9,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Collab w/ Tustin Brewing | Assertive | Blackberry | Toffee"
+        },
+        {
+          "beer": "Hard Seltzer - 5% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Flavors Rotate Regularly",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Flavors Rotate Regularly | Crisp | Dry | Fruity"
+        },
+        {
+          "beer": "Blonde Ale - 4.8% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Classic | Clean | Bright",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Classic | Clean | Bright"
+        },
+        {
+          "beer": "NZ Extra Pils - 4.2% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Crusher | Honeysuckle | Lime Leaf",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 4.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Crusher | Honeysuckle | Lime Leaf"
+        },
+        {
+          "beer": "Amber Vienna Lager - 5% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Light | Toast | Dark Fruit",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Light | Toast | Dark Fruit"
+        },
+        {
+          "beer": "Black Lager / Schwarzbier - 5.4% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Crispy | Chocolate | Roast",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.4,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Crispy | Chocolate | Roast"
+        },
+        {
+          "beer": "Belgian-Style Table Beer - 4.2% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Dry | Honeysuckle | Bergamont",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 4.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Dry | Honeysuckle | Bergamont"
+        },
+        {
+          "beer": "Red Ale - 5.6% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Caramel | Dark Fruit | Spice",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.6,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Caramel | Dark Fruit | Spice"
+        },
+        {
+          "beer": "Sour Ale w/ Ube & Passionfruit - 5% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Refreshing | Tart | Tropical",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Refreshing | Tart | Tropical"
+        },
+        {
+          "beer": "Coffee Brown Ale - 5.7% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Gold Medal - WBC (2024)",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.7,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Gold Medal - WBC (2024) | Coffee | Creamy | Cocoa"
+        },
+        {
+          "beer": "BBA Imperial Stout aged on Cacoa",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "& Vanilla - 11.5% abv",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 11.5,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "& Vanilla - 11.5% abv | Oak | Chocolate | Nougat | 2024 Vintage"
+        },
+        {
+          "beer": "Farmhouse Ale - 6.5% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.5,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Hazy IPA - 6% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "West Coast IPA - 6.9% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "collab w/ ISM",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.9,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "collab w/ ISM"
+        },
+        {
+          "beer": "XPA - 4.8% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Collab w/ ISM",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Collab w/ ISM"
+        },
+        {
+          "beer": "by Lone Madrone",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Tannat, Cabernet Sauvignon,",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Tannat, Cabernet Sauvignon, | & Petite Verdot"
+        },
+        {
+          "beer": "by Maker",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Ros\u00e9 of Grenache",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Ros\u00e9 of Grenache"
+        },
+        {
+          "beer": "Semi-Sweet - Orange, Mango, & Guava Cider - 6% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Semi-Sweet - Mixed Berry Cider - 6% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Classic Pre-Prohibition Style Cider - 5.6% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.6,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Agave wine w/ grapefruit juice,",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "lime, a pinch of salt, and",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "lime, a pinch of salt, and | Aqualink bubbly water"
+        },
+        {
+          "beer": "Hard Ginger beer served over ice with a lime - 5% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Sparkling Hop Water - 0.0% abv",
+          "brewery": "ISM Brewing & Kitchen",
+          "is_guest": false,
+          "raw_style": "Citrusy | Bubbly | Crisp",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Citrusy | Bubbly | Crisp"
+        }
+      ]
     },
     {
       "id": "smog-city-torrance",
@@ -853,7 +1295,7 @@
       "maps_url": "",
       "url": "https://www.smogcitybrewing.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": []
     },
     {
@@ -868,7 +1310,7 @@
       "maps_url": "",
       "url": "https://www.farfieldbeer.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": []
     },
     {
@@ -882,9 +1324,36 @@
       "has_food": true,
       "maps_url": "",
       "url": "https://steelcraftlb.com/garden-grove/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "Contact:",
+          "brewery": "SteelCraft",
+          "is_guest": true,
+          "raw_style": "Jennifer Le",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Jennifer Le | 562-304-1414 | jle@howardcdm.com"
+        },
+        {
+          "beer": "LONG BEACH, Calif. (June 15, 2017)",
+          "brewery": "SteelCraft",
+          "is_guest": true,
+          "raw_style": "\u2014A proposal prepared by Howard CDM, construction and development partner with SteelCraft, to build their second SteelCraft location in Downtown Garden Grove passed June 13, 2017 at the Garden Grove City Council meeting. SteelCraft founder, Kim Gros, and Howard CDM president/CEO, Martin Howard, attended Tuesday evening\u2019s meeting to present the final concept to the board. The seven members voted unanimously to proceed with the development.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "\u2014A proposal prepared by Howard CDM, construction and development partner with SteelCraft, to build their second SteelCraft location in Downtown Garden Grove passed June 13, 2017 at the Garden Grove City Council meeting. SteelCraft founder, Kim Gros, and Howard CDM president/CEO, Martin Howard, attended Tuesday evening\u2019s meeting to present the final concept to the board. The seven members voted unanimously to proceed with the development."
+        }
+      ]
     },
     {
       "id": "radiant-anaheim",
@@ -897,9 +1366,153 @@
       "has_food": false,
       "maps_url": "",
       "url": "https://www.radiantbeer.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "Radiant started with a simple mantra:",
+          "brewery": "Radiant Beer Co.",
+          "is_guest": false,
+          "raw_style": "Sending Out Light.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Sending Out Light. | That illuminates the entirety of our business model: a commitment to radiating positivity, fostering community, and creating connections through thoughtful craft beer (and beyond), approachable food, and a bright, sunny atmosphere. We\u2019re here to make craft beer an engaging and accessible experience for all, whether you\u2019re a seasoned connoisseur or just discovering our growing list of experiences and offerings. We hope you\u2019ll come enjoy a little piece of light in Anaheim, California."
+        },
+        {
+          "beer": "Regular Hours:",
+          "brewery": "Radiant Beer Co.",
+          "is_guest": false,
+          "raw_style": "Monday & Tuesday 4 \u2013 9 PM",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Monday & Tuesday 4 \u2013 9 PM | Wednesday & Thursday 12 \u2013 10 PM | Friday 12 \u2013 11 PM | Saturday 11 - 11 PM"
+        },
+        {
+          "beer": "Parking",
+          "brewery": "Radiant Beer Co.",
+          "is_guest": false,
+          "raw_style": "Should you find our onsite parking is full, overflow parking is available after 5P on weekdays and all weekend long at One Day Signs or E-mazing Lights (220 Loara St. warehouse only). Look for our brightly colored Radiant Beer Co. parking signage. Do not park behind gates at our business or other businesses. Please be respectful of our neighbors\u2019 parking areas and time slots. You can also find street parking along N Manchester Ave. Please note we do not monitor or have control over street parking.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Should you find our onsite parking is full, overflow parking is available after 5P on weekdays and all weekend long at One Day Signs or E-mazing Lights (220 Loara St. warehouse only). Look for our brightly colored Radiant Beer Co. parking signage. Do not park behind gates at our business or other businesses. Please be respectful of our neighbors\u2019 parking areas and time slots. You can also find street parking along N Manchester Ave. Please note we do not monitor or have control over street parking."
+        },
+        {
+          "beer": "Radiant Kitchen",
+          "brewery": "Radiant Beer Co.",
+          "is_guest": false,
+          "raw_style": "is now operating 7 days a week to provide pizzas, salads, sandwiches, and apps to our tasting room (with frequent exciting specials!)\u00a0We are also now open for Lunch",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "is now operating 7 days a week to provide pizzas, salads, sandwiches, and apps to our tasting room (with frequent exciting specials!)\u00a0We are also now open for Lunch | Wednesday \u2013 Sunday!"
+        },
+        {
+          "beer": "Check out our",
+          "brewery": "Radiant Beer Co.",
+          "is_guest": false,
+          "raw_style": "event calendar",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "event calendar | to see our full list of events. Interested in private events? Learn more or book your event | here | ."
+        },
+        {
+          "beer": "Radiant Red Rays Tee",
+          "brewery": "Radiant Beer Co.",
+          "is_guest": false,
+          "raw_style": "Radiant Red Rays Tee",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Radiant Red Rays Tee | Regular price | $30.00 | Regular price"
+        },
+        {
+          "beer": "Hot Pizza Tee",
+          "brewery": "Radiant Beer Co.",
+          "is_guest": false,
+          "raw_style": "Hot Pizza Tee",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Hot Pizza Tee | Regular price | $25.00 | Regular price"
+        },
+        {
+          "beer": "Radiant Logo Gray Hoodie",
+          "brewery": "Radiant Beer Co.",
+          "is_guest": false,
+          "raw_style": "Radiant Logo Gray Hoodie",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Radiant Logo Gray Hoodie | Regular price | $45.00 | Regular price"
+        },
+        {
+          "beer": "Radiant Patch Trucker Hat",
+          "brewery": "Radiant Beer Co.",
+          "is_guest": false,
+          "raw_style": "Radiant Patch Trucker Hat",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Radiant Patch Trucker Hat | Regular price | $30.00 | Regular price"
+        },
+        {
+          "beer": "Sunny Halloween Tee",
+          "brewery": "Radiant Beer Co.",
+          "is_guest": false,
+          "raw_style": "Sunny Halloween Tee",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Sunny Halloween Tee | Regular price | $30.00 | Regular price"
+        },
+        {
+          "beer": "Checkered Sunny Hat",
+          "brewery": "Radiant Beer Co.",
+          "is_guest": false,
+          "raw_style": "Checkered Sunny Hat",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Checkered Sunny Hat | Regular price | $30.00 | Regular price"
+        }
+      ]
     },
     {
       "id": "noble-ale-works-anaheim",
@@ -913,7 +1526,7 @@
       "maps_url": "",
       "url": "https://www.noblealeworks.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": []
     },
     {
@@ -928,7 +1541,7 @@
       "maps_url": "",
       "url": "https://www.windsorbrowns.com/",
       "status": "ok",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": [
         {
           "beer": "Sandwiches, Beer and Wine",
@@ -956,9 +1569,328 @@
       "has_food": false,
       "maps_url": "",
       "url": "https://everywherebeer.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "orange taproom",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "open daily from 11am to 10pm",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "open daily from 11am to 10pm | 1501 w. orangewood ave., orange ca 92868 | visit everywhere oc"
+        },
+        {
+          "beer": "long beach taproom",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "open daily from 11am to 10pm",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "open daily from 11am to 10pm | 2122 e. 4th st., long beach ca 90814 | visit everywhere lbc"
+        },
+        {
+          "beer": "los angeles taproom",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "open daily //\u00a011a to 8p mon\u2013thu / 11a to 11p fri / 9a to 11p sat / 9a to 10p sun",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "open daily //\u00a011a to 8p mon\u2013thu / 11a to 11p fri / 9a to 11p sat / 9a to 10p sun | 800 n alameda st., los angeles ca 90012 | visit everywhere la"
+        },
+        {
+          "beer": "pdx taproom",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "open daily // 2 to 8p mon\u2013thu / 11a to 10p fri\u2013sat / 11a to 8p sun",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "open daily // 2 to 8p mon\u2013thu / 11a to 10p fri\u2013sat / 11a to 8p sun | 920a se caruthers st., portland or 97214 | visit everywhere pdx"
+        },
+        {
+          "beer": "a gentle drift",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "a gentle drift",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 10.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "a gentle drift | ddh hazy india pale ale | $28.00 | abv 10.0%"
+        },
+        {
+          "beer": "abv 10.0%",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 10.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "all five senses (pure project collab)",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "all five senses (pure project collab)",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 8.5,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "all five senses (pure project collab) | hazy double india pale ale | $22.00 | abv 8.5%"
+        },
+        {
+          "beer": "abv 8.5%",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 8.5,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "beautiful something",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "beautiful something",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "beautiful something | helles lager | $16.00 | abv 4.8%"
+        },
+        {
+          "beer": "abv 4.8%",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "branching out",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "branching out",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.6,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "branching out | modern pilsner | $18.00 | abv 5.6%"
+        },
+        {
+          "beer": "abv 5.6%",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.6,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "clarity",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "clarity",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": 6.6,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "clarity | west coast india pale ale | $20.00 | abv 6.6%"
+        },
+        {
+          "beer": "abv 6.6%",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.6,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "deep breaths",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "deep breaths",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 4.6,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "deep breaths | czech premium pale lager | $16.00 | abv 4.6%"
+        },
+        {
+          "beer": "abv 4.6%",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 4.6,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "varsity pennant",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "varsity pennant",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "varsity pennant | $15.00 | Variant | Default Title"
+        },
+        {
+          "beer": "los angeles is everywhere crop shirt",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "los angeles is everywhere crop shirt",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "los angeles is everywhere crop shirt | $40.00 | Variant | S"
+        },
+        {
+          "beer": "long beach is everywhere crop shirt",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "long beach is everywhere crop shirt",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "long beach is everywhere crop shirt | $40.00 | Variant | S"
+        },
+        {
+          "beer": "portland is everywhere crop shirt",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "portland is everywhere crop shirt",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "portland is everywhere crop shirt | $40.00 | Variant | XS"
+        },
+        {
+          "beer": "orange is everywhere crop shirt",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "orange is everywhere crop shirt",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "orange is everywhere crop shirt | $40.00 | Variant | XS"
+        },
+        {
+          "beer": "los angeles is everywhere shirt",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "los angeles is everywhere shirt",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "los angeles is everywhere shirt | $40.00 | Variant | XS"
+        },
+        {
+          "beer": "long beach is everywhere shirt",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "long beach is everywhere shirt",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "long beach is everywhere shirt | $40.00 | Variant | XS"
+        },
+        {
+          "beer": "portland is everywhere shirt",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "portland is everywhere shirt",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "portland is everywhere shirt | $40.00 | Variant | XS"
+        }
+      ]
     },
     {
       "id": "green-cheek-orange",
@@ -971,9 +1903,369 @@
       "has_food": true,
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "Give us a Call!",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "We\u2019re Probably Hanging Out",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "We\u2019re Probably Hanging Out | 714-760-4995"
+        },
+        {
+          "beer": "11",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "am",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "am | -10 | pm"
+        },
+        {
+          "beer": "Lavy Lemonade",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Spiked Sparkling Lemon Water w/ Lavender and a Kiss of Sweetness",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A Spiked Sparkling Lemon Water w/ Lavender and a Kiss of Sweetness | 5.0% ABV - $15 / | 4pk"
+        },
+        {
+          "beer": "Pierre's Paloma",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Fizzy Paloma-Style Hard Seltzer",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Fizzy Paloma-Style Hard Seltzer | 6.0% ABV - $15 / | 4pk"
+        },
+        {
+          "beer": "Cheeky's Chai",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Chai Spiced Hard Seltzer Served w/ Ice & Whip Cream",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 8.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A Chai Spiced Hard Seltzer Served w/ Ice & Whip Cream | 8.0% ABV - $16 / | 4pk"
+        },
+        {
+          "beer": "Bier",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Helles-Style Lager",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Helles-Style Lager | 5.2% ABV - $16 / | 4pk"
+        },
+        {
+          "beer": "Graciousness",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Italian Inspired Pils w/ Washington Hallertau & California Barley",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Italian Inspired Pils w/ Washington Hallertau & California Barley | 5.2% ABV - $16 / | 4pk"
+        },
+        {
+          "beer": "Share the Vision",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 5.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion | 5.8% ABV - $17 / | 4pk"
+        },
+        {
+          "beer": "Member Manilita",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "West Coast IPA w/ Mosaic & Manalita",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "West Coast IPA w/ Mosaic & Manalita | 7.0% ABV - $17 / | 4pk"
+        },
+        {
+          "beer": "Library of Unknowns",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH West Coast IPA w/ Mosaic, Mosaic Cryo, Nectaron Cryo & Simcoe",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "DDH West Coast IPA w/ Mosaic, Mosaic Cryo, Nectaron Cryo & Simcoe | 7.2% ABV - $19 / | 4pk"
+        },
+        {
+          "beer": "Flooding the Receptors",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH Hazy IPA w/ Taiheke & Citra",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 6.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "DDH Hazy IPA w/ Taiheke & Citra | 6.8% ABV - $21 / | 4pk"
+        },
+        {
+          "beer": "Float Like Leaves",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH Hazy IPA w/ Simcoe, Motueka & Southern Cross",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "DDH Hazy IPA w/ Simcoe, Motueka & Southern Cross | 7.0% ABV - $20 / | 4pk"
+        },
+        {
+          "beer": "Fullness of Dark",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Czech Inspired Dark Lager (aka Tmav\u00e9)",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A Czech Inspired Dark Lager (aka Tmav\u00e9) | 4.8% ABV - $16 / | 4pk"
+        },
+        {
+          "beer": "Cheeky\u2019s Chai // A Chai Spiced Hard Seltzer, 8.0% abv",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Whether you\u2019re looking for a lil spice in your cup, or possibly your life, it\u2019s that time of year and we got youuuuuuuu! Introducing our made-from-scratch Chai!!! Utilizing the yummo-est blend of black teas, cinnamon, ginger, cardamom, clove, and black pepper (aka REAL INGREDIENTS) for what some would call a Black Masala Chai, meaning dairy free. That said, the way we\u2019re serving it here at The Cheek\u2122\ufe0f, is cold over ice, with a fluffy cloud of whipped cream and a dusting of grated nutmeg. For those that want something hot, you\u2019ll need to do this at home for now, but this thing is also delish served hot in a mug with that same whipped cream and spice treatment. Excited for this one! Come drink a cold one with us. ?",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 8.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Whether you\u2019re looking for a lil spice in your cup, or possibly your life, it\u2019s that time of year and we got youuuuuuuu! Introducing our made-from-scratch Chai!!! Utilizing the yummo-est blend of black teas, cinnamon, ginger, cardamom, clove, and black pepper (aka REAL INGREDIENTS) for what some would call a Black Masala Chai, meaning dairy free. That said, the way we\u2019re serving it here at The Cheek\u2122\ufe0f, is cold over ice, with a fluffy cloud of whipped cream and a dusting of grated nutmeg. For those that want something hot, you\u2019ll need to do this at home for now, but this thing is also delish served hot in a mug with that same whipped cream and spice treatment. Excited for this one! Come drink a cold one with us. ?"
+        },
+        {
+          "beer": "A Bavarian-style Hefeweizen,",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Don\u2019t sleep on this draft only Bavarian-style Wei\u00dfbier using all German ingredients! Our favorite one yet, we keg conditioned the entire batch to create its carbonation naturally for the fluffiest foam, and kept it unfined and unfiltered. The yummo flavorful yeast strain that we use during fermentation creates insane levels of banana smoothie vibes, and nutmeg spice to this one. Draft only.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Don\u2019t sleep on this draft only Bavarian-style Wei\u00dfbier using all German ingredients! Our favorite one yet, we keg conditioned the entire batch to create its carbonation naturally for the fluffiest foam, and kept it unfined and unfiltered. The yummo flavorful yeast strain that we use during fermentation creates insane levels of banana smoothie vibes, and nutmeg spice to this one. Draft only."
+        },
+        {
+          "beer": "$17",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Fat Stack of Ahi Tuna seasoned just right, and hit with Avocado, Wakame Salad, and a bunch of Corn Chips",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A Fat Stack of Ahi Tuna seasoned just right, and hit with Avocado, Wakame Salad, and a bunch of Corn Chips"
+        },
+        {
+          "beer": "Fries - $9\u00a0// Tots - $10",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Your Choice of Fries or Tots,\u00a0Cheesy Dip, Grilled Onions,\u00a0Thick Cut Bacon Bits, & Burger Sauce.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Your Choice of Fries or Tots,\u00a0Cheesy Dip, Grilled Onions,\u00a0Thick Cut Bacon Bits, & Burger Sauce."
+        },
+        {
+          "beer": "$15",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Roasted & Fried Cauliflower, Garlic Labneh, Herby Zhoug Sauce, Almond Dukkah, Red Pickled Onion & Cilantro.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Roasted & Fried Cauliflower, Garlic Labneh, Herby Zhoug Sauce, Almond Dukkah, Red Pickled Onion & Cilantro."
+        },
+        {
+          "beer": "$13",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Large Pretzel that is brushed w/ Butter and sprinkled w/ Salt. Served with Stone Ground\u00a0Mustard & House-Made Cheesy Dip.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Large Pretzel that is brushed w/ Butter and sprinkled w/ Salt. Served with Stone Ground\u00a0Mustard & House-Made Cheesy Dip."
+        },
+        {
+          "beer": "$18",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "12pc Double Fried Wings tossed in your choice of flavors & served with Carrots, Celery & side of Ranch.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "12pc Double Fried Wings tossed in your choice of flavors & served with Carrots, Celery & side of Ranch. | Flavors: Classic Buffalo, Gochujang, BBQ & Lemon Pepper"
+        },
+        {
+          "beer": "$16",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Chicken Breast, Cheddar Cheese Skirt, Chipotle Mayo, Arugula, Tomato, on a Hoagie Roll.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Chicken Breast, Cheddar Cheese Skirt, Chipotle Mayo, Arugula, Tomato, on a Hoagie Roll."
+        },
+        {
+          "beer": "$22",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "1/2 Pound Short Rib Fatty Patty, Bacon Jam, Gruyure, Garlic Aioli, Cornichon Relish. Arugula & Tomato on a Brioche Bun.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "1/2 Pound Short Rib Fatty Patty, Bacon Jam, Gruyure, Garlic Aioli, Cornichon Relish. Arugula & Tomato on a Brioche Bun."
+        },
+        {
+          "beer": "$14",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Two 3oz Beef Patties, American Cheese, Grilled Onions, Burger Sauce on a Potato Bun.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Two 3oz Beef Patties, American Cheese, Grilled Onions, Burger Sauce on a Potato Bun."
+        },
+        {
+          "beer": "$13.50",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Plant-Based Chorizo, House Made Cheesy Dip, Crispy Corn Shell, Chipotle Lime Crema, Lettuce, Tomato, wrapped up & Grilled in a Flour Tortilla.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Plant-Based Chorizo, House Made Cheesy Dip, Crispy Corn Shell, Chipotle Lime Crema, Lettuce, Tomato, wrapped up & Grilled in a Flour Tortilla."
+        },
+        {
+          "beer": "$5",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Tasty tray of Fresh Mixed Greens, Sliced Cucumbers, Red Onions, & Chopped Cherry Tomatoes. Served w/ choice of dressing.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Tasty tray of Fresh Mixed Greens, Sliced Cucumbers, Red Onions, & Chopped Cherry Tomatoes. Served w/ choice of dressing."
+        },
+        {
+          "beer": "$6.75",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Big 'ol tray of fresh and crispy Tots! Perfect for sharing with some Pallys! (or not!)",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Big 'ol tray of fresh and crispy Tots! Perfect for sharing with some Pallys! (or not!)"
+        },
+        {
+          "beer": "$6",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Big 'ol tray of fresh and crispy fries! Perfect for sharing with some Pallys! (or not!)",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Big 'ol tray of fresh and crispy fries! Perfect for sharing with some Pallys! (or not!)"
+        }
+      ]
     },
     {
       "id": "hollingsheads-orange",
@@ -987,7 +2279,7 @@
       "maps_url": "",
       "url": "https://www.hollingsheadsdeli.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": []
     },
     {
@@ -1001,48 +2293,367 @@
       "has_food": true,
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
-      "status": "stale_empty",
-      "last_scraped": "2026-12-08T22:19:24.493640+00:00",
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": [
         {
-          "beer": "Menu",
+          "beer": "Give us a Call!",
           "brewery": "Green Cheek Beer Co.",
-          "raw_style": "TO-GO | 4-Packs, 6-Packs, Bottles | Lavy Lemonade",
+          "is_guest": false,
+          "raw_style": "We\u2019re Probably Hanging Out",
           "normalized_style": "Other / Specialty",
-          "abv": "",
-          "notes": "TO-GO | 4-Packs, 6-Packs, Bottles | Lavy Lemonade"
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "We\u2019re Probably Hanging Out | 714-760-4995"
         },
         {
-          "beer": "TO-GO",
+          "beer": "11",
           "brewery": "Green Cheek Beer Co.",
-          "raw_style": "",
+          "is_guest": false,
+          "raw_style": "am",
           "normalized_style": "Other / Specialty",
-          "abv": "",
-          "notes": ""
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "am | -10 | pm"
         },
         {
-          "beer": "LET ME TELL YOU ABOUT OUR BEERS...",
+          "beer": "Lavy Lemonade",
           "brewery": "Green Cheek Beer Co.",
-          "raw_style": "",
+          "is_guest": false,
+          "raw_style": "A Spiked Sparkling Lemon Water w/ Lavender and a Kiss of Sweetness",
           "normalized_style": "Other / Specialty",
-          "abv": "",
-          "notes": ""
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A Spiked Sparkling Lemon Water w/ Lavender and a Kiss of Sweetness | 5.0% ABV - $15 / | 4pk"
         },
         {
-          "beer": "Events",
+          "beer": "Pierre's Paloma",
           "brewery": "Green Cheek Beer Co.",
-          "raw_style": "Events",
+          "is_guest": false,
+          "raw_style": "Fizzy Paloma-Style Hard Seltzer",
           "normalized_style": "Other / Specialty",
-          "abv": "",
-          "notes": "Events"
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Fizzy Paloma-Style Hard Seltzer | 6.0% ABV - $15 / | 4pk"
         },
         {
-          "beer": "Food",
+          "beer": "Cheeky's Chai",
           "brewery": "Green Cheek Beer Co.",
-          "raw_style": "Food | Shares | Meats",
+          "is_guest": false,
+          "raw_style": "A Chai Spiced Hard Seltzer Served w/ Ice & Whip Cream",
           "normalized_style": "Other / Specialty",
-          "abv": "",
-          "notes": "Food | Shares | Meats"
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 8.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A Chai Spiced Hard Seltzer Served w/ Ice & Whip Cream | 8.0% ABV - $16 / | 4pk"
+        },
+        {
+          "beer": "Bier",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Helles-Style Lager",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Helles-Style Lager | 5.2% ABV - $16 / | 4pk"
+        },
+        {
+          "beer": "Graciousness",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Italian Inspired Pils w/ Washington Hallertau & California Barley",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Italian Inspired Pils w/ Washington Hallertau & California Barley | 5.2% ABV - $16 / | 4pk"
+        },
+        {
+          "beer": "Share the Vision",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 5.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion | 5.8% ABV - $17 / | 4pk"
+        },
+        {
+          "beer": "Member Manilita",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "West Coast IPA w/ Mosaic & Manalita",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "West Coast IPA w/ Mosaic & Manalita | 7.0% ABV - $17 / | 4pk"
+        },
+        {
+          "beer": "Library of Unknowns",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH West Coast IPA w/ Mosaic, Mosaic Cryo, Nectaron Cryo & Simcoe",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "DDH West Coast IPA w/ Mosaic, Mosaic Cryo, Nectaron Cryo & Simcoe | 7.2% ABV - $19 / | 4pk"
+        },
+        {
+          "beer": "Flooding the Receptors",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH Hazy IPA w/ Taiheke & Citra",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 6.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "DDH Hazy IPA w/ Taiheke & Citra | 6.8% ABV - $21 / | 4pk"
+        },
+        {
+          "beer": "Float Like Leaves",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH Hazy IPA w/ Simcoe, Motueka & Southern Cross",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "DDH Hazy IPA w/ Simcoe, Motueka & Southern Cross | 7.0% ABV - $20 / | 4pk"
+        },
+        {
+          "beer": "Fullness of Dark",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Czech Inspired Dark Lager (aka Tmav\u00e9)",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A Czech Inspired Dark Lager (aka Tmav\u00e9) | 4.8% ABV - $16 / | 4pk"
+        },
+        {
+          "beer": "Cheeky\u2019s Chai // A Chai Spiced Hard Seltzer, 8.0% abv",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Whether you\u2019re looking for a lil spice in your cup, or possibly your life, it\u2019s that time of year and we got youuuuuuuu! Introducing our made-from-scratch Chai!!! Utilizing the yummo-est blend of black teas, cinnamon, ginger, cardamom, clove, and black pepper (aka REAL INGREDIENTS) for what some would call a Black Masala Chai, meaning dairy free. That said, the way we\u2019re serving it here at The Cheek\u2122\ufe0f, is cold over ice, with a fluffy cloud of whipped cream and a dusting of grated nutmeg. For those that want something hot, you\u2019ll need to do this at home for now, but this thing is also delish served hot in a mug with that same whipped cream and spice treatment. Excited for this one! Come drink a cold one with us. ?",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 8.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Whether you\u2019re looking for a lil spice in your cup, or possibly your life, it\u2019s that time of year and we got youuuuuuuu! Introducing our made-from-scratch Chai!!! Utilizing the yummo-est blend of black teas, cinnamon, ginger, cardamom, clove, and black pepper (aka REAL INGREDIENTS) for what some would call a Black Masala Chai, meaning dairy free. That said, the way we\u2019re serving it here at The Cheek\u2122\ufe0f, is cold over ice, with a fluffy cloud of whipped cream and a dusting of grated nutmeg. For those that want something hot, you\u2019ll need to do this at home for now, but this thing is also delish served hot in a mug with that same whipped cream and spice treatment. Excited for this one! Come drink a cold one with us. ?"
+        },
+        {
+          "beer": "A Bavarian-style Hefeweizen,",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Don\u2019t sleep on this draft only Bavarian-style Wei\u00dfbier using all German ingredients! Our favorite one yet, we keg conditioned the entire batch to create its carbonation naturally for the fluffiest foam, and kept it unfined and unfiltered. The yummo flavorful yeast strain that we use during fermentation creates insane levels of banana smoothie vibes, and nutmeg spice to this one. Draft only.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Don\u2019t sleep on this draft only Bavarian-style Wei\u00dfbier using all German ingredients! Our favorite one yet, we keg conditioned the entire batch to create its carbonation naturally for the fluffiest foam, and kept it unfined and unfiltered. The yummo flavorful yeast strain that we use during fermentation creates insane levels of banana smoothie vibes, and nutmeg spice to this one. Draft only."
+        },
+        {
+          "beer": "$17",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Fat Stack of Ahi Tuna seasoned just right, and hit with Avocado, Wakame Salad, and a bunch of Corn Chips",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A Fat Stack of Ahi Tuna seasoned just right, and hit with Avocado, Wakame Salad, and a bunch of Corn Chips"
+        },
+        {
+          "beer": "Fries - $9\u00a0// Tots - $10",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Your Choice of Fries or Tots,\u00a0Cheesy Dip, Grilled Onions,\u00a0Thick Cut Bacon Bits, & Burger Sauce.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Your Choice of Fries or Tots,\u00a0Cheesy Dip, Grilled Onions,\u00a0Thick Cut Bacon Bits, & Burger Sauce."
+        },
+        {
+          "beer": "$15",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Roasted & Fried Cauliflower, Garlic Labneh, Herby Zhoug Sauce, Almond Dukkah, Red Pickled Onion & Cilantro.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Roasted & Fried Cauliflower, Garlic Labneh, Herby Zhoug Sauce, Almond Dukkah, Red Pickled Onion & Cilantro."
+        },
+        {
+          "beer": "$13",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Large Pretzel that is brushed w/ Butter and sprinkled w/ Salt. Served with Stone Ground\u00a0Mustard & House-Made Cheesy Dip.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Large Pretzel that is brushed w/ Butter and sprinkled w/ Salt. Served with Stone Ground\u00a0Mustard & House-Made Cheesy Dip."
+        },
+        {
+          "beer": "$18",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "12pc Double Fried Wings tossed in your choice of flavors & served with Carrots, Celery & side of Ranch.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "12pc Double Fried Wings tossed in your choice of flavors & served with Carrots, Celery & side of Ranch. | Flavors: Classic Buffalo, Gochujang, BBQ & Lemon Pepper"
+        },
+        {
+          "beer": "$16",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Chicken Breast, Cheddar Cheese Skirt, Chipotle Mayo, Arugula, Tomato, on a Hoagie Roll.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Chicken Breast, Cheddar Cheese Skirt, Chipotle Mayo, Arugula, Tomato, on a Hoagie Roll."
+        },
+        {
+          "beer": "$22",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "1/2 Pound Short Rib Fatty Patty, Bacon Jam, Gruyure, Garlic Aioli, Cornichon Relish. Arugula & Tomato on a Brioche Bun.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "1/2 Pound Short Rib Fatty Patty, Bacon Jam, Gruyure, Garlic Aioli, Cornichon Relish. Arugula & Tomato on a Brioche Bun."
+        },
+        {
+          "beer": "$14",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Two 3oz Beef Patties, American Cheese, Grilled Onions, Burger Sauce on a Potato Bun.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Two 3oz Beef Patties, American Cheese, Grilled Onions, Burger Sauce on a Potato Bun."
+        },
+        {
+          "beer": "$13.50",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Plant-Based Chorizo, House Made Cheesy Dip, Crispy Corn Shell, Chipotle Lime Crema, Lettuce, Tomato, wrapped up & Grilled in a Flour Tortilla.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Plant-Based Chorizo, House Made Cheesy Dip, Crispy Corn Shell, Chipotle Lime Crema, Lettuce, Tomato, wrapped up & Grilled in a Flour Tortilla."
+        },
+        {
+          "beer": "$5",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Tasty tray of Fresh Mixed Greens, Sliced Cucumbers, Red Onions, & Chopped Cherry Tomatoes. Served w/ choice of dressing.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Tasty tray of Fresh Mixed Greens, Sliced Cucumbers, Red Onions, & Chopped Cherry Tomatoes. Served w/ choice of dressing."
+        },
+        {
+          "beer": "$6.75",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Big 'ol tray of fresh and crispy Tots! Perfect for sharing with some Pallys! (or not!)",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Big 'ol tray of fresh and crispy Tots! Perfect for sharing with some Pallys! (or not!)"
+        },
+        {
+          "beer": "$6",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Big 'ol tray of fresh and crispy fries! Perfect for sharing with some Pallys! (or not!)",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Big 'ol tray of fresh and crispy fries! Perfect for sharing with some Pallys! (or not!)"
         }
       ]
     },
@@ -1057,9 +2668,369 @@
       "has_food": true,
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "Give us a Call!",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "We\u2019re Probably Hanging Out",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "We\u2019re Probably Hanging Out | 714-760-4995"
+        },
+        {
+          "beer": "11",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "am",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "am | -10 | pm"
+        },
+        {
+          "beer": "Lavy Lemonade",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Spiked Sparkling Lemon Water w/ Lavender and a Kiss of Sweetness",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A Spiked Sparkling Lemon Water w/ Lavender and a Kiss of Sweetness | 5.0% ABV - $15 / | 4pk"
+        },
+        {
+          "beer": "Pierre's Paloma",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Fizzy Paloma-Style Hard Seltzer",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Fizzy Paloma-Style Hard Seltzer | 6.0% ABV - $15 / | 4pk"
+        },
+        {
+          "beer": "Cheeky's Chai",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Chai Spiced Hard Seltzer Served w/ Ice & Whip Cream",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 8.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A Chai Spiced Hard Seltzer Served w/ Ice & Whip Cream | 8.0% ABV - $16 / | 4pk"
+        },
+        {
+          "beer": "Bier",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Helles-Style Lager",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Helles-Style Lager | 5.2% ABV - $16 / | 4pk"
+        },
+        {
+          "beer": "Graciousness",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Italian Inspired Pils w/ Washington Hallertau & California Barley",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Italian Inspired Pils w/ Washington Hallertau & California Barley | 5.2% ABV - $16 / | 4pk"
+        },
+        {
+          "beer": "Share the Vision",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 5.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion | 5.8% ABV - $17 / | 4pk"
+        },
+        {
+          "beer": "Member Manilita",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "West Coast IPA w/ Mosaic & Manalita",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "West Coast IPA w/ Mosaic & Manalita | 7.0% ABV - $17 / | 4pk"
+        },
+        {
+          "beer": "Library of Unknowns",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH West Coast IPA w/ Mosaic, Mosaic Cryo, Nectaron Cryo & Simcoe",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "DDH West Coast IPA w/ Mosaic, Mosaic Cryo, Nectaron Cryo & Simcoe | 7.2% ABV - $19 / | 4pk"
+        },
+        {
+          "beer": "Flooding the Receptors",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH Hazy IPA w/ Taiheke & Citra",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 6.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "DDH Hazy IPA w/ Taiheke & Citra | 6.8% ABV - $21 / | 4pk"
+        },
+        {
+          "beer": "Float Like Leaves",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH Hazy IPA w/ Simcoe, Motueka & Southern Cross",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "DDH Hazy IPA w/ Simcoe, Motueka & Southern Cross | 7.0% ABV - $20 / | 4pk"
+        },
+        {
+          "beer": "Fullness of Dark",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Czech Inspired Dark Lager (aka Tmav\u00e9)",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A Czech Inspired Dark Lager (aka Tmav\u00e9) | 4.8% ABV - $16 / | 4pk"
+        },
+        {
+          "beer": "Cheeky\u2019s Chai // A Chai Spiced Hard Seltzer, 8.0% abv",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Whether you\u2019re looking for a lil spice in your cup, or possibly your life, it\u2019s that time of year and we got youuuuuuuu! Introducing our made-from-scratch Chai!!! Utilizing the yummo-est blend of black teas, cinnamon, ginger, cardamom, clove, and black pepper (aka REAL INGREDIENTS) for what some would call a Black Masala Chai, meaning dairy free. That said, the way we\u2019re serving it here at The Cheek\u2122\ufe0f, is cold over ice, with a fluffy cloud of whipped cream and a dusting of grated nutmeg. For those that want something hot, you\u2019ll need to do this at home for now, but this thing is also delish served hot in a mug with that same whipped cream and spice treatment. Excited for this one! Come drink a cold one with us. ?",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 8.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Whether you\u2019re looking for a lil spice in your cup, or possibly your life, it\u2019s that time of year and we got youuuuuuuu! Introducing our made-from-scratch Chai!!! Utilizing the yummo-est blend of black teas, cinnamon, ginger, cardamom, clove, and black pepper (aka REAL INGREDIENTS) for what some would call a Black Masala Chai, meaning dairy free. That said, the way we\u2019re serving it here at The Cheek\u2122\ufe0f, is cold over ice, with a fluffy cloud of whipped cream and a dusting of grated nutmeg. For those that want something hot, you\u2019ll need to do this at home for now, but this thing is also delish served hot in a mug with that same whipped cream and spice treatment. Excited for this one! Come drink a cold one with us. ?"
+        },
+        {
+          "beer": "A Bavarian-style Hefeweizen,",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Don\u2019t sleep on this draft only Bavarian-style Wei\u00dfbier using all German ingredients! Our favorite one yet, we keg conditioned the entire batch to create its carbonation naturally for the fluffiest foam, and kept it unfined and unfiltered. The yummo flavorful yeast strain that we use during fermentation creates insane levels of banana smoothie vibes, and nutmeg spice to this one. Draft only.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Don\u2019t sleep on this draft only Bavarian-style Wei\u00dfbier using all German ingredients! Our favorite one yet, we keg conditioned the entire batch to create its carbonation naturally for the fluffiest foam, and kept it unfined and unfiltered. The yummo flavorful yeast strain that we use during fermentation creates insane levels of banana smoothie vibes, and nutmeg spice to this one. Draft only."
+        },
+        {
+          "beer": "$17",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Fat Stack of Ahi Tuna seasoned just right, and hit with Avocado, Wakame Salad, and a bunch of Corn Chips",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A Fat Stack of Ahi Tuna seasoned just right, and hit with Avocado, Wakame Salad, and a bunch of Corn Chips"
+        },
+        {
+          "beer": "Fries - $9\u00a0// Tots - $10",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Your Choice of Fries or Tots,\u00a0Cheesy Dip, Grilled Onions,\u00a0Thick Cut Bacon Bits, & Burger Sauce.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Your Choice of Fries or Tots,\u00a0Cheesy Dip, Grilled Onions,\u00a0Thick Cut Bacon Bits, & Burger Sauce."
+        },
+        {
+          "beer": "$15",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Roasted & Fried Cauliflower, Garlic Labneh, Herby Zhoug Sauce, Almond Dukkah, Red Pickled Onion & Cilantro.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Roasted & Fried Cauliflower, Garlic Labneh, Herby Zhoug Sauce, Almond Dukkah, Red Pickled Onion & Cilantro."
+        },
+        {
+          "beer": "$13",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Large Pretzel that is brushed w/ Butter and sprinkled w/ Salt. Served with Stone Ground\u00a0Mustard & House-Made Cheesy Dip.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Large Pretzel that is brushed w/ Butter and sprinkled w/ Salt. Served with Stone Ground\u00a0Mustard & House-Made Cheesy Dip."
+        },
+        {
+          "beer": "$18",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "12pc Double Fried Wings tossed in your choice of flavors & served with Carrots, Celery & side of Ranch.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "12pc Double Fried Wings tossed in your choice of flavors & served with Carrots, Celery & side of Ranch. | Flavors: Classic Buffalo, Gochujang, BBQ & Lemon Pepper"
+        },
+        {
+          "beer": "$16",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Chicken Breast, Cheddar Cheese Skirt, Chipotle Mayo, Arugula, Tomato, on a Hoagie Roll.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Chicken Breast, Cheddar Cheese Skirt, Chipotle Mayo, Arugula, Tomato, on a Hoagie Roll."
+        },
+        {
+          "beer": "$22",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "1/2 Pound Short Rib Fatty Patty, Bacon Jam, Gruyure, Garlic Aioli, Cornichon Relish. Arugula & Tomato on a Brioche Bun.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "1/2 Pound Short Rib Fatty Patty, Bacon Jam, Gruyure, Garlic Aioli, Cornichon Relish. Arugula & Tomato on a Brioche Bun."
+        },
+        {
+          "beer": "$14",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Two 3oz Beef Patties, American Cheese, Grilled Onions, Burger Sauce on a Potato Bun.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Two 3oz Beef Patties, American Cheese, Grilled Onions, Burger Sauce on a Potato Bun."
+        },
+        {
+          "beer": "$13.50",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Plant-Based Chorizo, House Made Cheesy Dip, Crispy Corn Shell, Chipotle Lime Crema, Lettuce, Tomato, wrapped up & Grilled in a Flour Tortilla.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Plant-Based Chorizo, House Made Cheesy Dip, Crispy Corn Shell, Chipotle Lime Crema, Lettuce, Tomato, wrapped up & Grilled in a Flour Tortilla."
+        },
+        {
+          "beer": "$5",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Tasty tray of Fresh Mixed Greens, Sliced Cucumbers, Red Onions, & Chopped Cherry Tomatoes. Served w/ choice of dressing.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Tasty tray of Fresh Mixed Greens, Sliced Cucumbers, Red Onions, & Chopped Cherry Tomatoes. Served w/ choice of dressing."
+        },
+        {
+          "beer": "$6.75",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Big 'ol tray of fresh and crispy Tots! Perfect for sharing with some Pallys! (or not!)",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Big 'ol tray of fresh and crispy Tots! Perfect for sharing with some Pallys! (or not!)"
+        },
+        {
+          "beer": "$6",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Big 'ol tray of fresh and crispy fries! Perfect for sharing with some Pallys! (or not!)",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Big 'ol tray of fresh and crispy fries! Perfect for sharing with some Pallys! (or not!)"
+        }
+      ]
     },
     {
       "id": "riip-huntington-beach",
@@ -1073,7 +3044,7 @@
       "maps_url": "",
       "url": "https://www.riipbeer.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": []
     },
     {
@@ -1088,7 +3059,7 @@
       "maps_url": "",
       "url": "https://www.tustinbrewery.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": []
     },
     {
@@ -1103,7 +3074,7 @@
       "maps_url": "",
       "url": "https://www.tenmilebrewing.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": []
     },
     {
@@ -1118,7 +3089,7 @@
       "maps_url": "",
       "url": "https://brownsoulbrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": [],
       "last_error": "HTTPSConnectionPool(host='brownsoulbrewing.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='brownsoulbrew"
     },
@@ -1134,8 +3105,21 @@
       "maps_url": "",
       "url": "https://www.threeweavers.la/",
       "status": "ok",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": [
+        {
+          "beer": "Three Weavers Craft Beer",
+          "brewery": "Three Weavers Brewing Co.",
+          "is_guest": false,
+          "raw_style": "for Tasting Room Pickup",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "for Tasting Room Pickup | Order Beer"
+        },
         {
           "beer": "New Releases",
           "brewery": "Three Weavers Brewing Co.",
@@ -1149,6 +3133,19 @@
           "abv": null,
           "first_seen": "2026-12-08T23:29:31.578553+00:00",
           "notes": "Check out our new seasonal releases \u2013 at our Inglewood tasting room. | On Tap | Our Flagship | Expatriate West Coast IPA \u2013 the one that started it all."
+        },
+        {
+          "beer": "Email",
+          "brewery": "Three Weavers Brewing Co.",
+          "is_guest": false,
+          "raw_style": "*",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "*"
         }
       ]
     },
@@ -1163,9 +3160,328 @@
       "has_food": false,
       "maps_url": "",
       "url": "https://everywherebeer.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "orange taproom",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "open daily from 11am to 10pm",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "open daily from 11am to 10pm | 1501 w. orangewood ave., orange ca 92868 | visit everywhere oc"
+        },
+        {
+          "beer": "long beach taproom",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "open daily from 11am to 10pm",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "open daily from 11am to 10pm | 2122 e. 4th st., long beach ca 90814 | visit everywhere lbc"
+        },
+        {
+          "beer": "los angeles taproom",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "open daily //\u00a011a to 8p mon\u2013thu / 11a to 11p fri / 9a to 11p sat / 9a to 10p sun",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "open daily //\u00a011a to 8p mon\u2013thu / 11a to 11p fri / 9a to 11p sat / 9a to 10p sun | 800 n alameda st., los angeles ca 90012 | visit everywhere la"
+        },
+        {
+          "beer": "pdx taproom",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "open daily // 2 to 8p mon\u2013thu / 11a to 10p fri\u2013sat / 11a to 8p sun",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "open daily // 2 to 8p mon\u2013thu / 11a to 10p fri\u2013sat / 11a to 8p sun | 920a se caruthers st., portland or 97214 | visit everywhere pdx"
+        },
+        {
+          "beer": "a gentle drift",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "a gentle drift",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 10.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "a gentle drift | ddh hazy india pale ale | $28.00 | abv 10.0%"
+        },
+        {
+          "beer": "abv 10.0%",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 10.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "all five senses (pure project collab)",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "all five senses (pure project collab)",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 8.5,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "all five senses (pure project collab) | hazy double india pale ale | $22.00 | abv 8.5%"
+        },
+        {
+          "beer": "abv 8.5%",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 8.5,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "beautiful something",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "beautiful something",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "beautiful something | helles lager | $16.00 | abv 4.8%"
+        },
+        {
+          "beer": "abv 4.8%",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "branching out",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "branching out",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.6,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "branching out | modern pilsner | $18.00 | abv 5.6%"
+        },
+        {
+          "beer": "abv 5.6%",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.6,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "clarity",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "clarity",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": 6.6,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "clarity | west coast india pale ale | $20.00 | abv 6.6%"
+        },
+        {
+          "beer": "abv 6.6%",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.6,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "deep breaths",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "deep breaths",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 4.6,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "deep breaths | czech premium pale lager | $16.00 | abv 4.6%"
+        },
+        {
+          "beer": "abv 4.6%",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 4.6,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "varsity pennant",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "varsity pennant",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "varsity pennant | $15.00 | Variant | Default Title"
+        },
+        {
+          "beer": "los angeles is everywhere crop shirt",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "los angeles is everywhere crop shirt",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "los angeles is everywhere crop shirt | $40.00 | Variant | S"
+        },
+        {
+          "beer": "long beach is everywhere crop shirt",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "long beach is everywhere crop shirt",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "long beach is everywhere crop shirt | $40.00 | Variant | S"
+        },
+        {
+          "beer": "portland is everywhere crop shirt",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "portland is everywhere crop shirt",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "portland is everywhere crop shirt | $40.00 | Variant | XS"
+        },
+        {
+          "beer": "orange is everywhere crop shirt",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "orange is everywhere crop shirt",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "orange is everywhere crop shirt | $40.00 | Variant | XS"
+        },
+        {
+          "beer": "los angeles is everywhere shirt",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "los angeles is everywhere shirt",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "los angeles is everywhere shirt | $40.00 | Variant | XS"
+        },
+        {
+          "beer": "long beach is everywhere shirt",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "long beach is everywhere shirt",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "long beach is everywhere shirt | $40.00 | Variant | XS"
+        },
+        {
+          "beer": "portland is everywhere shirt",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "portland is everywhere shirt",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "portland is everywhere shirt | $40.00 | Variant | XS"
+        }
+      ]
     },
     {
       "id": "highland-park-chinatown",
@@ -1179,7 +3495,7 @@
       "maps_url": "",
       "url": "https://hpb.la/",
       "status": "error",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": [],
       "last_error": "403 Client Error: Forbidden for url: https://hpb.la/"
     },
@@ -1195,9 +3511,9 @@
       "maps_url": "",
       "url": "https://www.mountlowebrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": [],
-      "last_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "last_error": "HTTPSConnectionPool(host='www.mountlowebrewing.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_"
     },
     {
       "id": "hop-secret-monrovia",
@@ -1210,9 +3526,76 @@
       "has_food": false,
       "maps_url": "",
       "url": "https://hopsecretbrewing.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "ADJUNCTS:",
+          "brewery": "Hop Secret Brewing Co.",
+          "is_guest": false,
+          "raw_style": "Papua New Guinea Vanilla Beans, Graham Crackers, Cinnamon, Plum Puree",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Papua New Guinea Vanilla Beans, Graham Crackers, Cinnamon, Plum Puree"
+        },
+        {
+          "beer": "MALTS:",
+          "brewery": "Hop Secret Brewing Co.",
+          "is_guest": false,
+          "raw_style": "Pilsner, Golden Naked Oats, Flaked Oats, White Wheat, Lactose",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Pilsner, Golden Naked Oats, Flaked Oats, White Wheat, Lactose"
+        },
+        {
+          "beer": "HOPS:",
+          "brewery": "Hop Secret Brewing Co.",
+          "is_guest": false,
+          "raw_style": "Elani, Motueka",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Elani, Motueka"
+        },
+        {
+          "beer": "Tap Room Hours:",
+          "brewery": "Hop Secret Brewing Co.",
+          "is_guest": false,
+          "raw_style": "Mon-Thurs:",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Mon-Thurs: | 4P - 10P \u00a0| | Fri: | 4P-11P"
+        },
+        {
+          "beer": "Sat:",
+          "brewery": "Hop Secret Brewing Co.",
+          "is_guest": false,
+          "raw_style": "11A - 11P \u00a0|",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "11A - 11P \u00a0| | Sun: | 11A - 9P"
+        }
+      ]
     },
     {
       "id": "alosta-covina",
@@ -1226,7 +3609,7 @@
       "maps_url": "",
       "url": "https://www.alostabrewing.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": []
     },
     {
@@ -1241,7 +3624,7 @@
       "maps_url": "",
       "url": "https://www.lawlessbrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": [],
       "last_error": "HTTPSConnectionPool(host='www.lawlessbrewing.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lawless"
     },
@@ -1256,9 +3639,192 @@
       "has_food": false,
       "maps_url": "",
       "url": "https://www.enegrenbrewing.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "ABV 4.8% | IBU 21",
+          "brewery": "Enegren Brewing Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "ABV 5% | IBU 14",
+          "brewery": "Enegren Brewing Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "ABV 4.8% | IBU 35",
+          "brewery": "Enegren Brewing Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "ABV 5% | IBU 45",
+          "brewery": "Enegren Brewing Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "ABV 6% | IBU 46",
+          "brewery": "Enegren Brewing Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "ABV 6.2% | IBU 35",
+          "brewery": "Enegren Brewing Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "ABV 6.8% | IBU 25",
+          "brewery": "Enegren Brewing Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "ABV 4.5% | IBU 28",
+          "brewery": "Enegren Brewing Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 4.5,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "ABV 9.2% | IBU 30",
+          "brewery": "Enegren Brewing Co.",
+          "is_guest": false,
+          "raw_style": "",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 9.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Cheers!",
+          "brewery": "Enegren Brewing Co.",
+          "is_guest": false,
+          "raw_style": "Enegren Brewing Company",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Enegren Brewing Company"
+        },
+        {
+          "beer": "444 Zachary St # 120,",
+          "brewery": "Enegren Brewing Co.",
+          "is_guest": false,
+          "raw_style": "Moorpark, CA 93021",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Moorpark, CA 93021"
+        },
+        {
+          "beer": "Mon: 11:00 am - 8:00 pm",
+          "brewery": "Enegren Brewing Co.",
+          "is_guest": false,
+          "raw_style": "Tues: 11:00 am - 9:00 pm",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Tues: 11:00 am - 9:00 pm | Wed: 11:00 am - 9:00 pm | Thurs: 11:00 am - 9:00 pm | Fri: 11:00 am - 10:00 pm"
+        },
+        {
+          "beer": "Phone: (805) 552-0602",
+          "brewery": "Enegren Brewing Co.",
+          "is_guest": false,
+          "raw_style": "Email: contact@enegrenbrewing.com",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Email: contact@enegrenbrewing.com"
+        },
+        {
+          "beer": "Error: No connected account.",
+          "brewery": "Enegren Brewing Co.",
+          "is_guest": false,
+          "raw_style": "Please go to the Instagram Feed settings page to connect an account.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Please go to the Instagram Feed settings page to connect an account."
+        }
+      ]
     },
     {
       "id": "green-cheek-oceanside",
@@ -1271,9 +3837,369 @@
       "has_food": true,
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "Give us a Call!",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "We\u2019re Probably Hanging Out",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "We\u2019re Probably Hanging Out | 714-760-4995"
+        },
+        {
+          "beer": "11",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "am",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "am | -10 | pm"
+        },
+        {
+          "beer": "Lavy Lemonade",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Spiked Sparkling Lemon Water w/ Lavender and a Kiss of Sweetness",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A Spiked Sparkling Lemon Water w/ Lavender and a Kiss of Sweetness | 5.0% ABV - $15 / | 4pk"
+        },
+        {
+          "beer": "Pierre's Paloma",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Fizzy Paloma-Style Hard Seltzer",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 6.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Fizzy Paloma-Style Hard Seltzer | 6.0% ABV - $15 / | 4pk"
+        },
+        {
+          "beer": "Cheeky's Chai",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Chai Spiced Hard Seltzer Served w/ Ice & Whip Cream",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 8.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A Chai Spiced Hard Seltzer Served w/ Ice & Whip Cream | 8.0% ABV - $16 / | 4pk"
+        },
+        {
+          "beer": "Bier",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Helles-Style Lager",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Helles-Style Lager | 5.2% ABV - $16 / | 4pk"
+        },
+        {
+          "beer": "Graciousness",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Italian Inspired Pils w/ Washington Hallertau & California Barley",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Italian Inspired Pils w/ Washington Hallertau & California Barley | 5.2% ABV - $16 / | 4pk"
+        },
+        {
+          "beer": "Share the Vision",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 5.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion | 5.8% ABV - $17 / | 4pk"
+        },
+        {
+          "beer": "Member Manilita",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "West Coast IPA w/ Mosaic & Manalita",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "West Coast IPA w/ Mosaic & Manalita | 7.0% ABV - $17 / | 4pk"
+        },
+        {
+          "beer": "Library of Unknowns",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH West Coast IPA w/ Mosaic, Mosaic Cryo, Nectaron Cryo & Simcoe",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.2,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "DDH West Coast IPA w/ Mosaic, Mosaic Cryo, Nectaron Cryo & Simcoe | 7.2% ABV - $19 / | 4pk"
+        },
+        {
+          "beer": "Flooding the Receptors",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH Hazy IPA w/ Taiheke & Citra",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 6.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "DDH Hazy IPA w/ Taiheke & Citra | 6.8% ABV - $21 / | 4pk"
+        },
+        {
+          "beer": "Float Like Leaves",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH Hazy IPA w/ Simcoe, Motueka & Southern Cross",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "DDH Hazy IPA w/ Simcoe, Motueka & Southern Cross | 7.0% ABV - $20 / | 4pk"
+        },
+        {
+          "beer": "Fullness of Dark",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Czech Inspired Dark Lager (aka Tmav\u00e9)",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 4.8,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A Czech Inspired Dark Lager (aka Tmav\u00e9) | 4.8% ABV - $16 / | 4pk"
+        },
+        {
+          "beer": "Cheeky\u2019s Chai // A Chai Spiced Hard Seltzer, 8.0% abv",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Whether you\u2019re looking for a lil spice in your cup, or possibly your life, it\u2019s that time of year and we got youuuuuuuu! Introducing our made-from-scratch Chai!!! Utilizing the yummo-est blend of black teas, cinnamon, ginger, cardamom, clove, and black pepper (aka REAL INGREDIENTS) for what some would call a Black Masala Chai, meaning dairy free. That said, the way we\u2019re serving it here at The Cheek\u2122\ufe0f, is cold over ice, with a fluffy cloud of whipped cream and a dusting of grated nutmeg. For those that want something hot, you\u2019ll need to do this at home for now, but this thing is also delish served hot in a mug with that same whipped cream and spice treatment. Excited for this one! Come drink a cold one with us. ?",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 8.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Whether you\u2019re looking for a lil spice in your cup, or possibly your life, it\u2019s that time of year and we got youuuuuuuu! Introducing our made-from-scratch Chai!!! Utilizing the yummo-est blend of black teas, cinnamon, ginger, cardamom, clove, and black pepper (aka REAL INGREDIENTS) for what some would call a Black Masala Chai, meaning dairy free. That said, the way we\u2019re serving it here at The Cheek\u2122\ufe0f, is cold over ice, with a fluffy cloud of whipped cream and a dusting of grated nutmeg. For those that want something hot, you\u2019ll need to do this at home for now, but this thing is also delish served hot in a mug with that same whipped cream and spice treatment. Excited for this one! Come drink a cold one with us. ?"
+        },
+        {
+          "beer": "A Bavarian-style Hefeweizen,",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Don\u2019t sleep on this draft only Bavarian-style Wei\u00dfbier using all German ingredients! Our favorite one yet, we keg conditioned the entire batch to create its carbonation naturally for the fluffiest foam, and kept it unfined and unfiltered. The yummo flavorful yeast strain that we use during fermentation creates insane levels of banana smoothie vibes, and nutmeg spice to this one. Draft only.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Don\u2019t sleep on this draft only Bavarian-style Wei\u00dfbier using all German ingredients! Our favorite one yet, we keg conditioned the entire batch to create its carbonation naturally for the fluffiest foam, and kept it unfined and unfiltered. The yummo flavorful yeast strain that we use during fermentation creates insane levels of banana smoothie vibes, and nutmeg spice to this one. Draft only."
+        },
+        {
+          "beer": "$17",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Fat Stack of Ahi Tuna seasoned just right, and hit with Avocado, Wakame Salad, and a bunch of Corn Chips",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A Fat Stack of Ahi Tuna seasoned just right, and hit with Avocado, Wakame Salad, and a bunch of Corn Chips"
+        },
+        {
+          "beer": "Fries - $9\u00a0// Tots - $10",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Your Choice of Fries or Tots,\u00a0Cheesy Dip, Grilled Onions,\u00a0Thick Cut Bacon Bits, & Burger Sauce.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Your Choice of Fries or Tots,\u00a0Cheesy Dip, Grilled Onions,\u00a0Thick Cut Bacon Bits, & Burger Sauce."
+        },
+        {
+          "beer": "$15",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Roasted & Fried Cauliflower, Garlic Labneh, Herby Zhoug Sauce, Almond Dukkah, Red Pickled Onion & Cilantro.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Roasted & Fried Cauliflower, Garlic Labneh, Herby Zhoug Sauce, Almond Dukkah, Red Pickled Onion & Cilantro."
+        },
+        {
+          "beer": "$13",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Large Pretzel that is brushed w/ Butter and sprinkled w/ Salt. Served with Stone Ground\u00a0Mustard & House-Made Cheesy Dip.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Large Pretzel that is brushed w/ Butter and sprinkled w/ Salt. Served with Stone Ground\u00a0Mustard & House-Made Cheesy Dip."
+        },
+        {
+          "beer": "$18",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "12pc Double Fried Wings tossed in your choice of flavors & served with Carrots, Celery & side of Ranch.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "12pc Double Fried Wings tossed in your choice of flavors & served with Carrots, Celery & side of Ranch. | Flavors: Classic Buffalo, Gochujang, BBQ & Lemon Pepper"
+        },
+        {
+          "beer": "$16",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Chicken Breast, Cheddar Cheese Skirt, Chipotle Mayo, Arugula, Tomato, on a Hoagie Roll.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Chicken Breast, Cheddar Cheese Skirt, Chipotle Mayo, Arugula, Tomato, on a Hoagie Roll."
+        },
+        {
+          "beer": "$22",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "1/2 Pound Short Rib Fatty Patty, Bacon Jam, Gruyure, Garlic Aioli, Cornichon Relish. Arugula & Tomato on a Brioche Bun.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "1/2 Pound Short Rib Fatty Patty, Bacon Jam, Gruyure, Garlic Aioli, Cornichon Relish. Arugula & Tomato on a Brioche Bun."
+        },
+        {
+          "beer": "$14",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Two 3oz Beef Patties, American Cheese, Grilled Onions, Burger Sauce on a Potato Bun.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Two 3oz Beef Patties, American Cheese, Grilled Onions, Burger Sauce on a Potato Bun."
+        },
+        {
+          "beer": "$13.50",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Plant-Based Chorizo, House Made Cheesy Dip, Crispy Corn Shell, Chipotle Lime Crema, Lettuce, Tomato, wrapped up & Grilled in a Flour Tortilla.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Plant-Based Chorizo, House Made Cheesy Dip, Crispy Corn Shell, Chipotle Lime Crema, Lettuce, Tomato, wrapped up & Grilled in a Flour Tortilla."
+        },
+        {
+          "beer": "$5",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Tasty tray of Fresh Mixed Greens, Sliced Cucumbers, Red Onions, & Chopped Cherry Tomatoes. Served w/ choice of dressing.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Tasty tray of Fresh Mixed Greens, Sliced Cucumbers, Red Onions, & Chopped Cherry Tomatoes. Served w/ choice of dressing."
+        },
+        {
+          "beer": "$6.75",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Big 'ol tray of fresh and crispy Tots! Perfect for sharing with some Pallys! (or not!)",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Big 'ol tray of fresh and crispy Tots! Perfect for sharing with some Pallys! (or not!)"
+        },
+        {
+          "beer": "$6",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Big 'ol tray of fresh and crispy fries! Perfect for sharing with some Pallys! (or not!)",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Big 'ol tray of fresh and crispy fries! Perfect for sharing with some Pallys! (or not!)"
+        }
+      ]
     },
     {
       "id": "belching-beaver-oceanside",
@@ -1286,9 +4212,36 @@
       "has_food": true,
       "maps_url": "",
       "url": "https://belchingbeaver.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "read all our latest news!",
+          "brewery": "Belching Beaver Brewery",
+          "is_guest": false,
+          "raw_style": "find all frequently asked questions here",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "find all frequently asked questions here"
+        },
+        {
+          "beer": "Facebook page",
+          "brewery": "Belching Beaver Brewery",
+          "is_guest": false,
+          "raw_style": "Twitter page",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Twitter page | Instagram page"
+        }
+      ]
     },
     {
       "id": "lost-abbey-san-marcos",
@@ -1301,9 +4254,140 @@
       "has_food": false,
       "maps_url": "",
       "url": "https://www.lostabbey.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "The Lost Abbey - Vista",
+          "brewery": "The Lost Abbey",
+          "is_guest": false,
+          "raw_style": "The Mother Ship.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "The Mother Ship. | Our Tasting Room is where you will find some of the most passionate and enthusiastic of our followers. Heated patio, event space, and our largest selection of vintage offers. | Make the Vista Pilgrimage"
+        },
+        {
+          "beer": "The Mother Ship.",
+          "brewery": "The Lost Abbey",
+          "is_guest": false,
+          "raw_style": "Our Tasting Room is where you will find some of the most passionate and enthusiastic of our followers. Heated patio, event space, and our largest selection of vintage offers.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Our Tasting Room is where you will find some of the most passionate and enthusiastic of our followers. Heated patio, event space, and our largest selection of vintage offers."
+        },
+        {
+          "beer": "The Sanctuary - San Marcos",
+          "brewery": "The Lost Abbey",
+          "is_guest": false,
+          "raw_style": "Peace be with brew.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Peace be with brew. | Nestled in the hills of North County, The Sanctuary offers a serene escape from the noise of the world. | This family-friendly refuge is where locals gather to share food, stories, and fresh pours under the open sky. A place to slow down, connect, and celebrate life\u2019s simpler sacraments. | Food trucks Wed-Sun."
+        },
+        {
+          "beer": "Peace be with brew.",
+          "brewery": "The Lost Abbey",
+          "is_guest": false,
+          "raw_style": "Nestled in the hills of North County, The Sanctuary offers a serene escape from the noise of the world.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Nestled in the hills of North County, The Sanctuary offers a serene escape from the noise of the world."
+        },
+        {
+          "beer": "The Monastery - Miralani District",
+          "brewery": "The Lost Abbey",
+          "is_guest": false,
+          "raw_style": "A place for quiet contemplation and exceptional beer.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A place for quiet contemplation and exceptional beer. | Nestled within the Miralani Makers' District, The Monastery offers a more contemplative side of The Lost Abbey experience. Inspired by the warmth of an English pub, this intimate gathering place invites guests to settle into a sofa, challenge a friend to darts, and linger over thoughtfully crafted beers. | Make the Miralani District Pilgrimage"
+        },
+        {
+          "beer": "A place for quiet contemplation and exceptional beer.",
+          "brewery": "The Lost Abbey",
+          "is_guest": false,
+          "raw_style": "Nestled within the Miralani Makers' District, The Monastery offers a more contemplative side of The Lost Abbey experience. Inspired by the warmth of an English pub, this intimate gathering place invites guests to settle into a sofa, challenge a friend to darts, and linger over thoughtfully crafted beers.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Nestled within the Miralani Makers' District, The Monastery offers a more contemplative side of The Lost Abbey experience. Inspired by the warmth of an English pub, this intimate gathering place invites guests to settle into a sofa, challenge a friend to darts, and linger over thoughtfully crafted beers."
+        },
+        {
+          "beer": "The Confessional - Cardiff",
+          "brewery": "The Lost Abbey",
+          "is_guest": false,
+          "raw_style": "Where the faithful come to confess their thirst.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Where the faithful come to confess their thirst. | A short walk from the ocean, The Confessional is equal parts coastal hideaway and spiritual experience. | The confessional booth invites beachgoers and believers alike to unburden themselves over a pint. Here, every sip is an act of repentance\u2014best followed by another. | Make the Cardiff Pilgrimage"
+        },
+        {
+          "beer": "Where the faithful come to confess their thirst.",
+          "brewery": "The Lost Abbey",
+          "is_guest": false,
+          "raw_style": "A short walk from the ocean, The Confessional is equal parts coastal hideaway and spiritual experience.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "A short walk from the ocean, The Confessional is equal parts coastal hideaway and spiritual experience."
+        },
+        {
+          "beer": "The Church - San Diego",
+          "brewery": "The Lost Abbey",
+          "is_guest": false,
+          "raw_style": "Raise your glass beneath vaulted shadows.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Raise your glass beneath vaulted shadows. | Experience the best Lost Abbey has to offer. Our large deck is perfect for events at Petco. Doggos Gus provides TJ Style Dogs and Smash Burgers. | Make the San Diego Pilgrimage"
+        },
+        {
+          "beer": "Raise your glass beneath vaulted shadows.",
+          "brewery": "The Lost Abbey",
+          "is_guest": false,
+          "raw_style": "Experience the best Lost Abbey has to offer. Our large deck is perfect for events at Petco. Doggos Gus provides TJ Style Dogs and Smash Burgers.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Experience the best Lost Abbey has to offer. Our large deck is perfect for events at Petco. Doggos Gus provides TJ Style Dogs and Smash Burgers."
+        }
+      ]
     },
     {
       "id": "duck-foot-miramar",
@@ -1316,9 +4400,75 @@
       "has_food": false,
       "maps_url": "",
       "url": "https://duckfootbeer.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "\u2026is our current Hoppy Hour beer, with fills for only $6! Everyday at",
+          "brewery": "Duck Foot Brewing Co.",
+          "is_guest": false,
+          "raw_style": "Miramar",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Miramar | and | Leucadia!"
+        },
+        {
+          "beer": "All day Mondays at",
+          "brewery": "Duck Foot Brewing Co.",
+          "is_guest": false,
+          "raw_style": "Miramar",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Miramar | and | Leucadia, | get $5 pints of:"
+        },
+        {
+          "beer": "Save 20% on all crowler & growler fills. All day every Thursday at",
+          "brewery": "Duck Foot Brewing Co.",
+          "is_guest": false,
+          "raw_style": "Miramar",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 20.0,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Miramar | and | Leucadia | ."
+        },
+        {
+          "beer": "2,346",
+          "brewery": "Duck Foot Brewing Co.",
+          "is_guest": false,
+          "raw_style": "29,682",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "29,682"
+        },
+        {
+          "beer": "We Punch Gluten In The Face \ud83d\udc4a",
+          "brewery": "Duck Foot Brewing Co.",
+          "is_guest": false,
+          "raw_style": "\ud83d\udccdSan Diego, California.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "\ud83d\udccdSan Diego, California. | Must be 21+ to engage. | Sun-Thus 12-9pm | Fri&Sat 12-10pm | @duckfootleucadia"
+        }
+      ]
     },
     {
       "id": "there-does-not-exist-slo",
@@ -1332,7 +4482,7 @@
       "maps_url": "",
       "url": "https://theredoesnotexist.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": []
     },
     {
@@ -1347,7 +4497,7 @@
       "maps_url": "",
       "url": "https://www.liquidgravitybrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": [],
       "last_error": "404 Client Error: Not Found for url: https://www.liquidgravitybrewing.com/"
     },
@@ -1362,9 +4512,140 @@
       "has_food": true,
       "maps_url": "",
       "url": "https://www.centralcoastbrewing.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "Head GamesTrivia Tuesdays at CCB/The HUB",
+          "brewery": "Central Coast Brewing",
+          "is_guest": false,
+          "raw_style": "6:30 PM-9:00 PM, Every Tuesday.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "6:30 PM-9:00 PM, Every Tuesday. | Head Games IG"
+        },
+        {
+          "beer": "Brain Stew Trivia Wednesdays at The HUB",
+          "brewery": "Central Coast Brewing",
+          "is_guest": false,
+          "raw_style": "6:30 PM - 9:00 PM, Every Wednesday.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "6:30 PM - 9:00 PM, Every Wednesday. | Free to play | Click Here For Info"
+        },
+        {
+          "beer": "Latin Night",
+          "brewery": "Central Coast Brewing",
+          "is_guest": false,
+          "raw_style": "Swing That Thang Presents:",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Swing That Thang Presents: | An evening of music and dancing. | First Sunday of the month. | No Cover!"
+        },
+        {
+          "beer": "An evening of music and dancing.",
+          "brewery": "Central Coast Brewing",
+          "is_guest": false,
+          "raw_style": "First Sunday of the month.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "First Sunday of the month. | No Cover!"
+        },
+        {
+          "beer": "Salsa Night",
+          "brewery": "Central Coast Brewing",
+          "is_guest": false,
+          "raw_style": "Swing That Thang Presents:",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Swing That Thang Presents: | An afternoon of Salsa music and dancing. | 4th Saturday of the month. | No Cover!"
+        },
+        {
+          "beer": "An afternoon of Salsa music and dancing.",
+          "brewery": "Central Coast Brewing",
+          "is_guest": false,
+          "raw_style": "4th Saturday of the month.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "4th Saturday of the month. | No Cover!"
+        },
+        {
+          "beer": "San Luis Obispo, CA 93401",
+          "brewery": "Central Coast Brewing",
+          "is_guest": false,
+          "raw_style": "805-783-2739",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "805-783-2739 | Food Menu | Pizza Menu | Beer  Menu"
+        },
+        {
+          "beer": "Hours",
+          "brewery": "Central Coast Brewing",
+          "is_guest": false,
+          "raw_style": ":",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": ": | Monday - Closed | Tuesday - Closed | Wednesday - Closed"
+        },
+        {
+          "beer": "805-783-2739",
+          "brewery": "Central Coast Brewing",
+          "is_guest": false,
+          "raw_style": "(message)",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "(message) | Beer  Menu | Food Truck Menu"
+        },
+        {
+          "beer": "Monday: 4:00 PM - 8:00 PM",
+          "brewery": "Central Coast Brewing",
+          "is_guest": false,
+          "raw_style": "Tuesday: 4:00 PM - 8:00 PM",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Tuesday: 4:00 PM - 8:00 PM | Wednesday - 4:00 PM - 8:00 PM | Thursday - 4:00 PM - 8:00 PM | Friday:  12:00 AM - 10:00 PM"
+        }
+      ]
     },
     {
       "id": "libertine-slo",
@@ -1377,9 +4658,23 @@
       "has_food": true,
       "maps_url": "",
       "url": "https://www.libertinebrewing.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "Early bird gets the worm \u2014 and the best coffee in town. Check out our",
+          "brewery": "Libertine Brewing Co.",
+          "is_guest": false,
+          "raw_style": "coffee shop",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "coffee shop | right next door to our main venue. We\u2019re serving up locally roasted drip coffee, espresso drinks, and SLO\u2019s favorite breakfast burritos daily."
+        }
+      ]
     },
     {
       "id": "humdinger-slo",
@@ -1392,9 +4687,62 @@
       "has_food": true,
       "maps_url": "",
       "url": "https://www.humdingerbrewing.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "Menus",
+          "brewery": "Humdinger Brewing",
+          "is_guest": false,
+          "raw_style": "Food Menu",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Food Menu | Beer Menu"
+        },
+        {
+          "beer": "Open today",
+          "brewery": "Humdinger Brewing",
+          "is_guest": false,
+          "raw_style": "11:30 am \u2013 08:00 pm",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "11:30 am \u2013 08:00 pm"
+        },
+        {
+          "beer": "This site is protected by reCAPTCHA and the Google",
+          "brewery": "Humdinger Brewing",
+          "is_guest": false,
+          "raw_style": "Privacy Policy",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Privacy Policy | and | Terms of Service | apply."
+        },
+        {
+          "beer": "Humdinger Brewing",
+          "brewery": "Humdinger Brewing",
+          "is_guest": false,
+          "raw_style": "116 West Branch St. #C",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "116 West Branch St. #C | Arroyo Grande, CA 93420 | US"
+        }
+      ]
     },
     {
       "id": "ancient-owl-atascadero",
@@ -1408,7 +4756,7 @@
       "maps_url": "",
       "url": "https://www.ancientowlbeergarden.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": []
     },
     {
@@ -1422,9 +4770,49 @@
       "has_food": true,
       "maps_url": "",
       "url": "https://www.firestonewalker.com/",
-      "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
-      "taps": []
+      "status": "ok",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
+      "taps": [
+        {
+          "beer": "Spotlight",
+          "brewery": "Firestone Walker Brewing Co.",
+          "is_guest": false,
+          "raw_style": "Beer Talk",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "Beer Talk | With Brewmaster Matt Brynildson. | Watch now"
+        },
+        {
+          "beer": "Are you 21 years",
+          "brewery": "Firestone Walker Brewing Co.",
+          "is_guest": false,
+          "raw_style": "of age or older?",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "of age or older?"
+        },
+        {
+          "beer": "New beer drops, brewery updates, and discounts on your beer",
+          "brewery": "Firestone Walker Brewing Co.",
+          "is_guest": false,
+          "raw_style": "gear orders.",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": null,
+          "first_seen": "2026-12-08T23:34:43.635954+00:00",
+          "notes": "gear orders."
+        }
+      ]
     },
     {
       "id": "barrelhouse-paso",
@@ -1438,7 +4826,7 @@
       "maps_url": "",
       "url": "https://www.barrelhousebrewing.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:29:31.578553+00:00",
+      "last_scraped": "2026-12-08T23:34:43.635954+00:00",
       "taps": []
     }
   ]

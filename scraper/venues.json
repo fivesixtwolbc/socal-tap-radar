@@ -1,1 +1,54 @@
-
+{
+  "repo": "socal-tap-radar",
+  "output_path": "docs/data/taplist.json",
+  "venues": [
+    {
+      "id": "bottlecraft-long-beach",
+      "name": "Bottlecraft Long Beach",
+      "branch": "Long Beach",
+      "region": "Long Beach",
+      "source_type": "untappd",
+      "url": "https://bottlecraft.com/pages/long-beach"
+    },
+    {
+      "id": "beachwood-long-beach",
+      "name": "Beachwood Brewing",
+      "branch": "Downtown Long Beach",
+      "region": "Long Beach",
+      "source_type": "custom_html",
+      "url": "https://beachwoodbrewing.com/"
+    },
+    {
+      "id": "ambitious-ales-long-beach",
+      "name": "Ambitious Ales",
+      "branch": "Bixby Knolls",
+      "region": "Long Beach",
+      "source_type": "untappd",
+      "url": "https://ambitiousales.com/"
+    },
+    {
+      "id": "everywhere-long-beach",
+      "name": "Everywhere Beer Co.",
+      "branch": "Long Beach",
+      "region": "Long Beach",
+      "source_type": "custom_html",
+      "url": "https://everywherebeer.com/"
+    },
+    {
+      "id": "green-cheek-costa-mesa",
+      "name": "Green Cheek Beer Co.",
+      "branch": "Costa Mesa",
+      "region": "OC",
+      "source_type": "custom_html",
+      "url": "https://greencheekbeer.com/"
+    },
+    {
+      "id": "there-does-not-exist-slo",
+      "name": "There Does Not Exist",
+      "branch": "San Luis Obispo",
+      "region": "SLO",
+      "source_type": "custom_html",
+      "url": "https://theredoesnotexist.com/"
+    }
+  ]
+}

@@ -10,42 +10,41 @@ def scrape_taphunter(venue: dict) -> List[TapItem]:
     soup = BeautifulSoup(html, "html.parser")
     taps: List[TapItem] = []
 
-    for tag in soup.select("nav, header, footer, script, style"):
+    for tag in soup.select("nav, header, footer, script, style, noscript"):
         tag.decompose()
 
-    # TapHunter renders each beer block with "% ABV" and brewery/style lines
-    lines = [line.strip() for line in soup.get_text("\n").splitlines() if line.strip()]
-    for idx, line in enumerate(lines):
-        abv = extract_abv(line)
-        if abv is None or "abv" not in line.lower():
+    blocks = soup.select(
+        "[class*='beer-item'], [class*='drink-item'], [class*='tap-item'], "
+        "[class*='menu-item'], li[class*='beer'], tr"
+    )
+
+    for block in blocks:
+        if block.find_parent(["nav", "header", "footer"]):
+            continue
+        lines = [ln.strip() for ln in block.get_text("\n").splitlines() if ln.strip()]
+        if not lines:
             continue
 
-        # Look 1-2 lines back for beer name
-        beer_name = ""
+        beer_name = re.sub(r"^\d+[\.)]\s*", "", lines[0]).strip(" *•-")
+        if not beer_name or is_noise_item(beer_name) or beer_name.startswith("$"):
+            continue
+
+        rest_lines = [ln for ln in lines[1:5] if not ln.startswith("$") and "oz:" not in ln.lower()]
+        joined = " | ".join(rest_lines)
+        abv = extract_abv(joined)
+
         raw_style = ""
-        for back in (1, 2):
-            if idx - back < 0:
-                continue
-            cand = re.sub(r"^\d+\.\s*", "", lines[idx - back]).strip()
-            if is_noise_item(cand) or cand.startswith("$") or "tap list" in cand.lower():
-                continue
-            if back == 1 and len(cand) < 45 and idx - 2 >= 0 and not lines[idx - 2].startswith("$"):
-                # Pattern: Line -2 = Beer Name, Line -1 = Style, Line 0 = X.X% ABV
-                possible_name = re.sub(r"^\d+\.\s*", "", lines[idx - 2]).strip()
-                if not is_noise_item(possible_name) and "tap list" not in possible_name.lower():
-                    beer_name = possible_name
-                    raw_style = cand
-                    break
-            beer_name = cand
-            break
+        brewery = venue["name"]
+        for ln in rest_lines:
+            if "abv" in ln.lower() and not raw_style:
+                cleaned_style = re.sub(r"\d+(?:\.\d+)?\s*%\s*abv\b", "", ln, flags=re.I).strip(" -|•")
+                if cleaned_style:
+                    raw_style = cleaned_style
+            elif not raw_style and len(ln) < 60:
+                raw_style = ln
+            elif len(ln) < 60 and ln != raw_style:
+                brewery = ln
 
-        if not beer_name:
-            continue
-
-        if not raw_style:
-            raw_style = re.sub(r"\d+(?:\.\d+)?\s*%\s*abv.*", "", line, flags=re.I).strip(" -|")
-
-        brewery = lines[idx + 1] if idx + 1 < len(lines) and not lines[idx + 1].startswith("$") and "oz:" not in lines[idx + 1].lower() else venue["name"]
         is_guest = (
             bool(venue.get("is_taproom_only", False))
             or (brewery.lower() not in venue["name"].lower() and venue["name"].lower() not in brewery.lower())
@@ -58,7 +57,7 @@ def scrape_taphunter(venue: dict) -> List[TapItem]:
                 is_guest=is_guest,
                 raw_style=raw_style,
                 abv=abv,
-                notes=f"{raw_style} | {brewery}".strip(" |"),
+                notes=joined,
             )
         )
 

@@ -23,6 +23,13 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+.app-shell {
+  width: 100%;
+  max-width: 780px;
+  margin: 0 auto;
+  min-height: 100dvh;
+}
+
 .app-header {
   position: sticky;
   top: 0;
@@ -194,7 +201,7 @@ h1 {
 }
 
 .venue-list {
-  padding: 12px 14px;
+  padding: 14px;
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -204,7 +211,7 @@ h1 {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 14px;
-  padding: 14px;
+  padding: 14px 16px;
 }
 
 .venue-header {

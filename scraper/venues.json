@@ -62,8 +62,8 @@
       "lng": -118.1982,
       "dog_friendly": true,
       "has_food": true,
-      "source_type": "taphunter",
-      "url": "https://www.taphunter.com/location/long-beach-beer-lab/5145720546525184"
+      "source_type": "custom_html",
+      "url": "https://www.lbbeer.com/on-tap"
     },
     {
       "id": "beer-lab-zaferia",
@@ -74,8 +74,8 @@
       "lng": -118.1444,
       "dog_friendly": true,
       "has_food": true,
-      "source_type": "taphunter",
-      "url": "https://www.taphunter.com/location/long-beach-beer-lab/5145720546525184"
+      "source_type": "custom_html",
+      "url": "https://www.lbbeer.com/on-tap"
     },
     {
       "id": "ism-brewing-lb",
@@ -98,8 +98,9 @@
       "lng": -118.3164,
       "dog_friendly": true,
       "has_food": false,
+      "render_js": true,
       "source_type": "custom_html",
-      "url": "https://www.smogcitybrewing.com/"
+      "url": "https://www.smogcitybrewing.com/torrance-taplist"
     },
     {
       "id": "farfield-lawndale",

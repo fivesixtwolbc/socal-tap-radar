@@ -7,6 +7,7 @@ const state = {
   data: null,
   query: "",
   region: "All",
+  venueId: "All",
   style: "All",
   abv: "all",
   savedOnly: false,
@@ -20,6 +21,7 @@ const state = {
     foodOnly: false,
   },
   savedIds: new Set(loadSavedIds()),
+  collapsedIds: new Set(),
 };
 
 function loadSavedIds() {
@@ -66,6 +68,20 @@ function isNewlyTapped(firstSeen) {
   const ts = Date.parse(firstSeen);
   if (Number.isNaN(ts)) return false;
   return Date.now() - ts <= NEW_WINDOW_MS;
+}
+
+function cleanDisplayBeer(name) {
+  return String(name || "")
+    .replace(/^\*+\s*/, "")
+    .replace(/\s+NEW$/i, "")
+    .trim();
+}
+
+function cleanDisplayStyle(style) {
+  return String(style || "")
+    .replace(/\s*-\s*$/, "")
+    .replace(/^\s*-\s*/, "")
+    .trim();
 }
 
 function formatAbv(abv) {
@@ -134,8 +150,32 @@ function matchesTapFilters(tap, venue) {
   return true;
 }
 
+function populateVenueDropdown() {
+  const select = document.getElementById("venue-select");
+  if (!select || !state.data || !Array.isArray(state.data.venues)) return;
+
+  const currentVal = state.venueId;
+  const sortedVenues = [...state.data.venues].sort((a, b) =>
+    `${a.name} ${a.branch || ""}`.localeCompare(`${b.name} ${b.branch || ""}`)
+  );
+
+  select.innerHTML = `<option value="All">All Venues</option>`;
+  for (const v of sortedVenues) {
+    if (state.region !== "All" && v.region !== state.region) continue;
+    const label = v.branch ? `${v.name} – ${v.branch}` : v.name;
+    const opt = document.createElement("option");
+    opt.value = v.id;
+    opt.textContent = label;
+    select.appendChild(opt);
+  }
+
+  const validValues = new Set([...select.options].map((o) => o.value));
+  state.venueId = validValues.has(currentVal) ? currentVal : "All";
+  select.value = state.venueId;
+}
+
 function renderTapRow(tap, venue) {
-  const beerName = (tap.beer || "").trim();
+  const beerName = cleanDisplayBeer(tap.beer);
   if (!beerName) return "";
 
   const breweryName = (tap.brewery || "").trim();
@@ -148,7 +188,7 @@ function renderTapRow(tap, venue) {
     : escapeHtml(beerName);
 
   // Line 2: Style and ABV (when available)
-  const styleText = (tap.raw_style || tap.normalized_style || "").trim();
+  const styleText = cleanDisplayStyle(tap.raw_style || tap.normalized_style || "");
   const abvText = formatAbv(tap.abv);
   const metaParts = [styleText, abvText].filter(Boolean);
   const metaLine = metaParts.length
@@ -185,8 +225,9 @@ function renderTapRow(tap, venue) {
   `;
 }
 
-function renderVenueCard(venue, filteredTaps, distanceMiles) {
+function renderVenueCard(venue, filteredTaps, distanceMiles, forceExpanded = false) {
   const isSaved = state.savedIds.has(venue.id);
+  const isExpanded = forceExpanded || !state.collapsedIds.has(venue.id);
   const branchLabel = venue.branch ? ` – ${venue.branch}` : "";
   const distText =
     typeof distanceMiles === "number" ? `${distanceMiles.toFixed(1)} mi` : "";
@@ -205,16 +246,27 @@ function renderVenueCard(venue, filteredTaps, distanceMiles) {
   if (venue.dog_friendly) perks.push(`<span class="perk-tag">🐕 Dog OK</span>`);
   if (venue.has_food) perks.push(`<span class="perk-tag">🍔 Food</span>`);
 
-  const rowsHtml = filteredTaps.map((t) => renderTapRow(t, venue)).filter(Boolean).join("");
-  const bodyHtml = rowsHtml
-    ? `<ul class="tap-board-list">${rowsHtml}</ul>`
-    : `<p class="empty-state">No matching taps (${escapeHtml(venue.status || "empty")}).</p>`;
+  let bodyHtml = "";
+  if (isExpanded) {
+    const rowsHtml = filteredTaps.map((t) => renderTapRow(t, venue)).filter(Boolean).join("");
+    bodyHtml = rowsHtml
+      ? `<ul class="tap-board-list">${rowsHtml}</ul>`
+      : `<p class="empty-state">No matching taps (${escapeHtml(venue.status || "empty")}).</p>`;
+  }
 
   return `
     <article class="venue-card" data-venue-id="${escapeHtml(venue.id)}">
       <div class="venue-header">
         <div>
-          <h2 class="venue-title">${escapeHtml(venue.name)}${escapeHtml(branchLabel)}</h2>
+          <button
+            type="button"
+            class="venue-toggle-btn"
+            data-toggle-venue="${escapeHtml(venue.id)}"
+            aria-expanded="${isExpanded ? "true" : "false"}"
+          >
+            <h2 class="venue-title">${escapeHtml(venue.name)}${escapeHtml(branchLabel)}</h2>
+            <span class="venue-chevron" aria-hidden="true">${isExpanded ? "▾" : "▸"}</span>
+          </button>
           <div class="venue-sub">${subParts.map(escapeHtml).join(" · ")}</div>
         </div>
         <div class="venue-actions">
@@ -238,6 +290,8 @@ function renderVenueCard(venue, filteredTaps, distanceMiles) {
 }
 
 function render() {
+  populateVenueDropdown();
+
   const listEl = document.getElementById("venue-list");
   const statusEl = document.getElementById("status-bar");
 
@@ -254,8 +308,12 @@ function render() {
     state.toggles.guestOnly ||
     Boolean(state.query.trim());
 
+  const forceExpanded =
+    state.venueId !== "All" || Boolean(state.query.trim()) || hasTapFilter;
+
   const enriched = state.data.venues
     .filter((v) => {
+      if (state.venueId !== "All" && v.id !== state.venueId) return false;
       if (state.region !== "All" && v.region !== state.region) return false;
       if (state.savedOnly && !state.savedIds.has(v.id)) return false;
       if (state.toggles.dogOnly && !v.dog_friendly) return false;
@@ -294,7 +352,9 @@ function render() {
   });
 
   listEl.innerHTML = enriched.length
-    ? enriched.map((e) => renderVenueCard(e.venue, e.matchingTaps, e.dist)).join("")
+    ? enriched
+        .map((e) => renderVenueCard(e.venue, e.matchingTaps, e.dist, forceExpanded))
+        .join("")
     : `<p class="empty-state">No venues or taps match your current filters.</p>`;
 
   const updatedLabel = state.data.last_updated
@@ -348,6 +408,11 @@ function bindEvents() {
     });
   });
 
+  document.getElementById("venue-select").addEventListener("change", (e) => {
+    state.venueId = e.target.value;
+    render();
+  });
+
   const savedPill = document.getElementById("saved-pill");
   savedPill.addEventListener("click", () => {
     state.savedOnly = !state.savedOnly;
@@ -397,10 +462,12 @@ function bindEvents() {
     searchInput.value = "";
     clearBtn.hidden = true;
     state.region = "All";
+    state.venueId = "All";
     state.style = "All";
     state.abv = "all";
     state.savedOnly = false;
     state.sortBy = "distance";
+    state.collapsedIds.clear();
     Object.keys(state.toggles).forEach((k) => {
       state.toggles[k] = false;
     });
@@ -409,6 +476,7 @@ function bindEvents() {
     document.querySelector('#region-pills .pill[data-region="All"]')?.classList.add("active");
     document.querySelector('#style-pills .pill[data-style="All"]')?.classList.add("active");
     document.querySelector('#abv-pills .pill[data-abv="all"]')?.classList.add("active");
+    document.getElementById("venue-select").value = "All";
     document.getElementById("sort-select").value = "distance";
     render();
   });
@@ -436,6 +504,19 @@ function bindEvents() {
   });
 
   document.getElementById("venue-list").addEventListener("click", (e) => {
+    const toggleBtn = e.target.closest("[data-toggle-venue]");
+    if (toggleBtn) {
+      const id = toggleBtn.dataset.toggleVenue;
+      if (!id) return;
+      if (state.collapsedIds.has(id)) {
+        state.collapsedIds.delete(id);
+      } else {
+        state.collapsedIds.add(id);
+      }
+      render();
+      return;
+    }
+
     const saveBtn = e.target.closest(".save-btn");
     if (!saveBtn) return;
     const id = saveBtn.dataset.id;

@@ -11,93 +11,103 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="app-header">
-    <div class="header-top">
-      <div>
-        <h1>SoCal Tap Radar</h1>
-        <p id="status-bar" class="status-bar">Loading tap lists...</p>
-      </div>
-      <div class="header-actions">
-        <button id="gps-btn" type="button" class="icon-btn" title="Use current location">GPS</button>
-        <button id="refresh-btn" type="button" class="icon-btn" title="Refresh data">↻</button>
-      </div>
-    </div>
-
-    <div class="search-row">
-      <input
-        id="search-input"
-        type="search"
-        placeholder="Search beer, brewery, style, or hops (Citra, Nelson)..."
-        autocomplete="off"
-      />
-      <button id="clear-search-btn" type="button" class="ghost-btn" hidden>Clear</button>
-    </div>
-
-    <div id="region-pills" class="pill-row" aria-label="Regions">
-      <button type="button" class="pill active" data-region="All">All</button>
-      <button type="button" class="pill" data-region="Long Beach">Long Beach</button>
-      <button type="button" class="pill" data-region="OC">OC</button>
-      <button type="button" class="pill" data-region="LA">LA</button>
-      <button type="button" class="pill" data-region="SD">SD</button>
-      <button type="button" class="pill" data-region="SLO">SLO</button>
-      <button type="button" id="saved-pill" class="pill" data-saved="toggle">★ Saved</button>
-    </div>
-
-    <div class="filter-toolbar">
-      <button id="toggle-filters-btn" type="button" class="secondary-btn">Filters</button>
-      <label class="sort-control">
-        <span>Sort:</span>
-        <select id="sort-select">
-          <option value="distance">Nearest</option>
-          <option value="name">Venue A–Z</option>
-          <option value="taps">Most Taps</option>
-        </select>
-      </label>
-      <button id="reset-filters-btn" type="button" class="ghost-btn">Reset</button>
-    </div>
-
-    <section id="filter-drawer" class="filter-drawer" hidden>
-      <div class="filter-group">
-        <span class="filter-label">Style / Vibe</span>
-        <div id="style-pills" class="pill-row wrap">
-          <button type="button" class="pill active" data-style="All">All Styles</button>
-          <button type="button" class="pill" data-style="WCIPA">WCIPA</button>
-          <button type="button" class="pill" data-style="Hazy">Hazy</button>
-          <button type="button" class="pill" data-style="Hoppy">Hoppy</button>
-          <button type="button" class="pill" data-style="Pilsner / Lager">Pilsner / Lager</button>
-          <button type="button" class="pill" data-style="Light & Crispy">Light & Crispy</button>
-          <button type="button" class="pill" data-style="Sour / Wild">Sour / Wild</button>
-          <button type="button" class="pill" data-style="Stout / Dark">Stout / Dark</button>
-          <button type="button" class="pill" data-style="Dark & Heavy">Dark & Heavy</button>
-          <button type="button" class="pill" data-style="Dark & Malty">Dark & Malty</button>
-          <button type="button" class="pill" data-style="Other / Specialty">Other / Specialty</button>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="header-top">
+        <div>
+          <h1>SoCal Tap Radar</h1>
+          <p id="status-bar" class="status-bar">Loading tap lists...</p>
+        </div>
+        <div class="header-actions">
+          <button id="gps-btn" type="button" class="icon-btn" title="Use current location">GPS</button>
+          <button id="refresh-btn" type="button" class="icon-btn" title="Refresh data">↻</button>
         </div>
       </div>
 
-      <div class="filter-group">
-        <span class="filter-label">ABV Range</span>
-        <div id="abv-pills" class="pill-row wrap">
-          <button type="button" class="pill active" data-abv="all">Any ABV</button>
-          <button type="button" class="pill" data-abv="under55">Under 5.5%</button>
-          <button type="button" class="pill" data-abv="55to79">5.5% – 7.9%</button>
-          <button type="button" class="pill" data-abv="80plus">8.0%+ ABV</button>
-        </div>
+      <div class="search-row">
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Search beer, brewery, style, or hops (Citra, Nelson)..."
+          autocomplete="off"
+        />
+        <button id="clear-search-btn" type="button" class="ghost-btn" hidden>Clear</button>
       </div>
 
-      <div class="filter-group">
-        <span class="filter-label">Tap & Venue Options</span>
-        <div class="pill-row wrap">
-          <button type="button" class="pill" data-toggle="newOnly">Newly Tapped</button>
-          <button type="button" class="pill" data-toggle="houseOnly">House Pours</button>
-          <button type="button" class="pill" data-toggle="guestOnly">Guest Pours</button>
-          <button type="button" class="pill" data-toggle="dogOnly">Dog-Friendly</button>
-          <button type="button" class="pill" data-toggle="foodOnly">Food / Kitchen</button>
-        </div>
+      <div id="region-pills" class="pill-row" aria-label="Regions">
+        <button type="button" class="pill" data-region="All">All</button>
+        <button type="button" class="pill active" data-region="Long Beach">Long Beach</button>
+        <button type="button" class="pill" data-region="OC">OC</button>
+        <button type="button" class="pill" data-region="LA">LA</button>
+        <button type="button" class="pill" data-region="SD">SD</button>
+        <button type="button" class="pill" data-region="SLO">SLO</button>
+        <button type="button" id="saved-pill" class="pill" data-saved="toggle">★ Saved</button>
       </div>
-    </section>
-  </header>
 
-  <main id="venue-list" class="venue-list"></main>
+      <div class="filter-toolbar">
+        <button id="toggle-filters-btn" type="button" class="secondary-btn">Filters</button>
+        <div class="toolbar-dropdowns">
+          <label class="sort-control">
+            <span>Venue:</span>
+            <select id="venue-select">
+              <option value="All">All Venues</option>
+            </select>
+          </label>
+          <label class="sort-control">
+            <span>Sort:</span>
+            <select id="sort-select">
+              <option value="distance">Nearest</option>
+              <option value="name">Venue A–Z</option>
+              <option value="taps">Most Taps</option>
+            </select>
+          </label>
+        </div>
+        <button id="reset-filters-btn" type="button" class="ghost-btn">Reset</button>
+      </div>
+
+      <section id="filter-drawer" class="filter-drawer" hidden>
+        <div class="filter-group">
+          <span class="filter-label">Style / Vibe</span>
+          <div id="style-pills" class="pill-row wrap">
+            <button type="button" class="pill active" data-style="All">All Styles</button>
+            <button type="button" class="pill" data-style="WCIPA">WCIPA</button>
+            <button type="button" class="pill" data-style="Hazy">Hazy</button>
+            <button type="button" class="pill" data-style="Hoppy">Hoppy</button>
+            <button type="button" class="pill" data-style="Pilsner / Lager">Pilsner / Lager</button>
+            <button type="button" class="pill" data-style="Light & Crispy">Light & Crispy</button>
+            <button type="button" class="pill" data-style="Sour / Wild">Sour / Wild</button>
+            <button type="button" class="pill" data-style="Stout / Dark">Stout / Dark</button>
+            <button type="button" class="pill" data-style="Dark & Heavy">Dark & Heavy</button>
+            <button type="button" class="pill" data-style="Dark & Malty">Dark & Malty</button>
+            <button type="button" class="pill" data-style="Other / Specialty">Other / Specialty</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">ABV Range</span>
+          <div id="abv-pills" class="pill-row wrap">
+            <button type="button" class="pill active" data-abv="all">Any ABV</button>
+            <button type="button" class="pill" data-abv="under55">Under 5.5%</button>
+            <button type="button" class="pill" data-abv="55to79">5.5% – 7.9%</button>
+            <button type="button" class="pill" data-abv="80plus">8.0%+ ABV</button>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Tap & Venue Options</span>
+          <div class="pill-row wrap">
+            <button type="button" class="pill" data-toggle="newOnly">Newly Tapped</button>
+            <button type="button" class="pill" data-toggle="houseOnly">House Pours</button>
+            <button type="button" class="pill" data-toggle="guestOnly">Guest Pours</button>
+            <button type="button" class="pill" data-toggle="dogOnly">Dog-Friendly</button>
+            <button type="button" class="pill" data-toggle="foodOnly">Food / Kitchen</button>
+          </div>
+        </div>
+      </section>
+    </header>
+
+    <main id="venue-list" class="venue-list"></main>
+  </div>
 
   <script src="app.js"></script>
 </body>

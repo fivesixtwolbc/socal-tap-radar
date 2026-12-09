@@ -33,11 +33,20 @@ def fetch_html(url: str, timeout: int = 20, render_js: bool = False) -> str:
         with sync_playwright() as p:
             browser = p.chromium.launch(headless=True)
             page = browser.new_page(user_agent=DEFAULT_HEADERS["User-Agent"])
-            page.goto(url, wait_until="networkidle", timeout=timeout * 1000)
-            page.wait_for_timeout(2000)
-            html = page.content()
+            page.goto(url, wait_until="domcontentloaded", timeout=timeout * 1000)
+            page.wait_for_timeout(3500)
+
+            chunks = [page.content()]
+            for frame in page.frames:
+                if frame == page.main_frame:
+                    continue
+                try:
+                    chunks.append(frame.content())
+                except Exception:
+                    pass
+
             browser.close()
-            return html
+            return "\n".join(chunks)
 
     resp = requests.get(url, headers=DEFAULT_HEADERS, timeout=timeout)
     resp.raise_for_status()

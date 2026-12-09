@@ -20,6 +20,7 @@ class TapItem:
     normalized_style: str = "Other / Specialty"
     style_tags: List[str] = field(default_factory=list)
     abv: float | None = None
+    price: str = ""
     first_seen: str = ""
     notes: str = ""
 
@@ -30,6 +31,7 @@ class TapItem:
 def fetch_html(url: str, timeout: int = 20, render_js: bool = False) -> str:
     if render_js:
         from playwright.sync_api import sync_playwright
+
         with sync_playwright() as p:
             browser = p.chromium.launch(headless=True)
             page = browser.new_page(user_agent=DEFAULT_HEADERS["User-Agent"])

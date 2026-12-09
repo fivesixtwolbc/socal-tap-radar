@@ -1,343 +1,460 @@
-const BELLFLOWER_COORDS = { lat: 33.8817, lng: -118.1170 };
-const NEW_TAP_HOURS = 48;
+const DATA_URL = "data/taplist.json";
+const SAVED_KEY = "socal_tap_radar_saved_v1";
+const BELLFLOWER = { lat: 33.8803, lng: -118.1170 };
+const NEW_WINDOW_MS = 48 * 60 * 60 * 1000;
 
 const state = {
-  venues: [],
-  lastUpdated: null,
-  search: "",
+  data: null,
+  query: "",
   region: "All",
   style: "All",
   abv: "all",
-  houseOnly: false,
-  guestOnly: false,
-  newlyTappedOnly: false,
-  dogFriendlyOnly: false,
-  foodOnly: false,
-  userCoords: null,
-  savedIds: new Set(JSON.parse(localStorage.getItem("saved_venues") || "[]")),
-  collapsedIds: new Set()
+  savedOnly: false,
+  sortBy: "distance",
+  origin: { ...BELLFLOWER, label: "Bellflower" },
+  toggles: {
+    newOnly: false,
+    houseOnly: false,
+    guestOnly: false,
+    dogOnly: false,
+    foodOnly: false,
+  },
+  savedIds: new Set(loadSavedIds()),
 };
 
-function haversineMiles(lat1, lon1, lat2, lon2) {
-  if (lat1 == null || lon1 == null || lat2 == null || lon2 == null) return null;
-  const toRad = (deg) => (deg * Math.PI) / 180;
+function loadSavedIds() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(SAVED_KEY) || "[]");
+    return Array.isArray(raw) ? raw : [];
+  } catch {
+    return [];
+  }
+}
+
+function persistSavedIds() {
+  try {
+    localStorage.setItem(SAVED_KEY, JSON.stringify([...state.savedIds]));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+function escapeHtml(value) {
+  return String(value ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function haversineMiles(lat1, lng1, lat2, lng2) {
+  if ([lat1, lng1, lat2, lng2].some((v) => typeof v !== "number" || Number.isNaN(v))) {
+    return null;
+  }
+  const toRad = (d) => (d * Math.PI) / 180;
   const R = 3958.8;
   const dLat = toRad(lat2 - lat1);
-  const dLon = toRad(lon2 - lon1);
+  const dLng = toRad(lng2 - lng1);
   const a =
     Math.sin(dLat / 2) ** 2 +
-    Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLon / 2) ** 2;
+    Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLng / 2) ** 2;
   return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
 }
 
-function isNewlyTapped(firstSeenIso) {
-  if (!firstSeenIso) return false;
-  const diffHours = (Date.now() - new Date(firstSeenIso).getTime()) / 36e5;
-  return diffHours >= 0 && diffHours <= NEW_TAP_HOURS;
+function isNewlyTapped(firstSeen) {
+  if (!firstSeen) return false;
+  const ts = Date.parse(firstSeen);
+  if (Number.isNaN(ts)) return false;
+  return Date.now() - ts <= NEW_WINDOW_MS;
 }
 
-function matchesStyle(tap, selectedStyle) {
-  if (selectedStyle === "All") return true;
-  const tags = tap.style_tags || [tap.normalized_style];
-  if (tags.includes(selectedStyle)) return true;
-
-  // Fallback mapping for legacy single-tag JSON entries
-  const norm = (tap.normalized_style || "").toLowerCase();
-  const raw = `${tap.raw_style || ""} ${tap.notes || ""}`.toLowerCase();
-  const abv = parseFloat(tap.abv) || 0;
-
-  if (selectedStyle === "Hoppy") {
-    return norm === "wcipa" || norm === "hazy" || /\bipa\b|\bpale ale\b|\bhop/.test(raw);
+function formatAbv(abv) {
+  if (abv === null || abv === undefined || abv === "") return "";
+  const num = Number(abv);
+  if (Number.isFinite(num) && num > 0) {
+    return `${num.toFixed(1).replace(/\.0$/, "")}% ABV`;
   }
-  if (selectedStyle === "Light & Crispy") {
-    return norm === "pilsner / lager" || /\bpils|\blager|\bhelles|\bkolsch|\bkölsch|\bblonde/.test(raw);
-  }
-  if (selectedStyle === "Dark & Malty") {
-    return norm === "stout / dark" && abv < 8.0;
-  }
-  if (selectedStyle === "Dark & Heavy") {
-    return (norm === "stout / dark" && abv >= 8.0) || /\bimperial stout|\bbarrel|\bbarleywine/.test(raw);
-  }
-  return false;
+  const str = String(abv).trim();
+  if (!str) return "";
+  return /abv/i.test(str) ? str : `${str}% ABV`;
 }
 
-function matchesAbv(tap, abvFilter) {
-  if (abvFilter === "all") return true;
-  const val = parseFloat(tap.abv);
-  if (Number.isNaN(val)) return false;
-  if (abvFilter === "session") return val < 5.5;
-  if (abvFilter === "standard") return val >= 5.5 && val < 8.0;
-  if (abvFilter === "heavy") return val >= 8.0;
+function formatPrice(price) {
+  if (price === null || price === undefined) return "";
+  const clean = String(price).trim();
+  if (!clean) return "";
+  return clean.startsWith("$") ? clean : `$${clean}`;
+}
+
+function matchesAbvFilter(abv, filterKey) {
+  if (filterKey === "all") return true;
+  const num = Number(abv);
+  if (!Number.isFinite(num) || num <= 0) return false;
+  if (filterKey === "under55") return num < 5.5;
+  if (filterKey === "55to79") return num >= 5.5 && num <= 7.9;
+  if (filterKey === "80plus") return num >= 8.0;
   return true;
 }
 
-function updateBadgeCount() {
-  let count = 0;
-  if (state.abv !== "all") count++;
-  if (state.houseOnly) count++;
-  if (state.guestOnly) count++;
-  if (state.newlyTappedOnly) count++;
-  if (state.dogFriendlyOnly) count++;
-  if (state.foodOnly) count++;
+function matchesTapFilters(tap, venue) {
+  if (state.style !== "All") {
+    const tags = Array.isArray(tap.style_tags) ? tap.style_tags : [];
+    const primary = tap.normalized_style || "";
+    if (!tags.includes(state.style) && primary !== state.style) return false;
+  }
 
-  const badge = document.getElementById("filter-badge");
-  badge.textContent = count;
-  badge.classList.toggle("hidden", count === 0);
+  if (!matchesAbvFilter(tap.abv, state.abv)) return false;
+
+  if (state.toggles.newOnly && !isNewlyTapped(tap.first_seen)) return false;
+
+  const isGuest = Boolean(tap.is_guest || venue.is_taproom_only);
+  if (state.toggles.houseOnly && isGuest) return false;
+  if (state.toggles.guestOnly && !isGuest) return false;
+
+  if (state.query) {
+    const q = state.query.toLowerCase();
+    const haystack = [
+      tap.beer,
+      tap.brewery,
+      tap.raw_style,
+      tap.normalized_style,
+      ...(Array.isArray(tap.style_tags) ? tap.style_tags : []),
+      tap.notes,
+      tap.description,
+      venue.name,
+      venue.branch,
+      venue.region,
+    ]
+      .filter(Boolean)
+      .join(" ")
+      .toLowerCase();
+    if (!haystack.includes(q)) return false;
+  }
+
+  return true;
+}
+
+function renderTapRow(tap, venue) {
+  const beerName = (tap.beer || "").trim();
+  if (!beerName) return "";
+
+  const breweryName = (tap.brewery || "").trim();
+  const showBrewery =
+    breweryName && breweryName.toLowerCase() !== beerName.toLowerCase();
+
+  // Line 1: Beer name - Brewery / Manufacturer
+  const titleLine = showBrewery
+    ? `${escapeHtml(beerName)} <span class="tap-dash">-</span> <span class="tap-brewery">${escapeHtml(breweryName)}</span>`
+    : escapeHtml(beerName);
+
+  // Line 2: Style and ABV (when available)
+  const styleText = (tap.raw_style || tap.normalized_style || "").trim();
+  const abvText = formatAbv(tap.abv);
+  const metaParts = [styleText, abvText].filter(Boolean);
+  const metaLine = metaParts.length
+    ? `<div class="tap-meta">${metaParts.map(escapeHtml).join(' <span class="tap-sep">·</span> ')}</div>`
+    : "";
+
+  // Line 3: Short description (optional)
+  const descRaw = (tap.description || tap.notes || "").trim();
+  const cleanDesc =
+    descRaw && descRaw.toLowerCase() !== styleText.toLowerCase() ? descRaw : "";
+  const descLine = cleanDesc
+    ? `<div class="tap-desc">${escapeHtml(cleanDesc)}</div>`
+    : "";
+
+  // Line 4: Price (optional)
+  const priceText = formatPrice(tap.price);
+  const priceLine = priceText
+    ? `<div class="tap-price">${escapeHtml(priceText)}</div>`
+    : "";
+
+  const newBadge = isNewlyTapped(tap.first_seen)
+    ? `<span class="tap-new-pill">NEW</span>`
+    : "";
+
+  return `
+    <li class="tap-board-row">
+      <div class="tap-board-main">
+        <div class="tap-title-line">${titleLine}${newBadge}</div>
+        ${metaLine}
+        ${descLine}
+      </div>
+      ${priceLine}
+    </li>
+  `;
+}
+
+function renderVenueCard(venue, filteredTaps, distanceMiles) {
+  const isSaved = state.savedIds.has(venue.id);
+  const branchLabel = venue.branch ? ` – ${venue.branch}` : "";
+  const distText =
+    typeof distanceMiles === "number" ? `${distanceMiles.toFixed(1)} mi` : "";
+  const tapCountText = `${filteredTaps.length} ${
+    filteredTaps.length === 1 ? "tap" : "taps"
+  }`;
+  const subParts = [distText, tapCountText, venue.region].filter(Boolean);
+
+  const mapsUrl =
+    venue.maps_url ||
+    (typeof venue.lat === "number" && typeof venue.lng === "number"
+      ? `https://maps.google.com/?q=${venue.lat},${venue.lng}`
+      : "");
+
+  const perks = [];
+  if (venue.dog_friendly) perks.push(`<span class="perk-tag">🐕 Dog OK</span>`);
+  if (venue.has_food) perks.push(`<span class="perk-tag">🍔 Food</span>`);
+
+  const rowsHtml = filteredTaps.map((t) => renderTapRow(t, venue)).filter(Boolean).join("");
+  const bodyHtml = rowsHtml
+    ? `<ul class="tap-board-list">${rowsHtml}</ul>`
+    : `<p class="empty-state">No matching taps (${escapeHtml(venue.status || "empty")}).</p>`;
+
+  return `
+    <article class="venue-card" data-venue-id="${escapeHtml(venue.id)}">
+      <div class="venue-header">
+        <div>
+          <h2 class="venue-title">${escapeHtml(venue.name)}${escapeHtml(branchLabel)}</h2>
+          <div class="venue-sub">${subParts.map(escapeHtml).join(" · ")}</div>
+        </div>
+        <div class="venue-actions">
+          <button
+            type="button"
+            class="chip-btn save-btn ${isSaved ? "saved" : ""}"
+            data-id="${escapeHtml(venue.id)}"
+            aria-label="Save venue"
+          >${isSaved ? "★" : "☆"}</button>
+          ${
+            mapsUrl
+              ? `<a class="chip-btn" href="${escapeHtml(mapsUrl)}" target="_blank" rel="noopener">Maps</a>`
+              : ""
+          }
+        </div>
+      </div>
+      ${perks.length ? `<div class="venue-perks">${perks.join("")}</div>` : ""}
+      ${bodyHtml}
+    </article>
+  `;
 }
 
 function render() {
-  updateBadgeCount();
-  const container = document.getElementById("venue-list");
-  const origin = state.userCoords || BELLFLOWER_COORDS;
-  const query = state.search.trim().toLowerCase();
+  const listEl = document.getElementById("venue-list");
+  const statusEl = document.getElementById("status-bar");
 
-  const processed = state.venues
-    .filter((v) => {
-      if (state.region === "Saved" && !state.savedIds.has(v.id)) return false;
-      if (state.region !== "All" && state.region !== "Saved" && v.region !== state.region) return false;
-      if (state.dogFriendlyOnly && !v.dog_friendly) return false;
-      if (state.foodOnly && !v.has_food) return false;
-      return true;
-    })
-    .map((v) => {
-      const dist = haversineMiles(origin.lat, origin.lng, v.lat, v.lng);
-      const filteredTaps = (v.taps || []).filter((tap) => {
-        if (!matchesStyle(tap, state.style)) return false;
-        if (!matchesAbv(tap, state.abv)) return false;
-        if (state.houseOnly && tap.is_guest) return false;
-        if (state.guestOnly && !tap.is_guest) return false;
-        if (state.newlyTappedOnly && !isNewlyTapped(tap.first_seen)) return false;
-
-        if (query) {
-          const hay = `${tap.beer} ${tap.brewery} ${tap.raw_style} ${tap.notes} ${v.name} ${v.branch}`.toLowerCase();
-          if (!hay.includes(query)) return false;
-        }
-        return true;
-      });
-
-      return { ...v, dist, filteredTaps };
-    })
-    .filter((v) => {
-      // Hide venues with 0 matching taps when a beer filter or search is active
-      const hasBeerFilter =
-        query ||
-        state.style !== "All" ||
-        state.abv !== "all" ||
-        state.houseOnly ||
-        state.guestOnly ||
-        state.newlyTappedOnly;
-      return hasBeerFilter ? v.filteredTaps.length > 0 : true;
-    })
-    .sort((a, b) => {
-      if (a.dist != null && b.dist != null) return a.dist - b.dist;
-      if (a.dist != null) return -1;
-      if (b.dist != null) return 1;
-      return a.name.localeCompare(b.name);
-    });
-
-  if (!processed.length) {
-    container.innerHTML = `<div class="empty-state">No matching taps or venues found. Try clearing a filter.</div>`;
+  if (!state.data || !Array.isArray(state.data.venues)) {
+    listEl.innerHTML = `<p class="empty-state">No tap list data loaded yet.</p>`;
     return;
   }
 
-  container.innerHTML = processed
-    .map((v) => {
-      const isSaved = state.savedIds.has(v.id);
-      const isCollapsed = state.collapsedIds.has(v.id);
-      const mapsHref = v.maps_url || `https://maps.google.com/?q=${encodeURIComponent(`${v.name} ${v.branch}`)}`;
-      const distLabel = v.dist != null ? `${v.dist.toFixed(1)} mi` : v.region;
+  const hasTapFilter =
+    state.style !== "All" ||
+    state.abv !== "all" ||
+    state.toggles.newOnly ||
+    state.toggles.houseOnly ||
+    state.toggles.guestOnly ||
+    Boolean(state.query.trim());
 
-      const tapRowsHtml = v.filteredTaps.length
-        ? v.filteredTaps
-            .map((t) => {
-              const isNew = isNewlyTapped(t.first_seen);
-              const guestBadge = t.is_guest ? ` · Guest (${t.brewery})` : "";
-              const newBadge = isNew ? `🆕 ` : "";
-              return `
-                <div class="tap-row">
-                  <div>
-                    <div class="tap-name">${newBadge}${t.beer}</div>
-                    <div class="tap-sub">${t.raw_style || t.normalized_style}${guestBadge}</div>
-                  </div>
-                  <div class="tap-right">
-                    <span class="style-tag">${t.normalized_style || "Beer"}</span>
-                    ${t.abv != null && t.abv !== "" ? `<span class="abv-text">${t.abv}%</span>` : ""}
-                  </div>
-                </div>
-              `;
-            })
-            .join("")
-        : `<div class="tap-sub" style="padding: 8px 0;">No live taps scraped yet (${v.status}).</div>`;
-
-      return `
-        <article class="venue-card">
-          <div class="venue-header" data-toggle-card="${v.id}">
-            <div>
-              <h2 class="venue-title">${v.name}${v.branch ? ` – ${v.branch}` : ""}</h2>
-              <div class="venue-meta">
-                <span class="meta-chip">${distLabel}</span>
-                <span class="meta-chip">${v.filteredTaps.length} taps</span>
-                ${v.dog_friendly ? `<span class="meta-chip">🐕 Dog OK</span>` : ""}
-                ${v.has_food ? `<span class="meta-chip">🍔 Food</span>` : ""}
-              </div>
-            </div>
-            <div class="venue-controls">
-              <button class="star-btn ${isSaved ? "saved" : ""}" data-star="${v.id}" aria-label="Save Venue">
-                ${isSaved ? "★" : "☆"}
-              </button>
-              <a class="maps-link" href="${mapsHref}" target="_blank" rel="noopener">Maps</a>
-            </div>
-          </div>
-          <div class="tap-table ${isCollapsed ? "hidden" : ""}">
-            ${tapRowsHtml}
-          </div>
-        </article>
-      `;
+  const enriched = state.data.venues
+    .filter((v) => {
+      if (state.region !== "All" && v.region !== state.region) return false;
+      if (state.savedOnly && !state.savedIds.has(v.id)) return false;
+      if (state.toggles.dogOnly && !v.dog_friendly) return false;
+      if (state.toggles.foodOnly && !v.has_food) return false;
+      return true;
     })
-    .join("");
+    .map((v) => {
+      const taps = Array.isArray(v.taps) ? v.taps : [];
+      const matchingTaps = taps.filter((t) => matchesTapFilters(t, v));
+      const dist = haversineMiles(state.origin.lat, state.origin.lng, v.lat, v.lng);
+      return { venue: v, matchingTaps, dist };
+    })
+    .filter((entry) => {
+      if (!hasTapFilter) return true;
+      const q = state.query.trim().toLowerCase();
+      const venueMatch =
+        q &&
+        `${entry.venue.name} ${entry.venue.branch || ""} ${entry.venue.region || ""}`
+          .toLowerCase()
+          .includes(q);
+      return entry.matchingTaps.length > 0 || venueMatch;
+    });
+
+  enriched.sort((a, b) => {
+    if (state.sortBy === "name") {
+      return `${a.venue.name} ${a.venue.branch || ""}`.localeCompare(
+        `${b.venue.name} ${b.venue.branch || ""}`
+      );
+    }
+    if (state.sortBy === "taps") {
+      return b.matchingTaps.length - a.matchingTaps.length;
+    }
+    const da = typeof a.dist === "number" ? a.dist : Number.POSITIVE_INFINITY;
+    const db = typeof b.dist === "number" ? b.dist : Number.POSITIVE_INFINITY;
+    return da - db;
+  });
+
+  listEl.innerHTML = enriched.length
+    ? enriched.map((e) => renderVenueCard(e.venue, e.matchingTaps, e.dist)).join("")
+    : `<p class="empty-state">No venues or taps match your current filters.</p>`;
+
+  const updatedLabel = state.data.last_updated
+    ? `Updated ${new Date(state.data.last_updated).toLocaleTimeString([], {
+        hour: "numeric",
+        minute: "2-digit",
+      })}`
+    : "Tap list ready";
+  statusEl.textContent = `${updatedLabel} · ${enriched.length} venues · From ${state.origin.label}`;
 }
 
-async function loadTaplists(bustCache = false) {
-  const statusEl = document.getElementById("sync-status");
+async function loadTaplist(forceNetwork = false) {
+  const statusEl = document.getElementById("status-bar");
+  statusEl.textContent = "Syncing tap lists...";
   try {
-    const url = bustCache ? `./data/taplist.json?t=${Date.now()}` : "./data/taplist.json";
-    const res = await fetch(url);
-    const data = await res.json();
-    state.venues = data.venues || [];
-    state.lastUpdated = data.last_updated;
-
-    if (state.lastUpdated) {
-      const mins = Math.max(1, Math.round((Date.now() - new Date(state.lastUpdated).getTime()) / 60000));
-      const rel = mins < 60 ? `${mins}m ago` : `${Math.round(mins / 60)}h ago`;
-      statusEl.textContent = `Updated ${rel} · ${state.venues.length} venues`;
-    } else {
-      statusEl.textContent = `${state.venues.length} venues loaded`;
-    }
+    const url = forceNetwork ? `${DATA_URL}?t=${Date.now()}` : DATA_URL;
+    const resp = await fetch(url, { cache: forceNetwork ? "no-store" : "default" });
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    state.data = await resp.json();
     render();
   } catch (err) {
-    statusEl.textContent = "Offline or taplist.json unavailable";
+    statusEl.textContent = `Offline or taplist.json unavailable (${err.message})`;
   }
 }
 
-document.getElementById("search-input").addEventListener("input", (e) => {
-  state.search = e.target.value;
-  render();
-});
+function bindEvents() {
+  const searchInput = document.getElementById("search-input");
+  const clearBtn = document.getElementById("clear-search-btn");
 
-document.getElementById("drawer-toggle").addEventListener("click", () => {
-  document.getElementById("filter-drawer").classList.toggle("hidden");
-});
+  searchInput.addEventListener("input", (e) => {
+    state.query = e.target.value;
+    clearBtn.hidden = !state.query;
+    render();
+  });
 
-document.getElementById("region-pills").addEventListener("click", (e) => {
-  const btn = e.target.closest("[data-region]");
-  if (!btn) return;
-  document.querySelectorAll("#region-pills .pill").forEach((p) => p.classList.remove("active"));
-  btn.classList.add("active");
-  state.region = btn.dataset.region;
-  render();
-});
+  clearBtn.addEventListener("click", () => {
+    searchInput.value = "";
+    state.query = "";
+    clearBtn.hidden = true;
+    render();
+  });
 
-document.getElementById("style-pills").addEventListener("click", (e) => {
-  const btn = e.target.closest("[data-style]");
-  if (!btn) return;
-  document.querySelectorAll("#style-pills .pill").forEach((p) => p.classList.remove("active"));
-  btn.classList.add("active");
-  state.style = btn.dataset.style;
-  render();
-});
+  document.querySelectorAll("#region-pills .pill[data-region]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document
+        .querySelectorAll("#region-pills .pill[data-region]")
+        .forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.region = btn.dataset.region;
+      render();
+    });
+  });
 
-document.getElementById("abv-pills").addEventListener("click", (e) => {
-  const btn = e.target.closest("[data-abv]");
-  if (!btn) return;
-  document.querySelectorAll("#abv-pills .pill").forEach((p) => p.classList.remove("active"));
-  btn.classList.add("active");
-  state.abv = btn.dataset.abv;
-  render();
-});
+  const savedPill = document.getElementById("saved-pill");
+  savedPill.addEventListener("click", () => {
+    state.savedOnly = !state.savedOnly;
+    savedPill.classList.toggle("active", state.savedOnly);
+    render();
+  });
 
-function bindToggle(id, key) {
-  document.getElementById(id).addEventListener("click", (e) => {
-    state[key] = !state[key];
-    e.currentTarget.classList.toggle("active", state[key]);
+  document.getElementById("toggle-filters-btn").addEventListener("click", () => {
+    const drawer = document.getElementById("filter-drawer");
+    drawer.hidden = !drawer.hidden;
+  });
+
+  document.querySelectorAll("#style-pills .pill").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#style-pills .pill").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.style = btn.dataset.style;
+      render();
+    });
+  });
+
+  document.querySelectorAll("#abv-pills .pill").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#abv-pills .pill").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      state.abv = btn.dataset.abv;
+      render();
+    });
+  });
+
+  document.querySelectorAll("[data-toggle]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const key = btn.dataset.toggle;
+      state.toggles[key] = !state.toggles[key];
+      btn.classList.toggle("active", state.toggles[key]);
+      render();
+    });
+  });
+
+  document.getElementById("sort-select").addEventListener("change", (e) => {
+    state.sortBy = e.target.value;
+    render();
+  });
+
+  document.getElementById("reset-filters-btn").addEventListener("click", () => {
+    state.query = "";
+    searchInput.value = "";
+    clearBtn.hidden = true;
+    state.region = "All";
+    state.style = "All";
+    state.abv = "all";
+    state.savedOnly = false;
+    state.sortBy = "distance";
+    Object.keys(state.toggles).forEach((k) => {
+      state.toggles[k] = false;
+    });
+
+    document.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
+    document.querySelector('#region-pills .pill[data-region="All"]')?.classList.add("active");
+    document.querySelector('#style-pills .pill[data-style="All"]')?.classList.add("active");
+    document.querySelector('#abv-pills .pill[data-abv="all"]')?.classList.add("active");
+    document.getElementById("sort-select").value = "distance";
+    render();
+  });
+
+  document.getElementById("refresh-btn").addEventListener("click", () => {
+    loadTaplist(true);
+  });
+
+  document.getElementById("gps-btn").addEventListener("click", () => {
+    if (!navigator.geolocation) return;
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        state.origin = {
+          lat: pos.coords.latitude,
+          lng: pos.coords.longitude,
+          label: "Current GPS",
+        };
+        render();
+      },
+      () => {
+        state.origin = { ...BELLFLOWER, label: "Bellflower" };
+        render();
+      }
+    );
+  });
+
+  document.getElementById("venue-list").addEventListener("click", (e) => {
+    const saveBtn = e.target.closest(".save-btn");
+    if (!saveBtn) return;
+    const id = saveBtn.dataset.id;
+    if (!id) return;
+    if (state.savedIds.has(id)) {
+      state.savedIds.delete(id);
+    } else {
+      state.savedIds.add(id);
+    }
+    persistSavedIds();
     render();
   });
 }
 
-bindToggle("toggle-house", "houseOnly");
-bindToggle("toggle-guest", "guestOnly");
-bindToggle("toggle-new", "newlyTappedOnly");
-bindToggle("toggle-dog", "dogFriendlyOnly");
-bindToggle("toggle-food", "foodOnly");
-
-document.getElementById("reset-filters").addEventListener("click", () => {
-  state.search = "";
-  state.region = "All";
-  state.style = "All";
-  state.abv = "all";
-  state.houseOnly = false;
-  state.guestOnly = false;
-  state.newlyTappedOnly = false;
-  state.dogFriendlyOnly = false;
-  state.foodOnly = false;
-
-  document.getElementById("search-input").value = "";
-  document.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
-  document.querySelector('#region-pills [data-region="All"]').classList.add("active");
-  document.querySelector('#style-pills [data-style="All"]').classList.add("active");
-  document.querySelector('#abv-pills [data-abv="all"]').classList.add("active");
-  render();
-});
-
-document.getElementById("gps-btn").addEventListener("click", (e) => {
-  const btn = e.currentTarget;
-  if (state.userCoords) {
-    state.userCoords = null;
-    btn.textContent = "📍 Bellflower";
-    btn.classList.remove("active-gps");
-    render();
-    return;
-  }
-  if (!navigator.geolocation) return;
-  btn.textContent = "Locating...";
-  navigator.geolocation.getCurrentPosition(
-    (pos) => {
-      state.userCoords = { lat: pos.coords.latitude, lng: pos.coords.longitude };
-      btn.textContent = "📍 Near Me";
-      btn.classList.add("active-gps");
-      render();
-    },
-    () => {
-      btn.textContent = "📍 Bellflower";
-    }
-  );
-});
-
-document.getElementById("reload-btn").addEventListener("click", () => loadTaplists(true));
-
-document.getElementById("venue-list").addEventListener("click", (e) => {
-  if (e.target.closest(".maps-link")) return;
-
-  const starBtn = e.target.closest("[data-star]");
-  if (starBtn) {
-    const id = starBtn.dataset.star;
-    if (state.savedIds.has(id)) state.savedIds.delete(id);
-    else state.savedIds.add(id);
-    localStorage.setItem("saved_venues", JSON.stringify([...state.savedIds]));
-    render();
-    return;
-  }
-
-  const header = e.target.closest("[data-toggle-card]");
-  if (header) {
-    const id = header.dataset.toggleCard;
-    if (state.collapsedIds.has(id)) state.collapsedIds.delete(id);
-    else state.collapsedIds.add(id);
-    render();
-  }
-});
-
 if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("./sw.js").catch(() => {});
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  });
 }
 
-loadTaplists();
+bindEvents();
+loadTaplist(false);

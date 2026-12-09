@@ -142,8 +142,16 @@ h1 {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 8px;
   margin-top: 8px;
+}
+
+.toolbar-dropdowns {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
 .sort-control {
@@ -154,6 +162,7 @@ h1 {
   color: var(--text-muted);
 }
 
+#venue-select,
 #sort-select {
   background: var(--surface);
   color: var(--text-primary);
@@ -161,6 +170,7 @@ h1 {
   border-radius: 8px;
   padding: 5px 8px;
   font-size: 0.8rem;
+  max-width: 190px;
 }
 
 .filter-drawer {
@@ -204,14 +214,34 @@ h1 {
   gap: 10px;
 }
 
+.venue-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+}
+
 .venue-title {
   margin: 0;
   font-size: 1.06rem;
   font-weight: 700;
+  line-height: 1.25;
+}
+
+.venue-chevron {
+  font-size: 0.82rem;
+  color: var(--accent);
+  line-height: 1;
 }
 
 .venue-sub {
-  margin-top: 3px;
+  margin-top: 4px;
   font-size: 0.8rem;
   color: var(--text-muted);
 }

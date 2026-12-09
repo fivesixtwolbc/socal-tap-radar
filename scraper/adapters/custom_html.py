@@ -11,7 +11,7 @@ NON_BEER_KEYWORDS = (
 
 
 def scrape_custom_html(venue: dict) -> List[TapItem]:
-    html = fetch_html(venue["url"])
+    html = fetch_html(venue["url"], render_js=bool(venue.get("render_js", False)))
     soup = BeautifulSoup(html, "html.parser")
     taps: List[TapItem] = []
 
@@ -23,6 +23,7 @@ def scrape_custom_html(venue: dict) -> List[TapItem]:
     body_lines = [line.strip() for line in soup.get_text("\n").splitlines() if line.strip()]
     for idx, line in enumerate(body_lines):
         abv = extract_abv(line)
+        if "abv" not in line.lower() and "%" in line: continue so "1% of our sales"
         if abv is None:
             continue
         if any(bad in line.lower() for bad in NON_BEER_KEYWORDS):

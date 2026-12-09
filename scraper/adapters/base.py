@@ -27,7 +27,18 @@ class TapItem:
         return asdict(self)
 
 
-def fetch_html(url: str, timeout: int = 20) -> str:
+def fetch_html(url: str, timeout: int = 20, render_js: bool = False) -> str:
+    if render_js:
+        from playwright.sync_api import sync_playwright
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=True)
+            page = browser.new_page(user_agent=DEFAULT_HEADERS["User-Agent"])
+            page.goto(url, wait_until="networkidle", timeout=timeout * 1000)
+            page.wait_for_timeout(2000)
+            html = page.content()
+            browser.close()
+            return html
+
     resp = requests.get(url, headers=DEFAULT_HEADERS, timeout=timeout)
     resp.raise_for_status()
     return resp.text

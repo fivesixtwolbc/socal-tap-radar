@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T00:35:32.610787+00:00",
+  "last_updated": "2026-12-09T13:56:31.776233+00:00",
   "venues": [
     {
       "id": "steelcraft-bellflower",
@@ -13,7 +13,7 @@
       "maps_url": "",
       "url": "https://untappd.com/v/off-duty-beer-wine-bellflower/10569333",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "Donna\u2019s Pickle Beer",
@@ -276,7 +276,7 @@
       "maps_url": "",
       "url": "https://untappd.com/v/off-duty-beer-wine-long-beach/13787205",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "Tristeza",
@@ -540,7 +540,7 @@
       "maps_url": "",
       "url": "https://untappd.com/v/everywhere-lbc/13907395",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "beautiful something",
@@ -833,7 +833,7 @@
       "maps_url": "",
       "url": "https://www.lbbeer.com/on-tap",
       "status": "empty",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": []
     },
     {
@@ -848,7 +848,7 @@
       "maps_url": "",
       "url": "https://www.lbbeer.com/on-tap",
       "status": "empty",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": []
     },
     {
@@ -863,7 +863,7 @@
       "maps_url": "",
       "url": "https://ism.beer/drink-menu",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "Hoppy & Bright",
@@ -1004,7 +1004,7 @@
       "maps_url": "",
       "url": "https://www.farfieldbeer.com/",
       "status": "empty",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": []
     },
     {
@@ -1019,7 +1019,7 @@
       "maps_url": "",
       "url": "https://steelcraftlb.com/garden-grove/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "FOR IMMEDIATE RELEASE",
@@ -1113,7 +1113,7 @@
       "maps_url": "",
       "url": "https://www.radiantbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "HI, WELCOME IN",
@@ -1398,7 +1398,7 @@
       "maps_url": "",
       "url": "https://www.noblealeworks.com/",
       "status": "empty",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": []
     },
     {
@@ -1442,7 +1442,7 @@
       "maps_url": "",
       "url": "https://everywherebeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "orange taproom",
@@ -1563,7 +1563,7 @@
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "Our Costa Mesa Location aka @greencheekbeercostamesa",
@@ -2579,7 +2579,7 @@
       "maps_url": "",
       "url": "https://www.hollingsheadsdeli.com/",
       "status": "empty",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": []
     },
     {
@@ -2594,7 +2594,7 @@
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "Our Costa Mesa Location aka @greencheekbeercostamesa",
@@ -3610,7 +3610,7 @@
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "Our Costa Mesa Location aka @greencheekbeercostamesa",
@@ -4626,7 +4626,7 @@
       "maps_url": "",
       "url": "https://www.riipbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "Our Locations",
@@ -4759,7 +4759,7 @@
       "maps_url": "",
       "url": "https://www.tustinbrewery.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "A LOCAL DESTINATION",
@@ -4815,7 +4815,7 @@
       "maps_url": "",
       "url": "https://www.tenmilebrewing.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "At Ten Mile \u2014",
@@ -4896,7 +4896,7 @@
       "maps_url": "",
       "url": "https://brownsoulbrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [],
       "last_error": "HTTPSConnectionPool(host='brownsoulbrewing.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='brownsoulbrew"
     },
@@ -4912,7 +4912,7 @@
       "maps_url": "",
       "url": "https://www.threeweavers.la/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "Three Weavers Craft Beer for Tasting Room Pickup Order Beer",
@@ -5033,7 +5033,7 @@
       "maps_url": "",
       "url": "https://everywherebeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "orange taproom",
@@ -5154,7 +5154,7 @@
       "maps_url": "",
       "url": "https://hpb.la/",
       "status": "error",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [],
       "last_error": "403 Client Error: Forbidden for url: https://hpb.la/"
     },
@@ -5170,7 +5170,7 @@
       "maps_url": "",
       "url": "https://www.mountlowebrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [],
       "last_error": "HTTPSConnectionPool(host='www.mountlowebrewing.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_"
     },
@@ -5186,7 +5186,7 @@
       "maps_url": "",
       "url": "https://hopsecretbrewing.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "LIMITED RELEASE",
@@ -5345,7 +5345,7 @@
       "maps_url": "",
       "url": "https://www.alostabrewing.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "Alosta Brewing Co.",
@@ -5374,7 +5374,7 @@
       "maps_url": "",
       "url": "https://www.lawlessbrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [],
       "last_error": "HTTPSConnectionPool(host='www.lawlessbrewing.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lawless"
     },
@@ -5390,7 +5390,7 @@
       "maps_url": "",
       "url": "https://www.enegrenbrewing.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "On Tap Now!",
@@ -5991,7 +5991,7 @@
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "Our Costa Mesa Location aka @greencheekbeercostamesa",
@@ -7007,7 +7007,7 @@
       "maps_url": "",
       "url": "https://belchingbeaver.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "Belching Beaver Brewery came from a desire to make great beer and have",
@@ -7114,7 +7114,7 @@
       "maps_url": "",
       "url": "https://www.lostabbey.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "At Lost Abbey, we believe great beer is a creative act\u2014that is defined",
@@ -7351,7 +7351,7 @@
       "maps_url": "",
       "url": "https://duckfootbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "FEATURED EVENTS",
@@ -7390,7 +7390,7 @@
           ],
           "abv": null,
           "first_seen": "2026-12-09T00:26:11.935284+00:00",
-          "notes": "2,346 | 29,682"
+          "notes": "2,346 | 29,685"
         },
         {
           "beer": "We Punch Gluten In The Face",
@@ -7419,7 +7419,7 @@
       "maps_url": "",
       "url": "https://theredoesnotexist.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "Age verification",
@@ -7552,7 +7552,7 @@
       "maps_url": "",
       "url": "https://www.liquidgravitybrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [],
       "last_error": "404 Client Error: Not Found for url: https://www.liquidgravitybrewing.com/"
     },
@@ -7568,7 +7568,7 @@
       "maps_url": "",
       "url": "https://www.centralcoastbrewing.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "Doing things the hard way since 1998.",
@@ -7818,7 +7818,7 @@
       "maps_url": "",
       "url": "https://www.libertinebrewing.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "Storage",
@@ -7927,7 +7927,7 @@
       "maps_url": "",
       "url": "https://www.humdingerbrewing.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "Visit Our Brewpub",
@@ -8060,7 +8060,7 @@
       "maps_url": "",
       "url": "https://www.ancientowlbeergarden.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "Choose your beer\u2026Wisely.",
@@ -8089,7 +8089,7 @@
       "maps_url": "",
       "url": "https://www.firestonewalker.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "Beer Talk",
@@ -8157,7 +8157,7 @@
       "maps_url": "",
       "url": "https://www.barrelhousebrewing.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T00:35:32.610787+00:00",
+      "last_scraped": "2026-12-09T13:56:31.776233+00:00",
       "taps": [
         {
           "beer": "WELCOME TO BARRELHOUSE COUNTRY",

@@ -34,12 +34,13 @@ def is_noise_item(beer_name: str) -> bool:
 def extract_abv(text: str | None) -> float | None:
     if not text:
         return None
-    # Only treat percentage as ABV when explicitly labeled with "abv"
+    if any(w in text.lower() for w in ("for the planet", "donated", "sales", "community impact")):
+        return None
     match = re.search(r"(\d{1,2}(?:\.\d{1,2})?)\s*%\s*abv\b", text, flags=re.IGNORECASE)
     if not match:
         return None
     val = float(match.group(1))
-    return val if 0.0 < val <= 25.0 else None
+    return val if 2.0 <= val <= 25.0 else None
 
 
 def classify_beer(raw_style: str | None, notes: str | None = None, abv: float | None = None) -> Tuple[str, List[str]]:

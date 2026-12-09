@@ -6,7 +6,7 @@ const NEW_WINDOW_MS = 48 * 60 * 60 * 1000;
 const state = {
   data: null,
   query: "",
-  region: "All",
+  region: "Long Beach",
   venueId: "All",
   style: "All",
   abv: "all",
@@ -462,7 +462,7 @@ function bindEvents() {
     state.query = "";
     if (searchInput) searchInput.value = "";
     if (clearBtn) clearBtn.hidden = true;
-    state.region = "All";
+    state.region = "Long Beach";
     state.venueId = "All";
     state.style = "All";
     state.abv = "all";
@@ -474,7 +474,7 @@ function bindEvents() {
     });
 
     document.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
-    document.querySelector('#region-pills .pill[data-region="All"]')?.classList.add("active");
+    document.querySelector('#region-pills .pill[data-region="Long Beach"]')?.classList.add("active");
     document.querySelector('#style-pills .pill[data-style="All"]')?.classList.add("active");
     document.querySelector('#abv-pills .pill[data-abv="all"]')?.classList.add("active");
     const venueSel = document.getElementById("venue-select");

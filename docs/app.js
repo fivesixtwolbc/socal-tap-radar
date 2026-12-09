@@ -161,7 +161,7 @@ function render() {
                   </div>
                   <div class="tap-right">
                     <span class="style-tag">${t.normalized_style || "Beer"}</span>
-                    ${t.abv ? `<span class="abv-text">${t.abv}%</span>` : ""}
+                    ${t.abv != null && t.abv !== "" ? `<span class="abv-text">${t.abv}%</span>` : ""}
                   </div>
                 </div>
               `;

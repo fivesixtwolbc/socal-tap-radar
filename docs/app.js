@@ -182,12 +182,10 @@ function renderTapRow(tap, venue) {
   const showBrewery =
     breweryName && breweryName.toLowerCase() !== beerName.toLowerCase();
 
-  // Line 1: Beer name - Brewery / Manufacturer
   const titleLine = showBrewery
     ? `${escapeHtml(beerName)} <span class="tap-dash">-</span> <span class="tap-brewery">${escapeHtml(breweryName)}</span>`
     : escapeHtml(beerName);
 
-  // Line 2: Style and ABV (when available)
   const styleText = cleanDisplayStyle(tap.raw_style || tap.normalized_style || "");
   const abvText = formatAbv(tap.abv);
   const metaParts = [styleText, abvText].filter(Boolean);
@@ -195,7 +193,6 @@ function renderTapRow(tap, venue) {
     ? `<div class="tap-meta">${metaParts.map(escapeHtml).join(' <span class="tap-sep">·</span> ')}</div>`
     : "";
 
-  // Line 3: Short description (optional)
   const descRaw = (tap.description || tap.notes || "").trim();
   const cleanDesc =
     descRaw && descRaw.toLowerCase() !== styleText.toLowerCase() ? descRaw : "";
@@ -203,7 +200,6 @@ function renderTapRow(tap, venue) {
     ? `<div class="tap-desc">${escapeHtml(cleanDesc)}</div>`
     : "";
 
-  // Line 4: Price (optional)
   const priceText = formatPrice(tap.price);
   const priceLine = priceText
     ? `<div class="tap-price">${escapeHtml(priceText)}</div>`
@@ -294,6 +290,7 @@ function render() {
 
   const listEl = document.getElementById("venue-list");
   const statusEl = document.getElementById("status-bar");
+  if (!listEl) return;
 
   if (!state.data || !Array.isArray(state.data.venues)) {
     listEl.innerHTML = `<p class="empty-state">No tap list data loaded yet.</p>`;
@@ -357,18 +354,20 @@ function render() {
         .join("")
     : `<p class="empty-state">No venues or taps match your current filters.</p>`;
 
-  const updatedLabel = state.data.last_updated
-    ? `Updated ${new Date(state.data.last_updated).toLocaleTimeString([], {
-        hour: "numeric",
-        minute: "2-digit",
-      })}`
-    : "Tap list ready";
-  statusEl.textContent = `${updatedLabel} · ${enriched.length} venues · From ${state.origin.label}`;
+  if (statusEl) {
+    const updatedLabel = state.data.last_updated
+      ? `Updated ${new Date(state.data.last_updated).toLocaleTimeString([], {
+          hour: "numeric",
+          minute: "2-digit",
+        })}`
+      : "Tap list ready";
+    statusEl.textContent = `${updatedLabel} · ${enriched.length} venues · From ${state.origin.label}`;
+  }
 }
 
 async function loadTaplist(forceNetwork = false) {
   const statusEl = document.getElementById("status-bar");
-  statusEl.textContent = "Syncing tap lists...";
+  if (statusEl) statusEl.textContent = "Syncing tap lists...";
   try {
     const url = forceNetwork ? `${DATA_URL}?t=${Date.now()}` : DATA_URL;
     const resp = await fetch(url, { cache: forceNetwork ? "no-store" : "default" });
@@ -376,7 +375,9 @@ async function loadTaplist(forceNetwork = false) {
     state.data = await resp.json();
     render();
   } catch (err) {
-    statusEl.textContent = `Offline or taplist.json unavailable (${err.message})`;
+    if (statusEl) {
+      statusEl.textContent = `Offline or taplist.json unavailable (${err.message})`;
+    }
   }
 }
 
@@ -384,14 +385,14 @@ function bindEvents() {
   const searchInput = document.getElementById("search-input");
   const clearBtn = document.getElementById("clear-search-btn");
 
-  searchInput.addEventListener("input", (e) => {
+  searchInput?.addEventListener("input", (e) => {
     state.query = e.target.value;
-    clearBtn.hidden = !state.query;
+    if (clearBtn) clearBtn.hidden = !state.query;
     render();
   });
 
-  clearBtn.addEventListener("click", () => {
-    searchInput.value = "";
+  clearBtn?.addEventListener("click", () => {
+    if (searchInput) searchInput.value = "";
     state.query = "";
     clearBtn.hidden = true;
     render();
@@ -408,21 +409,21 @@ function bindEvents() {
     });
   });
 
-  document.getElementById("venue-select").addEventListener("change", (e) => {
+  document.getElementById("venue-select")?.addEventListener("change", (e) => {
     state.venueId = e.target.value;
     render();
   });
 
   const savedPill = document.getElementById("saved-pill");
-  savedPill.addEventListener("click", () => {
+  savedPill?.addEventListener("click", () => {
     state.savedOnly = !state.savedOnly;
     savedPill.classList.toggle("active", state.savedOnly);
     render();
   });
 
-  document.getElementById("toggle-filters-btn").addEventListener("click", () => {
+  document.getElementById("toggle-filters-btn")?.addEventListener("click", () => {
     const drawer = document.getElementById("filter-drawer");
-    drawer.hidden = !drawer.hidden;
+    if (drawer) drawer.hidden = !drawer.hidden;
   });
 
   document.querySelectorAll("#style-pills .pill").forEach((btn) => {
@@ -452,15 +453,15 @@ function bindEvents() {
     });
   });
 
-  document.getElementById("sort-select").addEventListener("change", (e) => {
+  document.getElementById("sort-select")?.addEventListener("change", (e) => {
     state.sortBy = e.target.value;
     render();
   });
 
-  document.getElementById("reset-filters-btn").addEventListener("click", () => {
+  document.getElementById("reset-filters-btn")?.addEventListener("click", () => {
     state.query = "";
-    searchInput.value = "";
-    clearBtn.hidden = true;
+    if (searchInput) searchInput.value = "";
+    if (clearBtn) clearBtn.hidden = true;
     state.region = "All";
     state.venueId = "All";
     state.style = "All";
@@ -476,16 +477,18 @@ function bindEvents() {
     document.querySelector('#region-pills .pill[data-region="All"]')?.classList.add("active");
     document.querySelector('#style-pills .pill[data-style="All"]')?.classList.add("active");
     document.querySelector('#abv-pills .pill[data-abv="all"]')?.classList.add("active");
-    document.getElementById("venue-select").value = "All";
-    document.getElementById("sort-select").value = "distance";
+    const venueSel = document.getElementById("venue-select");
+    if (venueSel) venueSel.value = "All";
+    const sortSel = document.getElementById("sort-select");
+    if (sortSel) sortSel.value = "distance";
     render();
   });
 
-  document.getElementById("refresh-btn").addEventListener("click", () => {
+  document.getElementById("refresh-btn")?.addEventListener("click", () => {
     loadTaplist(true);
   });
 
-  document.getElementById("gps-btn").addEventListener("click", () => {
+  document.getElementById("gps-btn")?.addEventListener("click", () => {
     if (!navigator.geolocation) return;
     navigator.geolocation.getCurrentPosition(
       (pos) => {
@@ -503,7 +506,7 @@ function bindEvents() {
     );
   });
 
-  document.getElementById("venue-list").addEventListener("click", (e) => {
+  document.getElementById("venue-list")?.addEventListener("click", (e) => {
     const toggleBtn = e.target.closest("[data-toggle-venue]");
     if (toggleBtn) {
       const id = toggleBtn.dataset.toggleVenue;

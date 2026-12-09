@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T23:56:33.523100+00:00",
+  "last_updated": "2026-12-09T00:13:43.644095+00:00",
   "venues": [
     {
       "id": "steelcraft-bellflower",
@@ -13,7 +13,7 @@
       "maps_url": "",
       "url": "https://untappd.com/v/off-duty-beer-wine-bellflower/10569333",
       "status": "ok",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [
         {
           "beer": "Donna\u2019s Pickle Beer",
@@ -278,7 +278,7 @@
       "maps_url": "",
       "url": "https://untappd.com/v/off-duty-beer-wine-long-beach/13787205",
       "status": "ok",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [
         {
           "beer": "Tristeza",
@@ -542,7 +542,7 @@
       "maps_url": "",
       "url": "https://untappd.com/v/everywhere-lbc/13907395",
       "status": "ok",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [
         {
           "beer": "beautiful something",
@@ -820,7 +820,7 @@
           "notes": "Privacy Policy | | | Terms of Service"
         }
       ],
-      "last_error": "403 Client Error: Forbidden for url: https://www.taphunter.com/location/bottlecraft-long-beach/6023723264114688"
+      "last_error": "No module named 'playwright'"
     },
     {
       "id": "beer-lab-wrigley",
@@ -832,11 +832,10 @@
       "dog_friendly": true,
       "has_food": true,
       "maps_url": "",
-      "url": "https://www.taphunter.com/location/long-beach-beer-lab/5145720546525184",
-      "status": "error",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
-      "taps": [],
-      "last_error": "403 Client Error: Forbidden for url: https://www.taphunter.com/location/long-beach-beer-lab/5145720546525184"
+      "url": "https://www.lbbeer.com/on-tap",
+      "status": "empty",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
+      "taps": []
     },
     {
       "id": "beer-lab-zaferia",
@@ -848,11 +847,10 @@
       "dog_friendly": true,
       "has_food": true,
       "maps_url": "",
-      "url": "https://www.taphunter.com/location/long-beach-beer-lab/5145720546525184",
-      "status": "error",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
-      "taps": [],
-      "last_error": "403 Client Error: Forbidden for url: https://www.taphunter.com/location/long-beach-beer-lab/5145720546525184"
+      "url": "https://www.lbbeer.com/on-tap",
+      "status": "empty",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
+      "taps": []
     },
     {
       "id": "ism-brewing-lb",
@@ -866,7 +864,7 @@
       "maps_url": "",
       "url": "https://ism.beer/drink-menu",
       "status": "ok",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [
         {
           "beer": "Lag Rope",
@@ -1255,8 +1253,8 @@
       "dog_friendly": true,
       "has_food": false,
       "maps_url": "",
-      "url": "https://www.smogcitybrewing.com/",
-      "status": "ok",
+      "url": "https://www.smogcitybrewing.com/torrance-taplist",
+      "status": "stale_error",
       "last_scraped": "2026-12-08T23:56:33.523100+00:00",
       "taps": [
         {
@@ -1285,7 +1283,8 @@
           "first_seen": "2026-12-08T23:56:33.523100+00:00",
           "notes": "About 1% for the Planet | GOOD BEER"
         }
-      ]
+      ],
+      "last_error": "No module named 'playwright'"
     },
     {
       "id": "farfield-lawndale",
@@ -1299,7 +1298,7 @@
       "maps_url": "",
       "url": "https://www.farfieldbeer.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": []
     },
     {
@@ -1355,7 +1354,7 @@
       "has_food": false,
       "maps_url": "",
       "url": "https://www.radiantbeer.com/",
-      "status": "ok",
+      "status": "stale_empty",
       "last_scraped": "2026-12-08T23:56:33.523100+00:00",
       "taps": [
         {
@@ -1385,7 +1384,7 @@
       "maps_url": "",
       "url": "https://www.noblealeworks.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": []
     },
     {
@@ -1429,7 +1428,7 @@
       "maps_url": "",
       "url": "https://everywherebeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [
         {
           "beer": "ddh hazy india pale ale",
@@ -1523,7 +1522,7 @@
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [
         {
           "beer": "A Spiked Sparkling Lemon Water w/ Lavender and a Kiss of Sweetness",
@@ -1864,9 +1863,9 @@
       "maps_url": "",
       "url": "https://www.hollingsheadsdeli.com/",
       "status": "error",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [],
-      "last_error": "502 Server Error: Bad Gateway for url: https://www.hollingsheadsdeli.com/"
+      "last_error": "500 Server Error: Cannot find server. for url: https://www.hollingsheadsdeli.com/"
     },
     {
       "id": "green-cheek-costa-mesa",
@@ -1880,7 +1879,7 @@
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [
         {
           "beer": "A Spiked Sparkling Lemon Water w/ Lavender and a Kiss of Sweetness",
@@ -2221,7 +2220,7 @@
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [
         {
           "beer": "A Spiked Sparkling Lemon Water w/ Lavender and a Kiss of Sweetness",
@@ -2562,7 +2561,7 @@
       "maps_url": "",
       "url": "https://www.riipbeer.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": []
     },
     {
@@ -2577,7 +2576,7 @@
       "maps_url": "",
       "url": "https://www.tustinbrewery.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": []
     },
     {
@@ -2592,7 +2591,7 @@
       "maps_url": "",
       "url": "https://www.tenmilebrewing.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": []
     },
     {
@@ -2607,7 +2606,7 @@
       "maps_url": "",
       "url": "https://brownsoulbrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [],
       "last_error": "HTTPSConnectionPool(host='brownsoulbrewing.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='brownsoulbrew"
     },
@@ -2679,7 +2678,7 @@
       "maps_url": "",
       "url": "https://everywherebeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [
         {
           "beer": "ddh hazy india pale ale",
@@ -2773,7 +2772,7 @@
       "maps_url": "",
       "url": "https://hpb.la/",
       "status": "error",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [],
       "last_error": "403 Client Error: Forbidden for url: https://hpb.la/"
     },
@@ -2789,9 +2788,9 @@
       "maps_url": "",
       "url": "https://www.mountlowebrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [],
-      "last_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+      "last_error": "HTTPSConnectionPool(host='www.mountlowebrewing.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_"
     },
     {
       "id": "hop-secret-monrovia",
@@ -2805,21 +2804,8 @@
       "maps_url": "",
       "url": "https://hopsecretbrewing.com/",
       "status": "ok",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [
-        {
-          "beer": "Forbidden Marionberry Crumble",
-          "brewery": "Hop Secret Brewing Co.",
-          "is_guest": false,
-          "raw_style": "Pastry Sour - 7.5%",
-          "normalized_style": "Sour / Wild",
-          "style_tags": [
-            "Sour / Wild"
-          ],
-          "abv": 7.5,
-          "first_seen": "2026-12-08T23:56:33.523100+00:00",
-          "notes": "Pastry Sour - 7.5% | Indulge in a seductive dance of flavors with Forbidden Plum Crumble, a luscious pastry sour that redefines the art of brewing. At a tantalizing 7.5% ABV, this brew beckons you to explore its intricate blend of graham crackers, Papua New Guinea Vanilla Beans, plum puree, and a touch of cinnamon, all conspiring to create a symphony of delectable taste sensations."
-        },
         {
           "beer": "Pastry Sour - 7.5%",
           "brewery": "Hop Secret Brewing Co.",
@@ -2832,36 +2818,6 @@
           "abv": 7.5,
           "first_seen": "2026-12-08T23:56:33.523100+00:00",
           "notes": "Indulge in a seductive dance of flavors with Forbidden Plum Crumble, a luscious pastry sour that redefines the art of brewing. At a tantalizing , this brew beckons you to explore its intricate blend of graham crackers, Papua New Guinea Vanilla Beans, plum puree, and a touch of cinnamon, all conspiring to create a symphony of delectable taste sensations. | \u200b"
-        },
-        {
-          "beer": "Hoppi Pappi",
-          "brewery": "Hop Secret Brewing Co.",
-          "is_guest": false,
-          "raw_style": "West Coast Lager 5.5%",
-          "normalized_style": "WCIPA",
-          "style_tags": [
-            "WCIPA",
-            "Hoppy",
-            "Pilsner / Lager",
-            "Light & Crispy"
-          ],
-          "abv": 5.5,
-          "first_seen": "2026-12-08T23:56:33.523100+00:00",
-          "notes": "West Coast Lager 5.5% | Brewed with Motueka and Elani hops, this crisp and refreshing lager delivers bright citrus and tropical notes with a hint of lime zest. A clean malt backbone and smooth, dry finish make it highly drinkable."
-        },
-        {
-          "beer": "Social Battery",
-          "brewery": "Hop Secret Brewing Co.",
-          "is_guest": false,
-          "raw_style": "West Coast IPA 7.0%",
-          "normalized_style": "Hazy",
-          "style_tags": [
-            "Hazy",
-            "Hoppy"
-          ],
-          "abv": 7.0,
-          "first_seen": "2026-12-08T23:56:33.523100+00:00",
-          "notes": "West Coast IPA 7.0% | This bold IPA is brewed with Amarillo, El Dorado, and Columbus Cryo hops, offering vibrant citrus, juicy tropical fruit, and subtle piney notes. A crisp bitterness and dry finish keep the flavors balanced and refreshing."
         }
       ]
     },
@@ -2877,7 +2833,7 @@
       "maps_url": "",
       "url": "https://www.alostabrewing.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": []
     },
     {
@@ -2892,7 +2848,7 @@
       "maps_url": "",
       "url": "https://www.lawlessbrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [],
       "last_error": "HTTPSConnectionPool(host='www.lawlessbrewing.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lawless"
     },
@@ -2908,7 +2864,7 @@
       "maps_url": "",
       "url": "https://www.enegrenbrewing.com/",
       "status": "ok",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [
         {
           "beer": "MUNICH-STYLE HELLES",
@@ -3057,7 +3013,7 @@
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [
         {
           "beer": "A Spiked Sparkling Lemon Water w/ Lavender and a Kiss of Sweetness",
@@ -3585,7 +3541,7 @@
       "has_food": false,
       "maps_url": "",
       "url": "https://duckfootbeer.com/",
-      "status": "ok",
+      "status": "stale_empty",
       "last_scraped": "2026-12-08T23:56:33.523100+00:00",
       "taps": [
         {
@@ -3615,7 +3571,7 @@
       "maps_url": "",
       "url": "https://theredoesnotexist.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": []
     },
     {
@@ -3630,9 +3586,9 @@
       "maps_url": "",
       "url": "https://www.liquidgravitybrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": [],
-      "last_error": "404 Client Error: Not Found for url: https://www.liquidgravitybrewing.com/"
+      "last_error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
     },
     {
       "id": "central-coast-brewing-slo",
@@ -3889,7 +3845,7 @@
       "maps_url": "",
       "url": "https://www.ancientowlbeergarden.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": []
     },
     {
@@ -3959,7 +3915,7 @@
       "maps_url": "",
       "url": "https://www.barrelhousebrewing.com/",
       "status": "empty",
-      "last_scraped": "2026-12-08T23:56:33.523100+00:00",
+      "last_scraped": "2026-12-09T00:13:43.644095+00:00",
       "taps": []
     }
   ]

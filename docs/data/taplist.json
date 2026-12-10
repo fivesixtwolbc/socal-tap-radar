@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T18:38:15.670645+00:00",
+  "last_updated": "2026-12-10T07:12:04.681003+00:00",
   "venues": [
     {
       "id": "steelcraft-bellflower",
@@ -13,7 +13,7 @@
       "maps_url": "",
       "url": "https://untappd.com/v/off-duty-beer-wine-bellflower/10569333",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "Donna\u2019s Pickle Beer",
@@ -91,20 +91,6 @@
           "notes": ""
         },
         {
-          "beer": "* Sch\u00f6ner Tag \ud83c\udf7a",
-          "brewery": "SteelCraft (Off Duty Beer + Wine)",
-          "is_guest": true,
-          "raw_style": "Hefeweizen",
-          "normalized_style": "Other / Specialty",
-          "style_tags": [
-            "Other / Specialty"
-          ],
-          "abv": 5.0,
-          "price": "",
-          "first_seen": "2026-12-08T23:29:31.578553+00:00",
-          "notes": ""
-        },
-        {
           "beer": "BuckWit Belgian Witbier",
           "brewery": "SteelCraft (Off Duty Beer + Wine)",
           "is_guest": true,
@@ -114,6 +100,20 @@
             "Other / Specialty"
           ],
           "abv": 4.8,
+          "price": "",
+          "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "* Sch\u00f6ner Tag \ud83c\udf7a",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Hefeweizen",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
           "price": "",
           "first_seen": "2026-12-08T23:29:31.578553+00:00",
           "notes": ""
@@ -179,6 +179,21 @@
           "notes": ""
         },
         {
+          "beer": "Pasture of the Damned",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Hazy IPA",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 6.9,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": ""
+        },
+        {
           "beer": "* Pulp",
           "brewery": "SteelCraft (Off Duty Beer + Wine)",
           "is_guest": true,
@@ -220,6 +235,20 @@
           "abv": 4.5,
           "price": "",
           "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "Saison Dupont",
+          "brewery": "SteelCraft (Off Duty Beer + Wine)",
+          "is_guest": true,
+          "raw_style": "Unfiltered Belgian Farmhouse Ale",
+          "normalized_style": "Sour / Wild",
+          "style_tags": [
+            "Sour / Wild"
+          ],
+          "abv": 6.5,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
           "notes": ""
         },
         {
@@ -294,28 +323,13 @@
       "maps_url": "",
       "url": "https://untappd.com/v/off-duty-beer-wine-long-beach/13787205",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "Tristeza",
           "brewery": "SteelCraft (Off Duty Beer + Wine)",
           "is_guest": true,
           "raw_style": "German Pilsner",
-          "normalized_style": "Pilsner / Lager",
-          "style_tags": [
-            "Pilsner / Lager",
-            "Light & Crispy"
-          ],
-          "abv": 4.8,
-          "price": "",
-          "first_seen": "2026-12-08T23:29:31.578553+00:00",
-          "notes": ""
-        },
-        {
-          "beer": "City Pop",
-          "brewery": "SteelCraft (Off Duty Beer + Wine)",
-          "is_guest": true,
-          "raw_style": "Lager - Japanese Rice",
           "normalized_style": "Pilsner / Lager",
           "style_tags": [
             "Pilsner / Lager",
@@ -445,21 +459,6 @@
           "notes": ""
         },
         {
-          "beer": "Christmas Tree Lot\ud83c\udf84",
-          "brewery": "SteelCraft (Off Duty Beer + Wine)",
-          "is_guest": true,
-          "raw_style": "North Pole IPA",
-          "normalized_style": "WCIPA",
-          "style_tags": [
-            "WCIPA",
-            "Hoppy"
-          ],
-          "abv": 7.0,
-          "price": "",
-          "first_seen": "2026-12-08T23:29:31.578553+00:00",
-          "notes": ""
-        },
-        {
           "beer": "Luminous Plasma",
           "brewery": "SteelCraft (Off Duty Beer + Wine)",
           "is_guest": true,
@@ -576,7 +575,7 @@
       "maps_url": "",
       "url": "https://untappd.com/v/everywhere-lbc/13907395",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "beautiful something",
@@ -669,21 +668,6 @@
           "notes": ""
         },
         {
-          "beer": "everything always",
-          "brewery": "Everywhere Beer Co.",
-          "is_guest": false,
-          "raw_style": "IPA - American",
-          "normalized_style": "WCIPA",
-          "style_tags": [
-            "WCIPA",
-            "Hoppy"
-          ],
-          "abv": 6.3,
-          "price": "",
-          "first_seen": "2026-12-08T23:29:31.578553+00:00",
-          "notes": ""
-        },
-        {
           "beer": "joyful intuition",
           "brewery": "Everywhere Beer Co.",
           "is_guest": false,
@@ -756,6 +740,21 @@
           "abv": 6.6,
           "price": "",
           "first_seen": "2026-12-08T23:29:31.578553+00:00",
+          "notes": ""
+        },
+        {
+          "beer": "only ever",
+          "brewery": "Everywhere Beer Co.",
+          "is_guest": false,
+          "raw_style": "IPA - American",
+          "normalized_style": "WCIPA",
+          "style_tags": [
+            "WCIPA",
+            "Hoppy"
+          ],
+          "abv": 6.6,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
           "notes": ""
         },
         {
@@ -885,7 +884,7 @@
       "maps_url": "",
       "url": "https://www.lbbeer.com/on-tap",
       "status": "empty",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": []
     },
     {
@@ -900,7 +899,7 @@
       "maps_url": "",
       "url": "https://www.lbbeer.com/on-tap",
       "status": "empty",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": []
     },
     {
@@ -915,7 +914,7 @@
       "maps_url": "",
       "url": "https://ism.beer/drink-menu",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "Hoppy & Bright",
@@ -1062,7 +1061,7 @@
       "maps_url": "",
       "url": "https://www.farfieldbeer.com/",
       "status": "empty",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": []
     },
     {
@@ -1077,7 +1076,7 @@
       "maps_url": "",
       "url": "https://steelcraftlb.com/garden-grove/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "FOR IMMEDIATE RELEASE",
@@ -1177,7 +1176,7 @@
       "maps_url": "",
       "url": "https://www.radiantbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "HI, WELCOME IN",
@@ -1482,7 +1481,7 @@
       "maps_url": "",
       "url": "https://www.noblealeworks.com/",
       "status": "empty",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": []
     },
     {
@@ -1526,7 +1525,7 @@
       "maps_url": "",
       "url": "https://everywherebeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "orange taproom",
@@ -1625,7 +1624,7 @@
           "abv": null,
           "price": "",
           "first_seen": "2026-12-09T00:26:11.935284+00:00",
-          "notes": "we ship everywear, everywhere! | dark days 2026 teku taster | dark days 2026 teku taster | Variant"
+          "notes": "we ship everywear, everywhere! | everywhere is everywhere shirt | everywhere is everywhere shirt | Variant"
         },
         {
           "beer": "Are you shopping for pickup or shipping?",
@@ -1655,7 +1654,7 @@
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "Our Costa Mesa Location aka @greencheekbeercostamesa",
@@ -1742,6 +1741,21 @@
           "notes": "A Chai Spiced Hard Seltzer Served w/ Ice & Whip Cream | 8.0% ABV - $16 / | 4pk"
         },
         {
+          "beer": "Flying South",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Mexican-Style Lager",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.0,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "Mexican-Style Lager | 5.0% ABV - $16 / | 4pk"
+        },
+        {
           "beer": "Bier",
           "brewery": "Green Cheek Beer Co.",
           "is_guest": false,
@@ -1772,19 +1786,21 @@
           "notes": "Italian Inspired Pils w/ Washington Hallertau & California Barley | 5.2% ABV - $16 / | 4pk"
         },
         {
-          "beer": "Share the Vision",
+          "beer": "Where the Stairs Go Up",
           "brewery": "Green Cheek Beer Co.",
           "is_guest": false,
-          "raw_style": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion",
-          "normalized_style": "Hazy",
+          "raw_style": "A West Coast Pils w/ Mosaic, Citra, Krush & Riwaka",
+          "normalized_style": "WCIPA",
           "style_tags": [
-            "Hazy",
-            "Hoppy"
+            "WCIPA",
+            "Hoppy",
+            "Pilsner / Lager",
+            "Light & Crispy"
           ],
-          "abv": 5.8,
+          "abv": 5.6,
           "price": "",
-          "first_seen": "2026-12-09T00:26:11.935284+00:00",
-          "notes": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion | 5.8% ABV - $17 / | 4pk"
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "A West Coast Pils w/ Mosaic, Citra, Krush & Riwaka | 5.6% ABV - $17 / | 4pk"
         },
         {
           "beer": "Member Manilita",
@@ -1830,6 +1846,21 @@
           "price": "",
           "first_seen": "2026-12-09T00:26:11.935284+00:00",
           "notes": "DDH Hazy IPA w/ Taiheke & Citra | 6.8% ABV - $21 / | 4pk"
+        },
+        {
+          "beer": "A Few Things I Like",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH Hazy IPA w/ Citra, Krush & Rakau",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "DDH Hazy IPA w/ Citra, Krush & Rakau | 7.0% ABV - $21 / | 4pk"
         },
         {
           "beer": "Float Like Leaves",
@@ -1964,6 +1995,20 @@
           "notes": "Odd Number of Rows | Whoa, another Mexican-style Lager\u2026?! We know, it\u2019s awesome, right?! This one is still crushable like our others, and gets hit with, like, a daaaaash more sweetness along with some yummo corn, which is why we\u2019re calling it a \u201cCorn Lager\u201d (and the beer name references how to plant corn!). Oh, and it still pairs nicely with a lil fresh squeeze of lime, bb! | 4.8% ABV"
         },
         {
+          "beer": "Mexican-Style Lager",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Flying South",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "Flying South | If you're looking for those Modelo vibes, without all the skunkiness, we've got you! This crusher hits light and easy, with a subtle sweetness that pairs perfectly with a lil fresh squeeze of lime. | 5.0% ABV"
+        },
+        {
           "beer": "Modern Traditions",
           "brewery": "Green Cheek Beer Co.",
           "is_guest": false,
@@ -2019,6 +2064,35 @@
           "price": "",
           "first_seen": "2026-12-08T23:56:33.523100+00:00",
           "notes": "Graciousness | Using all the same techniques and lager yeast as our other Italian-style Pilsners, we switched up the grain and hops in this one to see if we could source something a little closer to home that still hits the same vibe, along with just wanting to make our own mark here. The Hallertau was grown in Washington at Virgil Gamache Farms, and the barley is some of our last supply of Admiral Malts Pilsner\u2026 RIP. Tasting notes? Wonderfully dry and snappy on the palate, with sniffs and sips of rose, lemon balm, dried grapefruit peel, and some fresh baked baguette underneath it all. | 5.2% ABV"
+        },
+        {
+          "beer": "A West Coast Pils w/ Mosaic, Citra, Krush & Riwaka",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Where the Stairs Go Up",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.6,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "Where the Stairs Go Up | 5.6% ABV"
+        },
+        {
+          "beer": "Share the Vision",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 5.8,
+          "price": "",
+          "first_seen": "2026-12-09T00:26:11.935284+00:00",
+          "notes": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion | When that double vision hits between two like minds, the third dimension begins to emerge! It\u2019s this blurred reality that is the current depicted RGB realm that we all know as life, and while we realize boiling it all down to the colored dots is the true clarity\u2026we like to think it\u2019s actually this yummo five point eight-percenter WESTIE?!! This drinks with a sniff of tropical fruit cups and pineapple express, and tastes of melon hi-chews, rainbow sherbet, and dried pineapple rings. Put on those special glasses and share this vision with us, bb! | 5.8% ABV"
         },
         {
           "beer": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion",
@@ -2106,6 +2180,21 @@
           "price": "",
           "first_seen": "2026-12-08T23:56:33.523100+00:00",
           "notes": "Flooding the Receptors | This beer my Pallys\u2122\ufe0f, is that moment when something hits AAAAAAAALL of your senses like a super yummo punch to your lil\u2019 face! It\u2019s here! All of your receptors just get totally flooded with all the passion fruit sorbet, fresh mango skins, and oily citrus zest goodies that you\u2019re after. This beer hits. Get it! | 6.8% ABV"
+        },
+        {
+          "beer": "DDH Hazy IPA w/ Citra, Krush & Rakau",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Few Things I Like",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "A Few Things I Like | Whether it\u2019s a bike, cactus, record, wave, camera, pizza, mountain, palm tree, or even a ladder that leads into a cloud, those are so many things to like. For hops, I really like this blend that brings together the mango candy from the Citra, with the orange bang vibes of the Krush, and then the stone fruit from the Rakau. The hops together give this one a lovely tropical fruit intensity, and comes across juicy, and super yummo. | 7.0% ABV"
         },
         {
           "beer": "DDH Hazy IPA w/ Simcoe, Motueka & Southern Cross",
@@ -2746,7 +2835,7 @@
       "maps_url": "",
       "url": "https://www.hollingsheadsdeli.com/",
       "status": "empty",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": []
     },
     {
@@ -2761,7 +2850,7 @@
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "Our Costa Mesa Location aka @greencheekbeercostamesa",
@@ -2848,6 +2937,21 @@
           "notes": "A Chai Spiced Hard Seltzer Served w/ Ice & Whip Cream | 8.0% ABV - $16 / | 4pk"
         },
         {
+          "beer": "Flying South",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Mexican-Style Lager",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.0,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "Mexican-Style Lager | 5.0% ABV - $16 / | 4pk"
+        },
+        {
           "beer": "Bier",
           "brewery": "Green Cheek Beer Co.",
           "is_guest": false,
@@ -2878,19 +2982,21 @@
           "notes": "Italian Inspired Pils w/ Washington Hallertau & California Barley | 5.2% ABV - $16 / | 4pk"
         },
         {
-          "beer": "Share the Vision",
+          "beer": "Where the Stairs Go Up",
           "brewery": "Green Cheek Beer Co.",
           "is_guest": false,
-          "raw_style": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion",
-          "normalized_style": "Hazy",
+          "raw_style": "A West Coast Pils w/ Mosaic, Citra, Krush & Riwaka",
+          "normalized_style": "WCIPA",
           "style_tags": [
-            "Hazy",
-            "Hoppy"
+            "WCIPA",
+            "Hoppy",
+            "Pilsner / Lager",
+            "Light & Crispy"
           ],
-          "abv": 5.8,
+          "abv": 5.6,
           "price": "",
-          "first_seen": "2026-12-09T00:26:11.935284+00:00",
-          "notes": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion | 5.8% ABV - $17 / | 4pk"
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "A West Coast Pils w/ Mosaic, Citra, Krush & Riwaka | 5.6% ABV - $17 / | 4pk"
         },
         {
           "beer": "Member Manilita",
@@ -2936,6 +3042,21 @@
           "price": "",
           "first_seen": "2026-12-09T00:26:11.935284+00:00",
           "notes": "DDH Hazy IPA w/ Taiheke & Citra | 6.8% ABV - $21 / | 4pk"
+        },
+        {
+          "beer": "A Few Things I Like",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH Hazy IPA w/ Citra, Krush & Rakau",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "DDH Hazy IPA w/ Citra, Krush & Rakau | 7.0% ABV - $21 / | 4pk"
         },
         {
           "beer": "Float Like Leaves",
@@ -3070,6 +3191,20 @@
           "notes": "Odd Number of Rows | Whoa, another Mexican-style Lager\u2026?! We know, it\u2019s awesome, right?! This one is still crushable like our others, and gets hit with, like, a daaaaash more sweetness along with some yummo corn, which is why we\u2019re calling it a \u201cCorn Lager\u201d (and the beer name references how to plant corn!). Oh, and it still pairs nicely with a lil fresh squeeze of lime, bb! | 4.8% ABV"
         },
         {
+          "beer": "Mexican-Style Lager",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Flying South",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "Flying South | If you're looking for those Modelo vibes, without all the skunkiness, we've got you! This crusher hits light and easy, with a subtle sweetness that pairs perfectly with a lil fresh squeeze of lime. | 5.0% ABV"
+        },
+        {
           "beer": "Modern Traditions",
           "brewery": "Green Cheek Beer Co.",
           "is_guest": false,
@@ -3125,6 +3260,35 @@
           "price": "",
           "first_seen": "2026-12-08T23:56:33.523100+00:00",
           "notes": "Graciousness | Using all the same techniques and lager yeast as our other Italian-style Pilsners, we switched up the grain and hops in this one to see if we could source something a little closer to home that still hits the same vibe, along with just wanting to make our own mark here. The Hallertau was grown in Washington at Virgil Gamache Farms, and the barley is some of our last supply of Admiral Malts Pilsner\u2026 RIP. Tasting notes? Wonderfully dry and snappy on the palate, with sniffs and sips of rose, lemon balm, dried grapefruit peel, and some fresh baked baguette underneath it all. | 5.2% ABV"
+        },
+        {
+          "beer": "A West Coast Pils w/ Mosaic, Citra, Krush & Riwaka",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Where the Stairs Go Up",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.6,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "Where the Stairs Go Up | 5.6% ABV"
+        },
+        {
+          "beer": "Share the Vision",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 5.8,
+          "price": "",
+          "first_seen": "2026-12-09T00:26:11.935284+00:00",
+          "notes": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion | When that double vision hits between two like minds, the third dimension begins to emerge! It\u2019s this blurred reality that is the current depicted RGB realm that we all know as life, and while we realize boiling it all down to the colored dots is the true clarity\u2026we like to think it\u2019s actually this yummo five point eight-percenter WESTIE?!! This drinks with a sniff of tropical fruit cups and pineapple express, and tastes of melon hi-chews, rainbow sherbet, and dried pineapple rings. Put on those special glasses and share this vision with us, bb! | 5.8% ABV"
         },
         {
           "beer": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion",
@@ -3212,6 +3376,21 @@
           "price": "",
           "first_seen": "2026-12-08T23:56:33.523100+00:00",
           "notes": "Flooding the Receptors | This beer my Pallys\u2122\ufe0f, is that moment when something hits AAAAAAAALL of your senses like a super yummo punch to your lil\u2019 face! It\u2019s here! All of your receptors just get totally flooded with all the passion fruit sorbet, fresh mango skins, and oily citrus zest goodies that you\u2019re after. This beer hits. Get it! | 6.8% ABV"
+        },
+        {
+          "beer": "DDH Hazy IPA w/ Citra, Krush & Rakau",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Few Things I Like",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "A Few Things I Like | Whether it\u2019s a bike, cactus, record, wave, camera, pizza, mountain, palm tree, or even a ladder that leads into a cloud, those are so many things to like. For hops, I really like this blend that brings together the mango candy from the Citra, with the orange bang vibes of the Krush, and then the stone fruit from the Rakau. The hops together give this one a lovely tropical fruit intensity, and comes across juicy, and super yummo. | 7.0% ABV"
         },
         {
           "beer": "DDH Hazy IPA w/ Simcoe, Motueka & Southern Cross",
@@ -3852,7 +4031,7 @@
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "Our Costa Mesa Location aka @greencheekbeercostamesa",
@@ -3939,6 +4118,21 @@
           "notes": "A Chai Spiced Hard Seltzer Served w/ Ice & Whip Cream | 8.0% ABV - $16 / | 4pk"
         },
         {
+          "beer": "Flying South",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Mexican-Style Lager",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.0,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "Mexican-Style Lager | 5.0% ABV - $16 / | 4pk"
+        },
+        {
           "beer": "Bier",
           "brewery": "Green Cheek Beer Co.",
           "is_guest": false,
@@ -3969,19 +4163,21 @@
           "notes": "Italian Inspired Pils w/ Washington Hallertau & California Barley | 5.2% ABV - $16 / | 4pk"
         },
         {
-          "beer": "Share the Vision",
+          "beer": "Where the Stairs Go Up",
           "brewery": "Green Cheek Beer Co.",
           "is_guest": false,
-          "raw_style": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion",
-          "normalized_style": "Hazy",
+          "raw_style": "A West Coast Pils w/ Mosaic, Citra, Krush & Riwaka",
+          "normalized_style": "WCIPA",
           "style_tags": [
-            "Hazy",
-            "Hoppy"
+            "WCIPA",
+            "Hoppy",
+            "Pilsner / Lager",
+            "Light & Crispy"
           ],
-          "abv": 5.8,
+          "abv": 5.6,
           "price": "",
-          "first_seen": "2026-12-09T00:26:11.935284+00:00",
-          "notes": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion | 5.8% ABV - $17 / | 4pk"
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "A West Coast Pils w/ Mosaic, Citra, Krush & Riwaka | 5.6% ABV - $17 / | 4pk"
         },
         {
           "beer": "Member Manilita",
@@ -4027,6 +4223,21 @@
           "price": "",
           "first_seen": "2026-12-09T00:26:11.935284+00:00",
           "notes": "DDH Hazy IPA w/ Taiheke & Citra | 6.8% ABV - $21 / | 4pk"
+        },
+        {
+          "beer": "A Few Things I Like",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH Hazy IPA w/ Citra, Krush & Rakau",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "DDH Hazy IPA w/ Citra, Krush & Rakau | 7.0% ABV - $21 / | 4pk"
         },
         {
           "beer": "Float Like Leaves",
@@ -4161,6 +4372,20 @@
           "notes": "Odd Number of Rows | Whoa, another Mexican-style Lager\u2026?! We know, it\u2019s awesome, right?! This one is still crushable like our others, and gets hit with, like, a daaaaash more sweetness along with some yummo corn, which is why we\u2019re calling it a \u201cCorn Lager\u201d (and the beer name references how to plant corn!). Oh, and it still pairs nicely with a lil fresh squeeze of lime, bb! | 4.8% ABV"
         },
         {
+          "beer": "Mexican-Style Lager",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Flying South",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "Flying South | If you're looking for those Modelo vibes, without all the skunkiness, we've got you! This crusher hits light and easy, with a subtle sweetness that pairs perfectly with a lil fresh squeeze of lime. | 5.0% ABV"
+        },
+        {
           "beer": "Modern Traditions",
           "brewery": "Green Cheek Beer Co.",
           "is_guest": false,
@@ -4216,6 +4441,35 @@
           "price": "",
           "first_seen": "2026-12-08T23:56:33.523100+00:00",
           "notes": "Graciousness | Using all the same techniques and lager yeast as our other Italian-style Pilsners, we switched up the grain and hops in this one to see if we could source something a little closer to home that still hits the same vibe, along with just wanting to make our own mark here. The Hallertau was grown in Washington at Virgil Gamache Farms, and the barley is some of our last supply of Admiral Malts Pilsner\u2026 RIP. Tasting notes? Wonderfully dry and snappy on the palate, with sniffs and sips of rose, lemon balm, dried grapefruit peel, and some fresh baked baguette underneath it all. | 5.2% ABV"
+        },
+        {
+          "beer": "A West Coast Pils w/ Mosaic, Citra, Krush & Riwaka",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Where the Stairs Go Up",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.6,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "Where the Stairs Go Up | 5.6% ABV"
+        },
+        {
+          "beer": "Share the Vision",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 5.8,
+          "price": "",
+          "first_seen": "2026-12-09T00:26:11.935284+00:00",
+          "notes": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion | When that double vision hits between two like minds, the third dimension begins to emerge! It\u2019s this blurred reality that is the current depicted RGB realm that we all know as life, and while we realize boiling it all down to the colored dots is the true clarity\u2026we like to think it\u2019s actually this yummo five point eight-percenter WESTIE?!! This drinks with a sniff of tropical fruit cups and pineapple express, and tastes of melon hi-chews, rainbow sherbet, and dried pineapple rings. Put on those special glasses and share this vision with us, bb! | 5.8% ABV"
         },
         {
           "beer": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion",
@@ -4303,6 +4557,21 @@
           "price": "",
           "first_seen": "2026-12-08T23:56:33.523100+00:00",
           "notes": "Flooding the Receptors | This beer my Pallys\u2122\ufe0f, is that moment when something hits AAAAAAAALL of your senses like a super yummo punch to your lil\u2019 face! It\u2019s here! All of your receptors just get totally flooded with all the passion fruit sorbet, fresh mango skins, and oily citrus zest goodies that you\u2019re after. This beer hits. Get it! | 6.8% ABV"
+        },
+        {
+          "beer": "DDH Hazy IPA w/ Citra, Krush & Rakau",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Few Things I Like",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "A Few Things I Like | Whether it\u2019s a bike, cactus, record, wave, camera, pizza, mountain, palm tree, or even a ladder that leads into a cloud, those are so many things to like. For hops, I really like this blend that brings together the mango candy from the Citra, with the orange bang vibes of the Krush, and then the stone fruit from the Rakau. The hops together give this one a lovely tropical fruit intensity, and comes across juicy, and super yummo. | 7.0% ABV"
         },
         {
           "beer": "DDH Hazy IPA w/ Simcoe, Motueka & Southern Cross",
@@ -4943,7 +5212,7 @@
       "maps_url": "",
       "url": "https://www.riipbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "Our Locations",
@@ -5085,7 +5354,7 @@
       "maps_url": "",
       "url": "https://www.tustinbrewery.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "A LOCAL DESTINATION",
@@ -5144,7 +5413,7 @@
       "maps_url": "",
       "url": "https://www.tenmilebrewing.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "At Ten Mile \u2014",
@@ -5230,7 +5499,7 @@
       "maps_url": "",
       "url": "https://brownsoulbrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [],
       "last_error": "HTTPSConnectionPool(host='brownsoulbrewing.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='brownsoulbrew"
     },
@@ -5246,7 +5515,7 @@
       "maps_url": "",
       "url": "https://www.threeweavers.la/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "Three Weavers Craft Beer for Tasting Room Pickup Order Beer",
@@ -5375,7 +5644,7 @@
       "maps_url": "",
       "url": "https://everywherebeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "orange taproom",
@@ -5474,7 +5743,7 @@
           "abv": null,
           "price": "",
           "first_seen": "2026-12-09T00:26:11.935284+00:00",
-          "notes": "we ship everywear, everywhere! | dark days 2026 teku taster | dark days 2026 teku taster | Variant"
+          "notes": "we ship everywear, everywhere! | everywhere is everywhere shirt | everywhere is everywhere shirt | Variant"
         },
         {
           "beer": "Are you shopping for pickup or shipping?",
@@ -5504,7 +5773,7 @@
       "maps_url": "",
       "url": "https://hpb.la/",
       "status": "error",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [],
       "last_error": "403 Client Error: Forbidden for url: https://hpb.la/"
     },
@@ -5520,7 +5789,7 @@
       "maps_url": "",
       "url": "https://www.mountlowebrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [],
       "last_error": "HTTPSConnectionPool(host='www.mountlowebrewing.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_"
     },
@@ -5536,7 +5805,7 @@
       "maps_url": "",
       "url": "https://hopsecretbrewing.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "LIMITED RELEASE",
@@ -5706,7 +5975,7 @@
       "maps_url": "",
       "url": "https://www.alostabrewing.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "Alosta Brewing Co.",
@@ -5736,7 +6005,7 @@
       "maps_url": "",
       "url": "https://www.lawlessbrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [],
       "last_error": "HTTPSConnectionPool(host='www.lawlessbrewing.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.lawless"
     },
@@ -5751,8 +6020,8 @@
       "has_food": false,
       "maps_url": "",
       "url": "https://www.enegrenbrewing.com/",
-      "status": "stale_error",
-      "last_scraped": "2026-12-09T18:01:41.955884+00:00",
+      "status": "ok",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "On Tap Now!",
@@ -6384,8 +6653,7 @@
           "first_seen": "2026-12-09T00:26:11.935284+00:00",
           "notes": ""
         }
-      ],
-      "last_error": "521 Server Error: <none> for url: https://www.enegrenbrewing.com/"
+      ]
     },
     {
       "id": "green-cheek-oceanside",
@@ -6399,7 +6667,7 @@
       "maps_url": "",
       "url": "https://greencheekbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "Our Costa Mesa Location aka @greencheekbeercostamesa",
@@ -6486,6 +6754,21 @@
           "notes": "A Chai Spiced Hard Seltzer Served w/ Ice & Whip Cream | 8.0% ABV - $16 / | 4pk"
         },
         {
+          "beer": "Flying South",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Mexican-Style Lager",
+          "normalized_style": "Pilsner / Lager",
+          "style_tags": [
+            "Pilsner / Lager",
+            "Light & Crispy"
+          ],
+          "abv": 5.0,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "Mexican-Style Lager | 5.0% ABV - $16 / | 4pk"
+        },
+        {
           "beer": "Bier",
           "brewery": "Green Cheek Beer Co.",
           "is_guest": false,
@@ -6516,19 +6799,21 @@
           "notes": "Italian Inspired Pils w/ Washington Hallertau & California Barley | 5.2% ABV - $16 / | 4pk"
         },
         {
-          "beer": "Share the Vision",
+          "beer": "Where the Stairs Go Up",
           "brewery": "Green Cheek Beer Co.",
           "is_guest": false,
-          "raw_style": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion",
-          "normalized_style": "Hazy",
+          "raw_style": "A West Coast Pils w/ Mosaic, Citra, Krush & Riwaka",
+          "normalized_style": "WCIPA",
           "style_tags": [
-            "Hazy",
-            "Hoppy"
+            "WCIPA",
+            "Hoppy",
+            "Pilsner / Lager",
+            "Light & Crispy"
           ],
-          "abv": 5.8,
+          "abv": 5.6,
           "price": "",
-          "first_seen": "2026-12-09T00:26:11.935284+00:00",
-          "notes": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion | 5.8% ABV - $17 / | 4pk"
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "A West Coast Pils w/ Mosaic, Citra, Krush & Riwaka | 5.6% ABV - $17 / | 4pk"
         },
         {
           "beer": "Member Manilita",
@@ -6574,6 +6859,21 @@
           "price": "",
           "first_seen": "2026-12-09T00:26:11.935284+00:00",
           "notes": "DDH Hazy IPA w/ Taiheke & Citra | 6.8% ABV - $21 / | 4pk"
+        },
+        {
+          "beer": "A Few Things I Like",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH Hazy IPA w/ Citra, Krush & Rakau",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "DDH Hazy IPA w/ Citra, Krush & Rakau | 7.0% ABV - $21 / | 4pk"
         },
         {
           "beer": "Float Like Leaves",
@@ -6708,6 +7008,20 @@
           "notes": "Odd Number of Rows | Whoa, another Mexican-style Lager\u2026?! We know, it\u2019s awesome, right?! This one is still crushable like our others, and gets hit with, like, a daaaaash more sweetness along with some yummo corn, which is why we\u2019re calling it a \u201cCorn Lager\u201d (and the beer name references how to plant corn!). Oh, and it still pairs nicely with a lil fresh squeeze of lime, bb! | 4.8% ABV"
         },
         {
+          "beer": "Mexican-Style Lager",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Flying South",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.0,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "Flying South | If you're looking for those Modelo vibes, without all the skunkiness, we've got you! This crusher hits light and easy, with a subtle sweetness that pairs perfectly with a lil fresh squeeze of lime. | 5.0% ABV"
+        },
+        {
           "beer": "Modern Traditions",
           "brewery": "Green Cheek Beer Co.",
           "is_guest": false,
@@ -6763,6 +7077,35 @@
           "price": "",
           "first_seen": "2026-12-08T23:56:33.523100+00:00",
           "notes": "Graciousness | Using all the same techniques and lager yeast as our other Italian-style Pilsners, we switched up the grain and hops in this one to see if we could source something a little closer to home that still hits the same vibe, along with just wanting to make our own mark here. The Hallertau was grown in Washington at Virgil Gamache Farms, and the barley is some of our last supply of Admiral Malts Pilsner\u2026 RIP. Tasting notes? Wonderfully dry and snappy on the palate, with sniffs and sips of rose, lemon balm, dried grapefruit peel, and some fresh baked baguette underneath it all. | 5.2% ABV"
+        },
+        {
+          "beer": "A West Coast Pils w/ Mosaic, Citra, Krush & Riwaka",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "Where the Stairs Go Up",
+          "normalized_style": "Other / Specialty",
+          "style_tags": [
+            "Other / Specialty"
+          ],
+          "abv": 5.6,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "Where the Stairs Go Up | 5.6% ABV"
+        },
+        {
+          "beer": "Share the Vision",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 5.8,
+          "price": "",
+          "first_seen": "2026-12-09T00:26:11.935284+00:00",
+          "notes": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion | When that double vision hits between two like minds, the third dimension begins to emerge! It\u2019s this blurred reality that is the current depicted RGB realm that we all know as life, and while we realize boiling it all down to the colored dots is the true clarity\u2026we like to think it\u2019s actually this yummo five point eight-percenter WESTIE?!! This drinks with a sniff of tropical fruit cups and pineapple express, and tastes of melon hi-chews, rainbow sherbet, and dried pineapple rings. Put on those special glasses and share this vision with us, bb! | 5.8% ABV"
         },
         {
           "beer": "DDH West Coast Pale Ale w/ Mosaic, Nelson, & Tropical Fusion",
@@ -6850,6 +7193,21 @@
           "price": "",
           "first_seen": "2026-12-08T23:56:33.523100+00:00",
           "notes": "Flooding the Receptors | This beer my Pallys\u2122\ufe0f, is that moment when something hits AAAAAAAALL of your senses like a super yummo punch to your lil\u2019 face! It\u2019s here! All of your receptors just get totally flooded with all the passion fruit sorbet, fresh mango skins, and oily citrus zest goodies that you\u2019re after. This beer hits. Get it! | 6.8% ABV"
+        },
+        {
+          "beer": "DDH Hazy IPA w/ Citra, Krush & Rakau",
+          "brewery": "Green Cheek Beer Co.",
+          "is_guest": false,
+          "raw_style": "A Few Things I Like",
+          "normalized_style": "Hazy",
+          "style_tags": [
+            "Hazy",
+            "Hoppy"
+          ],
+          "abv": 7.0,
+          "price": "",
+          "first_seen": "2026-12-10T07:12:04.681003+00:00",
+          "notes": "A Few Things I Like | Whether it\u2019s a bike, cactus, record, wave, camera, pizza, mountain, palm tree, or even a ladder that leads into a cloud, those are so many things to like. For hops, I really like this blend that brings together the mango candy from the Citra, with the orange bang vibes of the Krush, and then the stone fruit from the Rakau. The hops together give this one a lovely tropical fruit intensity, and comes across juicy, and super yummo. | 7.0% ABV"
         },
         {
           "beer": "DDH Hazy IPA w/ Simcoe, Motueka & Southern Cross",
@@ -7490,7 +7848,7 @@
       "maps_url": "",
       "url": "https://belchingbeaver.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "Belching Beaver Brewery came from a desire to make great beer and have",
@@ -7604,7 +7962,7 @@
       "maps_url": "",
       "url": "https://www.lostabbey.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "At Lost Abbey, we believe great beer is a creative act\u2014that is defined",
@@ -7858,7 +8216,7 @@
       "maps_url": "",
       "url": "https://duckfootbeer.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "FEATURED EVENTS",
@@ -7900,7 +8258,7 @@
           "abv": null,
           "price": "",
           "first_seen": "2026-12-09T00:26:11.935284+00:00",
-          "notes": "2,346 | 29,685"
+          "notes": "2,346 | 29,688"
         },
         {
           "beer": "We Punch Gluten In The Face",
@@ -7930,7 +8288,7 @@
       "maps_url": "",
       "url": "https://theredoesnotexist.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "Age verification",
@@ -8072,7 +8430,7 @@
       "maps_url": "",
       "url": "https://www.liquidgravitybrewing.com/",
       "status": "error",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [],
       "last_error": "404 Client Error: Not Found for url: https://www.liquidgravitybrewing.com/"
     },
@@ -8088,7 +8446,7 @@
       "maps_url": "",
       "url": "https://www.centralcoastbrewing.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "Doing things the hard way since 1998.",
@@ -8356,7 +8714,7 @@
       "maps_url": "",
       "url": "https://www.libertinebrewing.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "Storage",
@@ -8472,7 +8830,7 @@
       "maps_url": "",
       "url": "https://www.humdingerbrewing.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "Visit Our Brewpub",
@@ -8614,7 +8972,7 @@
       "maps_url": "",
       "url": "https://www.ancientowlbeergarden.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "Choose your beer\u2026Wisely.",
@@ -8644,7 +9002,7 @@
       "maps_url": "",
       "url": "https://www.firestonewalker.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "Beer Talk",
@@ -8716,7 +9074,7 @@
       "maps_url": "",
       "url": "https://www.barrelhousebrewing.com/",
       "status": "ok",
-      "last_scraped": "2026-12-09T18:38:15.670645+00:00",
+      "last_scraped": "2026-12-10T07:12:04.681003+00:00",
       "taps": [
         {
           "beer": "WELCOME TO BARRELHOUSE COUNTRY",
